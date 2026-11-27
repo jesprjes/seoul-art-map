@@ -1,0 +1,2386 @@
+{
+ "updated": "2026-11-27",
+ "regions": [
+  {
+   "id": "samcheong",
+   "en": "Samcheong · Bukchon · Seochon",
+   "ko": "삼청·북촌·서촌",
+   "area": "seoul"
+  },
+  {
+   "id": "central",
+   "en": "Gwanghwamun · Jung-gu",
+   "ko": "광화문·중구",
+   "area": "seoul"
+  },
+  {
+   "id": "pyeongchang",
+   "en": "Pyeongchang · Buam",
+   "ko": "평창·부암",
+   "area": "seoul"
+  },
+  {
+   "id": "seongbuk",
+   "en": "Seongbuk",
+   "ko": "성북",
+   "area": "seoul"
+  },
+  {
+   "id": "north",
+   "en": "Daehangno · Northern Seoul",
+   "ko": "대학로·서울 북부",
+   "area": "seoul"
+  },
+  {
+   "id": "yeonhui",
+   "en": "Yeonhui",
+   "ko": "연희",
+   "area": "seoul"
+  },
+  {
+   "id": "hannam",
+   "en": "Hannam · Itaewon · Gyeongnidan",
+   "ko": "한남·이태원·경리단",
+   "area": "seoul"
+  },
+  {
+   "id": "gangnam",
+   "en": "Cheongdam · Gangnam",
+   "ko": "청담·강남",
+   "area": "seoul"
+  },
+  {
+   "id": "seongsu",
+   "en": "Seongsu · Seoul Forest",
+   "ko": "성수·서울숲",
+   "area": "seoul"
+  },
+  {
+   "id": "west",
+   "en": "Yeouido · West Seoul",
+   "ko": "여의도·서울 서부",
+   "area": "seoul"
+  },
+  {
+   "id": "gwacheon",
+   "en": "Gwacheon",
+   "ko": "과천",
+   "area": "gyeonggi"
+  },
+  {
+   "id": "southgg",
+   "en": "Yongin · Suwon · Ansan",
+   "ko": "용인·수원·안산",
+   "area": "gyeonggi"
+  },
+  {
+   "id": "onrequest",
+   "en": "Location shared on request",
+   "ko": "위치 별도 안내",
+   "area": "seoul"
+  }
+ ],
+ "exhibitions": [
+  {
+   "id": "mmca-dohosuh",
+   "region": "samcheong",
+   "type": "museum",
+   "venue": {
+    "en": "MMCA Seoul",
+    "ko": "국립현대미술관 서울"
+   },
+   "lat": 37.5788,
+   "lng": 126.98,
+   "url": "https://www.mmca.go.kr",
+   "title": {
+    "en": "Do Ho Suh",
+    "ko": "서도호"
+   },
+   "artists": {
+    "en": "Do Ho Suh",
+    "ko": "서도호"
+   },
+   "start": "2026-08-27",
+   "end": "2027-02-09"
+  },
+  {
+   "id": "mmca-kap",
+   "region": "samcheong",
+   "type": "museum",
+   "venue": {
+    "en": "MMCA Seoul",
+    "ko": "국립현대미술관 서울"
+   },
+   "lat": 37.5788,
+   "lng": 126.98,
+   "url": "https://www.mmca.go.kr",
+   "title": {
+    "en": "Korea Artist Prize 2026",
+    "ko": "올해의 작가상 2026"
+   },
+   "artists": {
+    "en": "Lee Haeminseon, Lee Jung-woo, Jeon Hyun-sun, Hong Jin-hwon",
+    "ko": "이해민선, 이정우, 전현선, 홍진훤"
+   },
+   "start": "2026-07-24",
+   "end": "2026-12-06"
+  },
+  {
+   "id": "mmca-lgoled",
+   "region": "samcheong",
+   "type": "museum",
+   "venue": {
+    "en": "MMCA Seoul, Seoul Box",
+    "ko": "국립현대미술관 서울 서울박스"
+   },
+   "lat": 37.5788,
+   "lng": 126.98,
+   "url": "https://www.mmca.go.kr",
+   "title": {
+    "en": "MMCA x LG OLED Series 2026: Christine Sun Kim",
+    "ko": "MMCA×LG OLED 시리즈 2026: 크리스틴 선 킴"
+   },
+   "artists": {
+    "en": "Christine Sun Kim",
+    "ko": "크리스틴 선 킴"
+   },
+   "start": "2026-07-31",
+   "end": "2026-11-29"
+  },
+  {
+   "id": "mmca-reading",
+   "region": "samcheong",
+   "type": "museum",
+   "venue": {
+    "en": "MMCA Seoul, Galleries 6 and 7 and Gallery Madang",
+    "ko": "국립현대미술관 서울 6·7전시실, 전시마당"
+   },
+   "lat": 37.5788,
+   "lng": 126.98,
+   "url": "https://www.mmca.go.kr",
+   "title": {
+    "en": "Ways of Reading: From Paper to Pixel",
+    "ko": "읽기의 기술: 종이에서 픽셀로"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-11-27",
+   "end": "2027-04-11",
+   "flag": {
+    "en": "Opening-week press reports give Nov. 27, 2026–Apr. 11, 2027; earlier listings gave Nov. 20, 2026–Apr. 4, 2027. Not yet confirmed on the museum's site.",
+    "ko": "개막 주간 보도는 2026.11.27–2027.4.11, 이전 안내처는 2026.11.20–2027.4.4. 미술관 사이트에서 아직 미확인"
+   }
+  },
+  {
+   "id": "kukje-holzer",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Kukje Gallery, Hanok",
+    "ko": "국제갤러리 한옥"
+   },
+   "lat": 37.5806,
+   "lng": 126.9806,
+   "url": "https://www.kukjegallery.com",
+   "title": {
+    "en": "BLANK",
+    "ko": "BLANK"
+   },
+   "artists": {
+    "en": "Jenny Holzer",
+    "ko": "제니 홀저"
+   },
+   "start": "2026-11-19",
+   "end": "2027-01-31"
+  },
+  {
+   "id": "kukje-heejoonlee",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Kukje Gallery, K1 · K2",
+    "ko": "국제갤러리 K1·K2"
+   },
+   "lat": 37.5806,
+   "lng": 126.9806,
+   "url": "https://www.kukjegallery.com",
+   "title": {
+    "en": "Stems and Nodes",
+    "ko": "줄기와 마디"
+   },
+   "artists": {
+    "en": "Heejoon Lee",
+    "ko": "이희준"
+   },
+   "start": "2026-11-19",
+   "end": "2027-01-31"
+  },
+  {
+   "id": "pkm-jeong",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "PKM Gallery · PKM+",
+    "ko": "PKM 갤러리·PKM+"
+   },
+   "lat": 37.5823,
+   "lng": 126.9814,
+   "url": "https://pkmgallery.com",
+   "title": {
+    "en": "Floating I",
+    "ko": "Floating I"
+   },
+   "artists": {
+    "en": "Young Do Jeong",
+    "ko": "정영도"
+   },
+   "start": "2026-11-13",
+   "end": "2026-12-30"
+  },
+  {
+   "id": "arario-ahn",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Arario Gallery Seoul",
+    "ko": "아라리오갤러리 서울"
+   },
+   "lat": 37.5768,
+   "lng": 126.9888,
+   "url": "https://www.arariogallery.com",
+   "title": {
+    "en": "Paradise",
+    "ko": "Paradise"
+   },
+   "artists": {
+    "en": "Ahn Chang Hong",
+    "ko": "안창홍"
+   },
+   "start": "2026-11-04",
+   "end": "2026-12-26"
+  },
+  {
+   "id": "artsonje-koizumi",
+   "region": "samcheong",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Art Sonje Center, Space 2",
+    "ko": "아트선재센터 스페이스 2"
+   },
+   "lat": 37.5792,
+   "lng": 126.9832,
+   "url": "https://artsonje.org",
+   "title": {
+    "en": "The Fire, an Archive",
+    "ko": "불, 어느 아카이브"
+   },
+   "artists": {
+    "en": "Meiro Koizumi",
+    "ko": "고이즈미 메이로"
+   },
+   "start": "2026-10-27",
+   "end": "2026-12-27"
+  },
+  {
+   "id": "artsonje-choi",
+   "region": "samcheong",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Art Sonje Center, Space 1",
+    "ko": "아트선재센터 스페이스 1"
+   },
+   "lat": 37.5792,
+   "lng": 126.9832,
+   "url": "https://artsonje.org",
+   "title": {
+    "en": "Sleepwalking",
+    "ko": "이갈이"
+   },
+   "artists": {
+    "en": "Haneyl Choi",
+    "ko": "최하늘"
+   },
+   "start": "2026-10-27",
+   "end": "2026-12-27"
+  },
+  {
+   "id": "artsonje-verticals",
+   "region": "samcheong",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Art Sonje Center, garden and The Underground",
+    "ko": "아트선재센터 야외 정원·더 언더그라운드"
+   },
+   "lat": 37.5792,
+   "lng": 126.9832,
+   "url": "https://artsonje.org",
+   "title": {
+    "en": "Verticals",
+    "ko": "버티컬즈"
+   },
+   "artists": {
+    "en": "Seven artists",
+    "ko": "7인 단체전"
+   },
+   "start": "2026-10-27",
+   "end": "2026-12-27"
+  },
+  {
+   "id": "artsonje-2mc1dj",
+   "region": "samcheong",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Art Sonje Center, Art Hall",
+    "ko": "아트선재센터 아트홀"
+   },
+   "lat": 37.5792,
+   "lng": 126.9832,
+   "url": "https://artsonje.org",
+   "title": {
+    "en": "2mc1dj: Event Volume 3",
+    "ko": "2mc1dj: 사건 볼륨 3"
+   },
+   "artists": {
+    "en": "Kim Heecheon, Lee Haryeong, Hong Seungtaek",
+    "ko": "김희천, 이하령, 홍승택"
+   },
+   "start": "2026-10-27",
+   "end": "2026-12-06"
+  },
+  {
+   "id": "chosun-choe",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Gallery Chosun",
+    "ko": "갤러리조선"
+   },
+   "lat": 37.579,
+   "lng": 126.9817,
+   "url": "https://gallerychosun.com",
+   "title": {
+    "en": "mustard seed garden grave",
+    "ko": "mustard seed garden grave"
+   },
+   "artists": {
+    "en": "Choe Sooryeon",
+    "ko": "최수련"
+   },
+   "start": "2026-10-10",
+   "end": "2026-12-09"
+  },
+  {
+   "id": "hanmi-ballen",
+   "region": "samcheong",
+   "type": "museum",
+   "venue": {
+    "en": "Museum Hanmi Samcheong",
+    "ko": "뮤지엄한미 삼청"
+   },
+   "lat": 37.5845,
+   "lng": 126.981,
+   "url": "https://museumhanmi.or.kr",
+   "title": {
+    "en": "The Works: Roger Ballen",
+    "ko": "The Works: Roger Ballen"
+   },
+   "artists": {
+    "en": "Roger Ballen",
+    "ko": "로저 발렌"
+   },
+   "start": "2026-10-16",
+   "end": "2027-02-21"
+  },
+  {
+   "id": "futura-devlin",
+   "region": "samcheong",
+   "type": "museum",
+   "venue": {
+    "en": "Futura Seoul",
+    "ko": "푸투라서울"
+   },
+   "lat": 37.5822,
+   "lng": 126.9852,
+   "url": null,
+   "title": {
+    "en": "3rd Poem: Es Devlin, Come Home Again",
+    "ko": "세 번째 시: 에스 데블린, 다시 집으로"
+   },
+   "artists": {
+    "en": "Es Devlin",
+    "ko": "에스 데블린"
+   },
+   "start": "2026-08-20",
+   "end": "2027-01-17"
+  },
+  {
+   "id": "ilmin-mana",
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "Ilmin Museum of Art",
+    "ko": "일민미술관"
+   },
+   "lat": 37.5701,
+   "lng": 126.9772,
+   "url": "https://ilmin.org",
+   "title": {
+    "en": "MANA",
+    "ko": "마나(MANA)"
+   },
+   "artists": {
+    "en": "Go Yoson, Kwak Jisu, Koo Donghee, Murphy Yum, Lee Hyungkoo, Jung Geumhyung",
+    "ko": "고요손, 곽지수, 구동희, 머피염, 이형구, 정금형"
+   },
+   "start": "2026-11-25",
+   "end": "2027-01-24"
+  },
+  {
+   "id": "sungkok-noh",
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "Sungkok Art Museum",
+    "ko": "성곡미술관"
+   },
+   "lat": 37.5713,
+   "lng": 126.9677,
+   "url": null,
+   "title": {
+    "en": "Noh Jung-ran Retrospective: Dancing with Color",
+    "ko": "노정란 회고전: 색과 함께 춤을"
+   },
+   "artists": {
+    "en": "Noh Jung-ran",
+    "ko": "노정란"
+   },
+   "start": "2026-10-16",
+   "end": "2026-11-28",
+   "unofficialEn": true
+  },
+  {
+   "id": "sehwa-baselitz",
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "Sehwa Museum of Art",
+    "ko": "세화미술관"
+   },
+   "lat": 37.5694,
+   "lng": 126.9729,
+   "url": null,
+   "title": {
+    "en": "Georg Baselitz",
+    "ko": "게오르그 바젤리츠"
+   },
+   "artists": {
+    "en": "Georg Baselitz",
+    "ko": "게오르그 바젤리츠"
+   },
+   "start": "2026-08-13",
+   "end": "2026-12-27"
+  },
+  {
+   "id": "sema-hershman",
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "Seoul Museum of Art (SeMA), Seosomun",
+    "ko": "서울시립미술관 서소문본관"
+   },
+   "lat": 37.564,
+   "lng": 126.9737,
+   "url": "https://sema.seoul.go.kr",
+   "title": {
+    "en": "Lynn Hershman Leeson: First Person Plural",
+    "ko": "린 허쉬만 리슨: 나의 [나]들"
+   },
+   "artists": {
+    "en": "Lynn Hershman Leeson",
+    "ko": "린 허쉬만 리슨"
+   },
+   "start": "2026-10-21",
+   "end": "2027-02-21"
+  },
+  {
+   "id": "sema-seulgilee",
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "Seoul Museum of Art (SeMA), Seosomun",
+    "ko": "서울시립미술관 서소문본관"
+   },
+   "lat": 37.564,
+   "lng": 126.9737,
+   "url": "https://sema.seoul.go.kr",
+   "title": {
+    "en": "Yomo Jomo Seulgi Lee",
+    "ko": "요모조모 이슬기"
+   },
+   "artists": {
+    "en": "Seulgi Lee",
+    "ko": "이슬기"
+   },
+   "start": "2026-11-26",
+   "end": "2027-02-28"
+  },
+  {
+   "id": "ddp-thiebaud",
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "Dongdaemun Design Plaza (DDP), Museum Hall 1",
+    "ko": "동대문디자인플라자(DDP) 뮤지엄 전시 1관"
+   },
+   "lat": 37.5665,
+   "lng": 127.0092,
+   "url": "https://ddp.or.kr",
+   "title": {
+    "en": "Hyundai Card Culture Project 31: Wayne Thiebaud, The Order of Things",
+    "ko": "현대카드 컬처프로젝트 31 웨인 티보: The Order of Things"
+   },
+   "artists": {
+    "en": "Wayne Thiebaud",
+    "ko": "웨인 티보"
+   },
+   "start": "2026-09-19",
+   "end": "2027-02-21"
+  },
+  {
+   "id": "semaarchive-ohyun",
+   "region": "pyeongchang",
+   "type": "museum",
+   "venue": {
+    "en": "SeMA Art Archives, Pyeongchang",
+    "ko": "서울시립 미술아카이브"
+   },
+   "lat": 37.6119,
+   "lng": 126.9746,
+   "url": "https://sema.seoul.go.kr",
+   "title": {
+    "en": "Oh Yun",
+    "ko": "오윤"
+   },
+   "artists": {
+    "en": "Oh Yun",
+    "ko": "오윤"
+   },
+   "start": "2026-08-27",
+   "end": "2027-02-14"
+  },
+  {
+   "id": "whanki-highlights",
+   "region": "pyeongchang",
+   "type": "museum",
+   "venue": {
+    "en": "Whanki Museum",
+    "ko": "환기미술관"
+   },
+   "lat": 37.5935,
+   "lng": 126.967,
+   "url": "https://whankimuseum.org",
+   "title": {
+    "en": "WHANKI MUSEUM Highlights II",
+    "ko": "환기미술관 하이라이트 II"
+   },
+   "artists": {
+    "en": "Kim Whanki",
+    "ko": "김환기"
+   },
+   "start": null,
+   "end": "2026-12-31"
+  },
+  {
+   "id": "kansong-sangseo",
+   "region": "seongbuk",
+   "type": "museum",
+   "venue": {
+    "en": "Kansong Art Museum",
+    "ko": "간송미술관"
+   },
+   "lat": 37.594,
+   "lng": 126.995,
+   "url": "https://kansong.org",
+   "title": {
+    "en": "Sangseo (Box Inscriptions)",
+    "ko": "상서(箱書)"
+   },
+   "artists": {
+    "en": "Collection exhibition",
+    "ko": "소장품전"
+   },
+   "start": null,
+   "end": "2026-12-06",
+   "flag": {
+    "en": "Korean title not confirmed.",
+    "ko": "국문 제목 미확인"
+   }
+  },
+  {
+   "id": "parkseobo-dodinh",
+   "region": "yeonhui",
+   "type": "museum",
+   "venue": {
+    "en": "Park Seo-Bo Museum",
+    "ko": "박서보미술관"
+   },
+   "lat": 37.57,
+   "lng": 126.931,
+   "url": null,
+   "title": {
+    "en": "Park Seo-Bo and Huong Dodinh",
+    "ko": "박서보와 흐엉 도딘: 비움 그 충만"
+   },
+   "artists": {
+    "en": "Park Seo-Bo, Huong Dodinh",
+    "ko": "박서보, 흐엉 도딘"
+   },
+   "start": "2026-08-21",
+   "end": "2027-01-03",
+   "unofficialEn": true
+  },
+  {
+   "id": "leeum-inside",
+   "region": "hannam",
+   "type": "museum",
+   "venue": {
+    "en": "Leeum Museum of Art",
+    "ko": "리움미술관"
+   },
+   "lat": 37.5381,
+   "lng": 126.999,
+   "url": "https://www.leeumhoam.org",
+   "title": {
+    "en": "Inside Other Spaces: Environments by Women Artists 1956–1976",
+    "ko": "다른 공간 안으로: 여성 작가들의 공감각적 환경 1956–1976"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-05-05",
+   "end": "2026-11-29"
+  },
+  {
+   "id": "leeum-koo",
+   "region": "hannam",
+   "type": "museum",
+   "venue": {
+    "en": "Leeum Museum of Art",
+    "ko": "리움미술관"
+   },
+   "lat": 37.5381,
+   "lng": 126.999,
+   "url": "https://www.leeumhoam.org",
+   "title": {
+    "en": "KOO JEONG A: OUSSSMOS",
+    "ko": "구정아: 우스모스"
+   },
+   "artists": {
+    "en": "Koo Jeong A",
+    "ko": "구정아"
+   },
+   "start": "2026-09-05",
+   "end": "2026-12-27"
+  },
+  {
+   "id": "lehmann-kimyunshin",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Lehmann Maupin Seoul",
+    "ko": "리만머핀 서울"
+   },
+   "lat": 37.5347,
+   "lng": 127.0005,
+   "url": "https://www.lehmannmaupin.com",
+   "title": {
+    "en": "In the continuum",
+    "ko": "새로운 연속"
+   },
+   "artists": {
+    "en": "Kim Yun Shin",
+    "ko": "김윤신"
+   },
+   "start": "2026-11-05",
+   "end": "2026-12-24"
+  },
+  {
+   "id": "pace-evelyn",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Pace Seoul",
+    "ko": "페이스 서울"
+   },
+   "lat": 37.5372,
+   "lng": 127.003,
+   "url": "https://www.pacegallery.com",
+   "title": {
+    "en": "The Wild Asphalt",
+    "ko": "The Wild Asphalt"
+   },
+   "artists": {
+    "en": "Pam Evelyn",
+    "ko": "팸 에블린"
+   },
+   "start": "2026-11-12",
+   "end": "2027-01-09"
+  },
+  {
+   "id": "gladstone-paik",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Gladstone Seoul (Hannam)",
+    "ko": "글래드스톤 서울(한남)"
+   },
+   "lat": 37.5385,
+   "lng": 126.9975,
+   "url": "https://www.gladstonegallery.com",
+   "title": {
+    "en": "Floating Islands",
+    "ko": "Floating Islands"
+   },
+   "artists": {
+    "en": "Seung Ah Paik",
+    "ko": "백승아"
+   },
+   "start": "2026-11-12",
+   "end": "2027-01-09"
+  },
+  {
+   "id": "schipper-gander",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Esther Schipper Seoul",
+    "ko": "에스더쉬퍼 서울"
+   },
+   "lat": 37.5375,
+   "lng": 127.005,
+   "url": "https://www.estherschipper.com",
+   "title": {
+    "en": "Joy / The structure of feeling / Be with me always, take any form",
+    "ko": "Joy / The structure of feeling / Be with me always, take any form"
+   },
+   "artists": {
+    "en": "Ryan Gander",
+    "ko": "라이언 갠더"
+   },
+   "start": "2026-11-21",
+   "end": "2027-01-16"
+  },
+  {
+   "id": "apma-lewitt",
+   "region": "hannam",
+   "type": "museum",
+   "venue": {
+    "en": "Amorepacific Museum of Art (APMA)",
+    "ko": "아모레퍼시픽미술관"
+   },
+   "lat": 37.5287,
+   "lng": 126.968,
+   "url": "https://apma.amorepacific.com",
+   "title": {
+    "en": "Sol LeWitt: Open Structure",
+    "ko": "솔 르윗: 열린 구조"
+   },
+   "artists": {
+    "en": "Sol LeWitt",
+    "ko": "솔 르윗"
+   },
+   "start": "2026-09-01",
+   "end": "2027-02-28"
+  },
+  {
+   "id": "nmk-zurich",
+   "region": "hannam",
+   "type": "museum",
+   "venue": {
+    "en": "National Museum of Korea, Special Exhibition Gallery 1",
+    "ko": "국립중앙박물관 특별전시실 1"
+   },
+   "lat": 37.5239,
+   "lng": 126.9803,
+   "url": "https://www.museum.go.kr",
+   "title": {
+    "en": "Modern Art in Times of Change: Masterpieces from Kunsthaus Zürich",
+    "ko": "모던 아트의 탄생: 스위스 쿤스트하우스 취리히 소장품 특별전"
+   },
+   "artists": {
+    "en": "Monet, Matisse, Picasso, Chagall, Brancusi, Giacometti and others",
+    "ko": "모네, 마티스, 피카소, 샤갈, 브랑쿠시, 자코메티 외"
+   },
+   "start": "2026-11-27",
+   "end": "2027-04-18",
+   "flag": {
+    "en": "End date is April 18 or April 28, 2027, depending on the source.",
+    "ko": "종료일이 출처에 따라 2027년 4월 18일 또는 4월 28일"
+   }
+  },
+  {
+   "id": "perrotin-ghadyanloo",
+   "region": "gangnam",
+   "type": "gallery",
+   "venue": {
+    "en": "Perrotin Seoul",
+    "ko": "페로탕 서울"
+   },
+   "lat": 37.5237,
+   "lng": 127.0365,
+   "url": "https://www.perrotin.com",
+   "title": {
+    "en": "Paradise Opens Tomorrow",
+    "ko": "Paradise Opens Tomorrow"
+   },
+   "artists": {
+    "en": "Mehdi Ghadyanloo",
+    "ko": "메흐디 가디안루"
+   },
+   "start": "2026-11-05",
+   "end": "2026-12-24"
+  },
+  {
+   "id": "whitecube-gates",
+   "region": "gangnam",
+   "type": "gallery",
+   "venue": {
+    "en": "White Cube Seoul",
+    "ko": "화이트 큐브 서울"
+   },
+   "lat": 37.5235,
+   "lng": 127.0362,
+   "url": "https://www.whitecube.com",
+   "title": {
+    "en": "African Still Life",
+    "ko": "African Still Life"
+   },
+   "artists": {
+    "en": "Theaster Gates",
+    "ko": "시어스터 게이츠"
+   },
+   "start": "2026-11-04",
+   "end": "2026-12-18"
+  },
+  {
+   "id": "horim-sigan",
+   "region": "gangnam",
+   "type": "museum",
+   "venue": {
+    "en": "Horim Museum, Sinsa",
+    "ko": "호림박물관 신사분관"
+   },
+   "lat": 37.5245,
+   "lng": 127.0335,
+   "url": null,
+   "title": {
+    "en": "Si-gan: Time",
+    "ko": "시간(時間)"
+   },
+   "artists": {
+    "en": "Collection exhibition",
+    "ko": "소장품전"
+   },
+   "start": null,
+   "end": "2026-12-12"
+  },
+  {
+   "id": "pompidou-chagall",
+   "region": "west",
+   "type": "museum",
+   "venue": {
+    "en": "Centre Pompidou Hanwha, Gallery 1",
+    "ko": "퐁피두센터 한화 제1전시실"
+   },
+   "lat": 37.5199,
+   "lng": 126.9403,
+   "url": null,
+   "title": {
+    "en": "Chagall: Beyond the Journey",
+    "ko": "샤갈, 너머의 여정"
+   },
+   "artists": {
+    "en": "Marc Chagall",
+    "ko": "마르크 샤갈"
+   },
+   "start": "2026-11-24",
+   "end": "2027-03-28",
+   "unofficialEn": true
+  },
+  {
+   "id": "pompidou-garden",
+   "region": "west",
+   "type": "museum",
+   "venue": {
+    "en": "Centre Pompidou Hanwha, Oudolf Garden",
+    "ko": "퐁피두센터 한화 63 아우돌프 가든"
+   },
+   "lat": 37.5199,
+   "lng": 126.9403,
+   "url": null,
+   "title": {
+    "en": "Garden Project: What Is Inscribed",
+    "ko": "정원 프로젝트: 새겨지는 것들"
+   },
+   "artists": {
+    "en": "Kim Yun Shin, Shin Mi-kyung, Oh Myo-cho",
+    "ko": "김윤신, 신미경, 오묘초"
+   },
+   "start": null,
+   "end": "2027-03-07",
+   "unofficialEn": true
+  },
+  {
+   "id": "alt1-morandi",
+   "region": "west",
+   "type": "museum",
+   "venue": {
+    "en": "ALT.1, The Hyundai Seoul",
+    "ko": "더현대 서울 ALT.1"
+   },
+   "lat": 37.5259,
+   "lng": 126.9284,
+   "url": null,
+   "title": {
+    "en": "Giorgio Morandi",
+    "ko": "조르조 모란디"
+   },
+   "artists": {
+    "en": "Giorgio Morandi",
+    "ko": "조르조 모란디"
+   },
+   "start": "2026-11-21",
+   "end": "2027-03-01"
+  },
+  {
+   "id": "spacek-kaws",
+   "region": "west",
+   "type": "museum",
+   "venue": {
+    "en": "Space K Seoul",
+    "ko": "스페이스K 서울"
+   },
+   "lat": 37.566,
+   "lng": 126.828,
+   "url": null,
+   "title": {
+    "en": "Friends and Neighbors",
+    "ko": "친구, 그리고 이웃"
+   },
+   "artists": {
+    "en": "KAWS",
+    "ko": "카우스"
+   },
+   "start": "2026-07-23",
+   "end": "2026-12-27",
+   "unofficialEn": true
+  },
+  {
+   "id": "mmcag-okeeffe",
+   "region": "gwacheon",
+   "type": "museum",
+   "venue": {
+    "en": "MMCA Gwacheon, Gallery 2",
+    "ko": "국립현대미술관 과천 제2전시실"
+   },
+   "lat": 37.4307,
+   "lng": 127.001,
+   "url": "https://www.mmca.go.kr",
+   "title": {
+    "en": "Georgia O'Keeffe and American Modernism",
+    "ko": "조지아 오키프와 미국 모더니즘"
+   },
+   "artists": {
+    "en": "Georgia O'Keeffe, Charles Demuth, Marsden Hartley, John Marin, Alfred Stieglitz",
+    "ko": "조지아 오키프, 찰스 데무스, 마스든 하틀리, 존 마린, 앨프리드 스티글리츠"
+   },
+   "start": "2026-11-12",
+   "end": "2027-03-21",
+   "unofficialEn": true
+  },
+  {
+   "id": "kl-lam",
+   "region": "gwacheon",
+   "type": "museum",
+   "venue": {
+    "en": "K&L Museum",
+    "ko": "K&L 뮤지엄"
+   },
+   "lat": 37.433,
+   "lng": 126.99,
+   "url": null,
+   "title": {
+    "en": "Wifredo Lam: A New New World",
+    "ko": "위프레도 람: 새로운 신세계"
+   },
+   "artists": {
+    "en": "Wifredo Lam",
+    "ko": "위프레도 람"
+   },
+   "start": null,
+   "end": "2026-12-27"
+  },
+  {
+   "id": "hoam-artspectrum",
+   "region": "southgg",
+   "type": "museum",
+   "venue": {
+    "en": "Hoam Museum of Art, Yongin",
+    "ko": "호암미술관(용인)"
+   },
+   "lat": 37.293,
+   "lng": 127.207,
+   "url": "https://www.leeumhoam.org",
+   "title": {
+    "en": "2026 Art Spectrum",
+    "ko": "2026 아트스펙트럼 <방이있고모든라디오가각기다른주파수를향하고있다>"
+   },
+   "artists": {
+    "en": "23 artists and teams",
+    "ko": "23인(팀)"
+   },
+   "start": null,
+   "end": "2026-12-27"
+  },
+  {
+   "id": "njp-translocal",
+   "region": "southgg",
+   "type": "museum",
+   "venue": {
+    "en": "Nam June Paik Art Center, Yongin",
+    "ko": "백남준아트센터(용인)"
+   },
+   "lat": 37.2685,
+   "lng": 127.11,
+   "url": "https://njp.ggcf.kr",
+   "title": {
+    "en": "Hyundai Translocal Series: Via Satellite",
+    "ko": "현대 트랜스로컬 시리즈: 하늘의 잔물결을 따라"
+   },
+   "artists": {
+    "en": "Christine Sun Kim, Jane Jin Kaisen, Vivian Caccuri, Biarritzzz and others",
+    "ko": "크리스틴 선 김, 제인 진 카이젠, 비비안 카쿠리, 비아히츠 외"
+   },
+   "start": "2026-11-05",
+   "end": "2027-03-28"
+  },
+  {
+   "id": "suma-leeyoungil",
+   "region": "southgg",
+   "type": "museum",
+   "venue": {
+    "en": "Suwon Museum of Art",
+    "ko": "수원시립미술관"
+   },
+   "lat": 37.2817,
+   "lng": 127.0175,
+   "url": "https://suma.suwon.go.kr",
+   "title": {
+    "en": "Lee Young-il",
+    "ko": "이영일"
+   },
+   "artists": {
+    "en": "Lee Young-il",
+    "ko": "이영일"
+   },
+   "start": "2026-11-24",
+   "end": "2027-03-07",
+   "unofficialEn": true,
+   "flag": {
+    "en": "Title confirmed by the museum; dates from its January plan and not yet confirmed.",
+    "ko": "제목은 미술관 확인, 기간은 1월 발표 계획 기준으로 미확인"
+   }
+  },
+  {
+   "id": "gmoma-indexasia",
+   "region": "southgg",
+   "type": "museum",
+   "venue": {
+    "en": "Gyeonggi Museum of Modern Art, Ansan",
+    "ko": "경기도미술관(안산)"
+   },
+   "lat": 37.322,
+   "lng": 126.815,
+   "url": "https://gmoma.ggcf.kr",
+   "title": {
+    "en": "Index Asia",
+    "ko": "사랑노동아시아하기"
+   },
+   "artists": {
+    "en": "14 artists and teams from eight Asian regions",
+    "ko": "아시아 8개 지역 14인(팀)"
+   },
+   "start": "2026-10-29",
+   "end": "2027-02-14"
+  },
+  {
+   "id": "hyundai-leemyoungho",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Gallery Hyundai",
+    "ko": "갤러리현대"
+   },
+   "lat": 37.5778,
+   "lng": 126.981,
+   "url": "https://www.galleryhyundai.com",
+   "title": {
+    "en": "(no)thing",
+    "ko": "(no)thing"
+   },
+   "artists": {
+    "en": "Lee Myoung Ho",
+    "ko": "이명호"
+   },
+   "start": "2026-10-29",
+   "end": "2026-12-20"
+  },
+  {
+   "id": "hyundai-parkminjoon",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Gallery Hyundai",
+    "ko": "갤러리현대"
+   },
+   "lat": 37.5778,
+   "lng": 126.981,
+   "url": "https://www.galleryhyundai.com",
+   "title": {
+    "en": "IMAGINATIO",
+    "ko": "IMAGINATIO"
+   },
+   "artists": {
+    "en": "Park Minjoon",
+    "ko": "박민준"
+   },
+   "start": "2026-11-11",
+   "end": "2026-12-27"
+  },
+  {
+   "id": "hakgojae-parkkwangsoo",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Hakgojae Gallery",
+    "ko": "학고재"
+   },
+   "lat": 37.58,
+   "lng": 126.9811,
+   "url": null,
+   "title": {
+    "en": "The Darkness of White Milk",
+    "ko": "흰 우유의 어둠"
+   },
+   "artists": {
+    "en": "Park Kwangsoo",
+    "ko": "박광수"
+   },
+   "start": "2026-11-05",
+   "end": "2026-12-05",
+   "unofficialEn": true
+  },
+  {
+   "id": "pibi-imagination",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Pibi Gallery",
+    "ko": "피비갤러리"
+   },
+   "lat": 37.5815,
+   "lng": 126.9818,
+   "url": null,
+   "title": {
+    "en": "Imagination: Young Japanese Artists Group Exhibition",
+    "ko": "Imagination: Young Japanese Artists Group Exhibition"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-10-15",
+   "end": "2026-11-28"
+  },
+  {
+   "id": "daelim-dcf",
+   "region": "samcheong",
+   "type": "museum",
+   "venue": {
+    "en": "Daelim Museum",
+    "ko": "대림미술관"
+   },
+   "lat": 37.577,
+   "lng": 126.9715,
+   "url": null,
+   "title": {
+    "en": "DCF Collection: Daelim Cultural Foundation Collection",
+    "ko": "DCF COLLECTION: 대림문화재단 소장품전"
+   },
+   "artists": {
+    "en": "Collection exhibition",
+    "ko": "소장품전"
+   },
+   "start": "2026-10-30",
+   "end": "2027-05-30",
+   "unofficialEn": true
+  },
+  {
+   "id": "oci-ie",
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "OCI Museum of Art",
+    "ko": "OCI미술관"
+   },
+   "lat": 37.5735,
+   "lng": 126.983,
+   "url": null,
+   "title": {
+    "en": "The Cry of I, the Monologue of E",
+    "ko": "I의 외침, E의 독백"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-10-29",
+   "end": "2026-12-17",
+   "unofficialEn": true
+  },
+  {
+   "id": "piknic-turbeville",
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "piknic",
+    "ko": "피크닉"
+   },
+   "lat": 37.5562,
+   "lng": 126.981,
+   "url": null,
+   "title": {
+    "en": "Deborah Turbeville: Atmosphere",
+    "ko": "데보라 터브빌: 분위기"
+   },
+   "artists": {
+    "en": "Deborah Turbeville",
+    "ko": "데보라 터브빌"
+   },
+   "start": "2026-10-23",
+   "end": "2027-02-28",
+   "unofficialEn": true
+  },
+  {
+   "id": "gana-lichen",
+   "region": "pyeongchang",
+   "type": "gallery",
+   "venue": {
+    "en": "Gana Art Center, Pyeongchang",
+    "ko": "가나아트센터(평창동)"
+   },
+   "lat": 37.6125,
+   "lng": 126.9765,
+   "url": null,
+   "title": {
+    "en": "Li Chen: A New Eastern Spirit – Genuine and Otherworldly",
+    "ko": "Li Chen: A New Eastern Spirit – Genuine and Otherworldly"
+   },
+   "artists": {
+    "en": "Li Chen",
+    "ko": "리천"
+   },
+   "start": "2026-10-15",
+   "end": "2026-11-22"
+  },
+  {
+   "id": "kcy-oh",
+   "region": "pyeongchang",
+   "type": "museum",
+   "venue": {
+    "en": "Kim Chong Yung Museum",
+    "ko": "김종영미술관"
+   },
+   "lat": 37.6135,
+   "lng": 126.9737,
+   "url": null,
+   "title": {
+    "en": "Oh Gwi-won Invitational",
+    "ko": "오귀원 초대전"
+   },
+   "artists": {
+    "en": "Oh Gwi-won",
+    "ko": "오귀원"
+   },
+   "start": "2026-11-13",
+   "end": "2027-01-10",
+   "unofficialEn": true
+  },
+  {
+   "id": "seongbuk-suh",
+   "region": "seongbuk",
+   "type": "museum",
+   "venue": {
+    "en": "Seongbuk Museum of Art",
+    "ko": "성북구립미술관"
+   },
+   "lat": 37.592,
+   "lng": 126.997,
+   "url": null,
+   "title": {
+    "en": "Suh Se Ok and Do Ho Suh: To Caress",
+    "ko": "서세옥·서도호: 어루만지다(撫)"
+   },
+   "artists": {
+    "en": "Suh Se Ok, Do Ho Suh",
+    "ko": "서세옥, 서도호"
+   },
+   "start": "2026-10-20",
+   "end": "2026-12-20",
+   "unofficialEn": true
+  },
+  {
+   "id": "bbm-dahoonnam",
+   "region": "seongbuk",
+   "type": "gallery",
+   "venue": {
+    "en": "BB&M, Seongbuk-dong",
+    "ko": "BB&M(성북동)"
+   },
+   "lat": 37.593,
+   "lng": 126.993,
+   "url": "https://www.gallerybbm.com",
+   "title": {
+    "en": "THE REAL REAL",
+    "ko": "THE REAL REAL"
+   },
+   "artists": {
+    "en": "Dahoon Nam",
+    "ko": "Dahoon Nam"
+   },
+   "start": "2026-10-31",
+   "end": "2026-12-12"
+  },
+  {
+   "id": "arko-leap",
+   "region": "north",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Arko Art Center",
+    "ko": "아르코미술관"
+   },
+   "lat": 37.581,
+   "lng": 127.003,
+   "url": null,
+   "title": {
+    "en": "2026 ARKO LEAP",
+    "ko": "2026 ARKO LEAP"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-12-18",
+   "end": "2027-02-14",
+   "flag": {
+    "en": "Dates from the center's 2026 program announcement; title and participating artists not yet confirmed on its site.",
+    "ko": "기간은 아르코미술관 2026년 전시계획 발표 기준. 제목과 참여 작가는 미술관 사이트에서 아직 미확인"
+   }
+  },
+  {
+   "id": "smp-mechanical",
+   "region": "north",
+   "type": "museum",
+   "venue": {
+    "en": "Seoul Museum of Photography",
+    "ko": "서울시립 사진미술관"
+   },
+   "lat": 37.6535,
+   "lng": 127.047,
+   "url": "https://sema.seoul.go.kr",
+   "title": {
+    "en": "Photo Discovery Project: Mechanical Gaze, Seeing by Contact",
+    "ko": "포토 디스커버리 프로젝트: 기계적 시선, 접촉하여 보기"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-10-28",
+   "end": "2026-12-20",
+   "unofficialEn": true
+  },
+  {
+   "id": "baton-hirako",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Gallery Baton",
+    "ko": "갤러리바톤"
+   },
+   "lat": 37.538,
+   "lng": 127.011,
+   "url": null,
+   "title": {
+    "en": "POSTFOREST",
+    "ko": "POSTFOREST"
+   },
+   "artists": {
+    "en": "Yuichi Hirako",
+    "ko": "유이치 히라코"
+   },
+   "start": "2026-10-22",
+   "end": "2026-12-05"
+  },
+  {
+   "id": "p21-keem",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "P21",
+    "ko": "P21"
+   },
+   "lat": 37.539,
+   "lng": 126.992,
+   "url": null,
+   "title": {
+    "en": "Wavering Dawn",
+    "ko": "휘청이는 새벽"
+   },
+   "artists": {
+    "en": "Keem Jiyoung",
+    "ko": "김지영"
+   },
+   "start": "2026-10-30",
+   "end": "2026-12-12"
+  },
+  {
+   "id": "whitestone-three",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Whitestone Gallery Seoul",
+    "ko": "화이트스톤갤러리 서울"
+   },
+   "lat": 37.541,
+   "lng": 126.996,
+   "url": "https://www.whitestone-gallery.com",
+   "title": {
+    "en": "three: three is a magic number 23",
+    "ko": "three: three is a magic number 23"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-10-17",
+   "end": "2026-11-29"
+  },
+  {
+   "id": "aki-betweenforms",
+   "region": "seongsu",
+   "type": "gallery",
+   "venue": {
+    "en": "Atelier Aki",
+    "ko": "아뜰리에 아키"
+   },
+   "lat": 37.5465,
+   "lng": 127.041,
+   "url": "http://www.atelieraki.com",
+   "title": {
+    "en": "Between Forms",
+    "ko": "형태의 사이"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-11-05",
+   "end": "2026-12-19"
+  },
+  {
+   "id": "semass-snake",
+   "region": "west",
+   "type": "museum",
+   "venue": {
+    "en": "SeMA Seo-Seoul Museum of Art",
+    "ko": "서울시립 서서울미술관"
+   },
+   "lat": 37.471,
+   "lng": 126.896,
+   "url": "https://sema.seoul.go.kr",
+   "title": {
+    "en": "2026 New Media Emerging Artists: The Snake That Cannot Shed",
+    "ko": "2026 서서울미술관 뉴미디어 신진작가전: 탈피하지 못하는 뱀은"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-11-05",
+   "end": "2027-02-28",
+   "unofficialEn": true
+  },
+  {
+   "id": "sangheeut-organic",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "sangheeut, Haebangchon",
+    "ko": "상히읗(해방촌)"
+   },
+   "lat": 37.5432,
+   "lng": 126.987,
+   "url": null,
+   "title": {
+    "en": "Organic Recipes",
+    "ko": "Organic Recipes"
+   },
+   "artists": {
+    "en": "Not confirmed",
+    "ko": "미확인"
+   },
+   "start": "2026-10-16",
+   "end": "2026-11-21",
+   "flag": {
+    "en": "Artists not confirmed; dates from a third-party listing.",
+    "ko": "참여 작가 미확인, 기간은 외부 전시 목록 기준"
+   }
+  },
+  {
+   "id": "willingndealing-white",
+   "region": "samcheong",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Space Willing N Dealing",
+    "ko": "스페이스 윌링앤딜링"
+   },
+   "lat": 37.5805,
+   "lng": 126.9705,
+   "url": null,
+   "title": {
+    "en": "Take Time to See White",
+    "ko": "Take Time to See White"
+   },
+   "artists": {
+    "en": "Not confirmed",
+    "ko": "미확인"
+   },
+   "start": "2026-10-29",
+   "end": "2026-11-21",
+   "flag": {
+    "en": "Location to confirm: the space's own site gives Jahamun-ro 48-1 (Seochon), but one listing places it in Itaewon-Hannam. Artists not confirmed.",
+    "ko": "위치 확인 필요: 공간 공식 사이트는 자하문로 48-1(서촌), 일부 목록은 이태원·한남으로 표기. 참여 작가 미확인"
+   }
+  },
+  {
+   "id": "pp-7stages",
+   "region": "pyeongchang",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Primary Practice, Buam-dong",
+    "ko": "프라이머리 프랙티스(부암동)"
+   },
+   "lat": 37.5935,
+   "lng": 126.964,
+   "url": "https://www.primarypractice.kr",
+   "title": {
+    "en": "7 Stages",
+    "ko": "7 Stages"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-10-31",
+   "end": "2026-12-06"
+  },
+  {
+   "id": "total-yearzero",
+   "region": "pyeongchang",
+   "type": "museum",
+   "venue": {
+    "en": "Total Museum of Contemporary Art",
+    "ko": "토탈미술관"
+   },
+   "lat": 37.612,
+   "lng": 126.9757,
+   "url": null,
+   "title": {
+    "en": "Korean Art Year Zero: 42 Stories",
+    "ko": "한국미술 0년: 42개의 이야기"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-10-16",
+   "end": "2027-02-28"
+  },
+  {
+   "id": "sejul-familiar",
+   "region": "pyeongchang",
+   "type": "gallery",
+   "venue": {
+    "en": "Gallery Sejul",
+    "ko": "갤러리세줄"
+   },
+   "lat": 37.6127,
+   "lng": 126.9768,
+   "url": "https://www.sejul.com",
+   "title": {
+    "en": "Strangeness in the Familiar",
+    "ko": "익숙함 속의 낯섦"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-10-17",
+   "end": "2026-11-26",
+   "unofficialEn": true
+  },
+  {
+   "id": "ropac-cragg",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Thaddaeus Ropac Seoul Fort Hill",
+    "ko": "타데우스 로팍 서울 포트힐"
+   },
+   "lat": 37.5385,
+   "lng": 127.0095,
+   "url": "https://ropac.net",
+   "title": {
+    "en": "Form Talks",
+    "ko": "형태의 대화"
+   },
+   "artists": {
+    "en": "Tony Cragg",
+    "ko": "토니 크랙"
+   },
+   "start": "2026-11-26",
+   "end": "2027-02-13"
+  },
+  {
+   "id": "ranee-vestiges",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Ranee Seoul, UN Village",
+    "ko": "라니서울(유엔빌리지)"
+   },
+   "lat": 37.5355,
+   "lng": 127.0115,
+   "url": null,
+   "title": {
+    "en": "VESTIGES: How What Remains Lingers",
+    "ko": "VESTIGES: 남겨진 것들이 머무는 방식"
+   },
+   "artists": {
+    "en": "Nam Shinoh, Hwang Wonhae",
+    "ko": "남신오, 황원해"
+   },
+   "start": "2026-10-08",
+   "end": "2026-11-27",
+   "unofficialEn": true,
+   "appointment": {
+    "en": "House gallery; past shows required booking via Naver. Confirm before visiting.",
+    "ko": "주택형 하우스 갤러리, 이전 전시는 네이버 예약제. 방문 전 확인 필요"
+   }
+  },
+  {
+   "id": "mrw-hucht",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Meyer Riegger Wolff, Hannam",
+    "ko": "마이어리거울프(한남)"
+   },
+   "lat": 37.537,
+   "lng": 127.004,
+   "url": null,
+   "title": {
+    "en": "A Body of Works",
+    "ko": "작품의 몸"
+   },
+   "artists": {
+    "en": "Anna Lea Hucht",
+    "ko": "안나 레아 후흐트"
+   },
+   "start": "2026-11-18",
+   "end": "2027-01-07"
+  },
+  {
+   "id": "twr-urbanek",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "ThisWeekendRoom",
+    "ko": "디스위켄드룸"
+   },
+   "lat": 37.5378,
+   "lng": 127.0068,
+   "url": null,
+   "title": {
+    "en": "tales of appearance",
+    "ko": "나타남의 이야기"
+   },
+   "artists": {
+    "en": "Emil Urbanek",
+    "ko": "에밀 우르바넥"
+   },
+   "start": "2026-10-17",
+   "end": "2026-11-21"
+  },
+  {
+   "id": "amado-jung",
+   "region": "hannam",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Amado Art Space",
+    "ko": "아마도예술공간"
+   },
+   "lat": 37.5352,
+   "lng": 126.9985,
+   "url": null,
+   "title": {
+    "en": "In Search of the Letter the Ghost Swallowed II",
+    "ko": "유령이 삼켜버린 편지를 찾아서 Ⅱ"
+   },
+   "artists": {
+    "en": "Jung Jungwha",
+    "ko": "정정화"
+   },
+   "start": "2026-10-30",
+   "end": "2026-11-29",
+   "unofficialEn": true
+  },
+  {
+   "id": "ganahannam-lost",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Gana Art Hannam",
+    "ko": "가나아트 한남"
+   },
+   "lat": 37.5372,
+   "lng": 127.006,
+   "url": null,
+   "title": {
+    "en": "Lost Things Wait to Be Found",
+    "ko": "유실물은 스스로 발견되지 않는다"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-10-30",
+   "end": "2026-12-01"
+  },
+  {
+   "id": "azulejo-overimmersion",
+   "region": "gangnam",
+   "type": "gallery",
+   "venue": {
+    "en": "Azulejo Gallery, Cheongdam",
+    "ko": "아줄레주 갤러리(청담)"
+   },
+   "lat": 37.5245,
+   "lng": 127.052,
+   "url": null,
+   "title": {
+    "en": "Over-immersion",
+    "ko": "과몰입 주의: Over-immersion"
+   },
+   "artists": {
+    "en": "Lee Saetbyeol, Jung Jiyoon",
+    "ko": "이샛별, 정지윤"
+   },
+   "start": "2026-11-19",
+   "end": "2026-12-15",
+   "flag": {
+    "en": "Dates from a press report whose publication year is unclear; confirm with the gallery.",
+    "ko": "보도자료 게재 연도가 불분명함, 갤러리에 기간 확인 필요"
+   }
+  },
+  {
+   "id": "sungkok-bae",
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "Sungkok Art Museum",
+    "ko": "성곡미술관"
+   },
+   "lat": 37.5713,
+   "lng": 126.9677,
+   "url": null,
+   "title": {
+    "en": "Sleepless Clearing",
+    "ko": "불면제색 不眠霽色"
+   },
+   "artists": {
+    "en": "Bae JongHeon",
+    "ko": "배종헌"
+   },
+   "start": "2026-10-16",
+   "end": "2026-11-28",
+   "unofficialEn": true
+  },
+  {
+   "id": "kumho-leap",
+   "region": "samcheong",
+   "type": "museum",
+   "venue": {
+    "en": "Kumho Museum of Art",
+    "ko": "금호미술관"
+   },
+   "lat": 37.577,
+   "lng": 126.9815,
+   "url": null,
+   "title": {
+    "en": "2026 ARKO LEAP",
+    "ko": "2026 ARKO LEAP"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-11-05",
+   "end": "2026-11-29"
+  },
+  {
+   "id": "nabi-karma",
+   "region": "central",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Art Center Nabi",
+    "ko": "아트센터 나비"
+   },
+   "lat": 37.571,
+   "lng": 126.98,
+   "url": null,
+   "title": {
+    "en": "The Dance of Karma: Weaving a New We",
+    "ko": "업의 춤: 새로운 우리를 엮다"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-11-06",
+   "end": "2026-12-12"
+  },
+  {
+   "id": "arko-collection",
+   "region": "north",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Arko Art Center",
+    "ko": "아르코미술관"
+   },
+   "lat": 37.581,
+   "lng": 127.003,
+   "url": null,
+   "title": {
+    "en": "Collection, Scenes of an Era",
+    "ko": "소장품, 시대의 장면들"
+   },
+   "artists": {
+    "en": "Collection exhibition",
+    "ko": "소장품전"
+   },
+   "start": "2026-10-16",
+   "end": "2026-12-06"
+  },
+  {
+   "id": "seaa-portrait",
+   "region": "gangnam",
+   "type": "museum",
+   "venue": {
+    "en": "Global Sae-A Art Space, S-Tower, Daechi",
+    "ko": "글로벌세아 아트스페이스(대치동 S-TOWER)"
+   },
+   "lat": 37.506,
+   "lng": 127.064,
+   "url": null,
+   "title": {
+    "en": "Modern Painting Highlights: Portrait of an Era",
+    "ko": "현대회화 하이라이트: 시대의 초상"
+   },
+   "artists": {
+    "en": "Paul Delvaux, Marc Chagall, Willem de Kooning, Yayoi Kusama, David Hockney, George Condo, Adrian Ghenie, Nicolas Party and others",
+    "ko": "폴 델보, 마르크 샤갈, 윌렘 드 쿠닝, 쿠사마 야요이, 데이비드 호크니, 조지 콘도, 아드리안 게니, 니콜라스 파티 외"
+   },
+   "start": "2026-09-15",
+   "end": "2027-01-09",
+   "unofficialEn": true
+  },
+  {
+   "id": "xlarge-hong",
+   "region": "onrequest",
+   "type": "gallery",
+   "venue": {
+    "en": "xlarge",
+    "ko": "엑스라지"
+   },
+   "lat": null,
+   "lng": null,
+   "url": "https://xlargegallery.com",
+   "title": {
+    "en": "Seven Episodes for Voice",
+    "ko": "목소리를 위한 7개의 에피소드"
+   },
+   "artists": {
+    "en": "Hong Seung-Hye",
+    "ko": "홍승혜"
+   },
+   "start": "2026-11-11",
+   "end": "2026-12-24",
+   "unofficialEn": true,
+   "appointment": {
+    "en": "Wed–Sat, 12–6 p.m., 30-minute slots booked through xlargegallery.com; no same-day bookings. The address is sent after the booking is confirmed.",
+    "ko": "수–토 12:00–18:00, 30분 단위 예약(xlargegallery.com), 당일 예약 불가. 주소는 예약 확정 후 안내"
+   }
+  },
+  {
+   "id": "third-staack",
+   "region": "seongsu",
+   "type": "gallery",
+   "venue": {
+    "en": "THE THIRD, Seongsu",
+    "ko": "더 써드, 성수"
+   },
+   "lat": 37.5448,
+   "lng": 127.0436,
+   "url": "https://thethirdgallery.com",
+   "title": {
+    "en": "TRACES of TIME",
+    "ko": "TRACES of TIME"
+   },
+   "artists": {
+    "en": "Juergen Staack",
+    "ko": "유르겐 스탁"
+   },
+   "start": "2026-10-24",
+   "end": "2026-11-28"
+  },
+  {
+   "id": "hite-closetofar",
+   "region": "gangnam",
+   "type": "nonprofit",
+   "venue": {
+    "en": "HITE Collection",
+    "ko": "하이트컬렉션"
+   },
+   "lat": 37.5225,
+   "lng": 127.0555,
+   "url": "https://www.hitecollection.com",
+   "title": {
+    "en": "Close to Far",
+    "ko": "모든 먼 것은 닫혀 있다"
+   },
+   "artists": {
+    "en": "Sollee Kim, Seoyoung, Siyoung Song, Daul Rheem, Janjaa",
+    "ko": "김솔이, 서영, 송시영, 임다울, 잔쟈"
+   },
+   "start": "2026-10-24",
+   "end": "2026-12-19"
+  },
+  {
+   "id": "lotte-delacroix",
+   "region": "gangnam",
+   "type": "museum",
+   "venue": {
+    "en": "Lotte Museum of Art, Lotte World Tower, Jamsil",
+    "ko": "롯데뮤지엄, 롯데월드타워, 잠실"
+   },
+   "lat": 37.5126,
+   "lng": 127.1025,
+   "url": "https://www.lottemuseum.com",
+   "title": {
+    "en": "From Michel Delacroix, With Love",
+    "ko": "From Michel Delacroix, With Love"
+   },
+   "artists": {
+    "en": "Michel Delacroix",
+    "ko": "미셸 들라크루아"
+   },
+   "start": "2026-12-04",
+   "end": "2027-03-07",
+   "flag": {
+    "en": "The museum's site gives the title in English only; Korean title not confirmed.",
+    "ko": "미술관 홈페이지에 영문 제목만 게재됨. 국문 제목 미확인."
+   }
+  },
+  {
+   "id": "mmcag-light",
+   "region": "gwacheon",
+   "type": "museum",
+   "venue": {
+    "en": "MMCA Gwacheon",
+    "ko": "국립현대미술관 과천"
+   },
+   "lat": 37.4307,
+   "lng": 127.001,
+   "url": "https://www.mmca.go.kr",
+   "title": {
+    "en": "40th Anniversary: Imaginations in Light",
+    "ko": "과천관 40주년 프로젝트: 빛의 상상들"
+   },
+   "artists": {
+    "en": "James Turrell, Iván Navarro, Ayoung Kim, Philippe Parreno and others",
+    "ko": "제임스 터렐, 이반 나바로, 김아영, 필립 파레노 외"
+   },
+   "start": "2026-07-10",
+   "end": "2027-10-31"
+  },
+  {
+   "id": "mmcadsg-paris",
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "MMCA Deoksugung",
+    "ko": "국립현대미술관 덕수궁"
+   },
+   "lat": 37.5658,
+   "lng": 126.9752,
+   "url": "https://www.mmca.go.kr",
+   "title": {
+    "en": "Strangers in Paris",
+    "ko": "파리의 이방인"
+   },
+   "unofficialEn": true,
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-12-17",
+   "end": "2027-05-09",
+   "flag": {
+    "en": "Participating artists not yet announced; the museum's 2026 plan describes a show on Korean artists in France, 1950s–1970s.",
+    "ko": "참여 작가 미발표. 미술관 2026년 계획상 1950–1970년대 프랑스에서 활동한 한국 작가 전시"
+   }
+  },
+  {
+   "id": "chapterii-kim",
+   "region": "yeonhui",
+   "type": "gallery",
+   "venue": {
+    "en": "Chapter II, Yeonnam-dong",
+    "ko": "챕터투(연남동)"
+   },
+   "lat": 37.5617,
+   "lng": 126.9236,
+   "url": "https://www.chapterii.org",
+   "title": {
+    "en": "Unknown",
+    "ko": "미지"
+   },
+   "artists": {
+    "en": "Kim Byoung-jin",
+    "ko": "김병진"
+   },
+   "start": "2026-11-13",
+   "end": "2026-12-24"
+  },
+  {
+   "id": "kimreeaa-leekim",
+   "region": "gangnam",
+   "type": "gallery",
+   "venue": {
+    "en": "Kimreeaa Gallery, Cheongdam",
+    "ko": "김리아갤러리(청담)"
+   },
+   "lat": 37.5265,
+   "lng": 127.0445,
+   "url": "https://www.kimreeaa.com",
+   "title": {
+    "en": "Things We Brought Home",
+    "ko": "Things We Brought Home"
+   },
+   "artists": {
+    "en": "Lee Jieun, Kim Gideon",
+    "ko": "Lee Jieun, Kim Gideon"
+   },
+   "start": "2026-11-26",
+   "end": "2026-12-23",
+   "flag": {
+    "en": "Title from a gallery guide; Korean title and Korean artist names not yet confirmed by the gallery.",
+    "ko": "전시 제목은 갤러리 안내 사이트 기준. 한글 제목과 작가 한글명은 갤러리 미확인"
+   }
+  },
+  {
+   "id": "nmk-marieantoinette",
+   "region": "hannam",
+   "type": "museum",
+   "venue": {
+    "en": "National Museum of Korea, Special Exhibition Gallery 2",
+    "ko": "국립중앙박물관 특별전시실 2"
+   },
+   "lat": 37.5239,
+   "lng": 126.9803,
+   "url": "https://www.museum.go.kr",
+   "title": {
+    "en": "Marie Antoinette Style",
+    "ko": "마리 앙투아네트 스타일"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-12-18",
+   "end": "2027-03-31",
+   "flag": {
+    "en": "Dates from a third-party listing; confirm with the museum.",
+    "ko": "기간은 외부 전시 목록 기준, 박물관 확인 필요"
+   }
+  },
+  {
+   "id": "unfoldx-2026",
+   "region": "central",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Culture Station Seoul 284",
+    "ko": "문화역서울284"
+   },
+   "lat": 37.5559,
+   "lng": 126.9723,
+   "url": null,
+   "title": {
+    "en": "Unfold X 2026: Reality Check",
+    "ko": "언폴드엑스 2026: 리얼리티 체크"
+   },
+   "artists": {
+    "en": "28 teams from eight countries, including Rachel Maclean, Ryoichi Kurokawa and Lee Jin",
+    "ko": "8개국 28팀 참여(레이첼 매클린, 료이치 쿠로카와, 이진 등)"
+   },
+   "start": "2026-11-26",
+   "end": "2026-12-09"
+  },
+  {
+   "id": "lazymike-alonetogether",
+   "region": "gangnam",
+   "type": "gallery",
+   "venue": {
+    "en": "Lazy Mike, Cheongdam",
+    "ko": "Lazy Mike, 청담"
+   },
+   "lat": 37.5245,
+   "lng": 127.0475,
+   "url": "https://lazymike.art",
+   "title": {
+    "en": "ALONE TOGETHER",
+    "ko": "ALONE TOGETHER"
+   },
+   "artists": {
+    "en": "Larissa Bates, Erin Milez, Carson Monahan, Marcelle Reinecke, Bryan Rogers, Lily Taylor",
+    "ko": "Larissa Bates, Erin Milez, Carson Monahan, Marcelle Reinecke, Bryan Rogers, Lily Taylor"
+   },
+   "start": "2026-11-17",
+   "end": "2027-01-09"
+  },
+  {
+   "id": "johyun-kimtaeksang",
+   "region": "central",
+   "type": "gallery",
+   "venue": {
+    "en": "Johyun Gallery Seoul, The Shilla Seoul arcade (B1)",
+    "ko": "조현화랑 서울, 신라호텔 아케이드(지하 1층)"
+   },
+   "lat": 37.5557,
+   "lng": 127.0053,
+   "url": "https://www.johyungallery.com",
+   "title": {
+    "en": "As It Is",
+    "ko": "그대로"
+   },
+   "artists": {
+    "en": "Kim Taek Sang",
+    "ko": "김택상"
+   },
+   "start": "2026-08-26",
+   "end": "2026-12-06",
+   "flag": {
+    "en": "End date unclear: the gallery's site gives Dec. 6, Nov. 22 and Nov. 8 in different places.",
+    "ko": "종료일 불명확: 갤러리 사이트에 12월 6일, 11월 22일, 11월 8일이 각각 다르게 표기"
+   }
+  },
+  {
+   "id": "hanmi-kimtaedong",
+   "region": "samcheong",
+   "type": "museum",
+   "venue": {
+    "en": "Museum Hanmi Samcheong, Annex",
+    "ko": "뮤지엄한미 삼청별관"
+   },
+   "lat": 37.5843,
+   "lng": 126.9815,
+   "url": "https://museumhanmi.or.kr",
+   "title": {
+    "en": "Morphing",
+    "ko": "Morphing"
+   },
+   "artists": {
+    "en": "Kim Taedong",
+    "ko": "김태동"
+   },
+   "start": "2026-11-20",
+   "end": "2027-02-14",
+   "flag": {
+    "en": "English spelling of the artist's name not confirmed by the museum.",
+    "ko": "작가 영문 표기 미확인"
+   }
+  },
+  {
+   "id": "bukseoul-kwon",
+   "region": "north",
+   "type": "museum",
+   "venue": {
+    "en": "Buk-Seoul Museum of Art (SeMA)",
+    "ko": "서울시립 북서울미술관"
+   },
+   "lat": 37.6406,
+   "lng": 127.0667,
+   "url": "https://sema.seoul.go.kr",
+   "title": {
+    "en": "Kwon Byungjun: I Embrace You",
+    "ko": "권병준: 내 마음속에 너는"
+   },
+   "artists": {
+    "en": "Kwon Byungjun",
+    "ko": "권병준"
+   },
+   "start": "2026-06-11",
+   "end": "2027-05-16"
+  },
+  {
+   "id": "drawingroom-mimul",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "drawingRoom, Seochon",
+    "ko": "드로잉룸, 서촌"
+   },
+   "lat": 37.5795,
+   "lng": 126.9685,
+   "url": "https://www.drawingroom.kr",
+   "title": {
+    "en": "Lowly Creatures",
+    "ko": "미물"
+   },
+   "artists": {
+    "en": "Kwon Soonyoung, Ham Jin",
+    "ko": "권순영, 함진"
+   },
+   "start": "2026-11-06",
+   "end": "2026-12-12",
+   "unofficialEn": true,
+   "flag": {
+    "en": "The gallery gives no English title or English artist names; spellings here are ours.",
+    "ko": "갤러리 영문 제목·작가 영문 표기 없음. 영문은 자체 번역"
+   }
+  },
+  {
+   "id": "sarubia-ryupark",
+   "region": "samcheong",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Project Space SARUBIA",
+    "ko": "프로젝트 스페이스 사루비아"
+   },
+   "lat": 37.5818,
+   "lng": 126.9716,
+   "url": "http://www.sarubia.org",
+   "title": {
+    "en": "2026 Studio Project 3: Junyeul Ryu × Sunmin Park",
+    "ko": "2026 스튜디오 프로젝트 3: 류준열×박선민"
+   },
+   "artists": {
+    "en": "Junyeul Ryu, Sunmin Park",
+    "ko": "류준열, 박선민"
+   },
+   "start": "2026-11-13",
+   "end": "2026-12-03"
+  },
+  {
+   "id": "jj-reinhardt",
+   "region": "gangnam",
+   "type": "gallery",
+   "venue": {
+    "en": "Gallery JJ, Sinsa",
+    "ko": "갤러리JJ(신사)"
+   },
+   "lat": 37.5262,
+   "lng": 127.0265,
+   "url": "https://www.galleryjj.org",
+   "title": {
+    "en": "More Familiar and Much Stranger",
+    "ko": "더 익숙하고 훨씬 낯선"
+   },
+   "artists": {
+    "en": "Susa Reinhardt",
+    "ko": "수자 라인하르트"
+   },
+   "start": "2026-12-04",
+   "end": "2027-01-16"
+  },
+  {
+   "id": "bukseoul-sound",
+   "region": "north",
+   "type": "museum",
+   "venue": {
+    "en": "Buk-Seoul Museum of Art (SeMA)",
+    "ko": "서울시립 북서울미술관"
+   },
+   "lat": 37.6406,
+   "lng": 127.0667,
+   "url": "https://sema.seoul.go.kr",
+   "title": {
+    "en": "Sound Is Always Alive",
+    "ko": "사운드는 언제나 살아있다"
+   },
+   "unofficialEn": true,
+   "artists": {
+    "en": "Krzysztof Wodiczko, LIGNA, Zorka Wollny, Christine Sun Kim and others",
+    "ko": "크시슈토프 보디츠코, 리그나, 조르카 볼니, 김 크리스틴 선 외"
+   },
+   "start": "2026-12-10",
+   "end": "2027-03-21",
+   "flag": {
+    "en": "International exchange show with about 20 artists and teams; the full list is not yet published. A Seoul city preview from January gave the title as provisional.",
+    "ko": "약 20명(팀) 참여 국제교류전. 전체 참여 작가 명단 미공개. 1월 서울시 소개 기사는 제목을 가제로 표기"
+   }
+  },
+  {
+   "id": "sema-songsuryeon",
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "Seoul Museum of Art (SeMA), Seosomun",
+    "ko": "서울시립미술관 서소문본관"
+   },
+   "lat": 37.564,
+   "lng": 126.9737,
+   "url": "https://sema.seoul.go.kr",
+   "title": {
+    "en": "Contemplation: Abstraction (Song Su-ryeon Collection Donation)",
+    "ko": "송수련컬렉션 기증기획전 관조―추상"
+   },
+   "unofficialEn": true,
+   "artists": {
+    "en": "Works donated from the Song Su-ryeon Collection",
+    "ko": "송수련컬렉션 기증 작품"
+   },
+   "start": "2026-12-17",
+   "end": "2027-03-21",
+   "flag": {
+    "en": "Title and dates from a third-party listing; not yet on the museum's site. Participating artists not announced.",
+    "ko": "제목과 기간은 외부 전시 안내 사이트 기준이며 미술관 홈페이지 미게재. 참여 작가 미발표"
+   }
+  }
+ ]
+}

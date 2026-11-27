@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://seoulart.jes-pr.com/sitemap.xml
