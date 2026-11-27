@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "regions": [
   {
    "id": "samcheong",
@@ -44,9 +44,15 @@
    "area": "seoul"
   },
   {
+   "id": "cheongdam",
+   "en": "Cheongdam",
+   "ko": "청담",
+   "area": "seoul"
+  },
+  {
    "id": "gangnam",
-   "en": "Cheongdam · Gangnam",
-   "ko": "청담·강남",
+   "en": "Gangnam · Sinsa · Daechi · Jamsil",
+   "ko": "강남·신사·대치·잠실",
    "area": "seoul"
   },
   {
@@ -1386,8 +1392,8 @@
    "start": "2026-12-18",
    "end": "2027-02-14",
    "flag": {
-    "en": "Dates from the center's 2026 program announcement; title and participating artists not yet confirmed on its site.",
-    "ko": "기간은 아르코미술관 2026년 전시계획 발표 기준. 제목과 참여 작가는 미술관 사이트에서 아직 미확인"
+    "en": "Dates from the center's 2026 program announcement and a third-party listing; the center's site gives only the four-venue program period (Nov. 5, 2026–Feb. 14, 2027). Participating artists not yet confirmed.",
+    "ko": "기간은 아르코미술관 2026년 전시계획 발표와 외부 전시 목록 기준. 미술관 사이트에는 4개 기관 통합 기간(2026. 11. 5.–2027. 2. 14.)만 게시. 참여 작가 미확인"
    }
   },
   {
@@ -1783,15 +1789,15 @@
   },
   {
    "id": "azulejo-overimmersion",
-   "region": "gangnam",
+   "region": "west",
    "type": "gallery",
    "venue": {
-    "en": "Azulejo Gallery, Cheongdam",
-    "ko": "아줄레주 갤러리(청담)"
+    "en": "Azulejo Gallery, Sinchon",
+    "ko": "아줄레주 갤러리, 신촌"
    },
-   "lat": 37.5245,
-   "lng": 127.052,
-   "url": null,
+   "lat": 37.5553,
+   "lng": 126.93,
+   "url": "http://azulejogallery.com",
    "title": {
     "en": "Over-immersion",
     "ko": "과몰입 주의: Over-immersion"
@@ -1970,7 +1976,7 @@
   },
   {
    "id": "hite-closetofar",
-   "region": "gangnam",
+   "region": "cheongdam",
    "type": "nonprofit",
    "venue": {
     "en": "HITE Collection",
@@ -2089,7 +2095,7 @@
   },
   {
    "id": "kimreeaa-leekim",
-   "region": "gangnam",
+   "region": "cheongdam",
    "type": "gallery",
    "venue": {
     "en": "Kimreeaa Gallery, Cheongdam",
@@ -2163,7 +2169,7 @@
   },
   {
    "id": "lazymike-alonetogether",
-   "region": "gangnam",
+   "region": "cheongdam",
    "type": "gallery",
    "venue": {
     "en": "Lazy Mike, Cheongdam",
@@ -2450,7 +2456,7 @@
   },
   {
    "id": "songeun-award26",
-   "region": "gangnam",
+   "region": "cheongdam",
    "type": "nonprofit",
    "venue": {
     "en": "SONGEUN",
