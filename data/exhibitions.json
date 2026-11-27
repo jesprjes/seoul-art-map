@@ -1854,15 +1854,15 @@
   },
   {
    "id": "nabi-karma",
-   "region": "central",
+   "region": "samcheong",
    "type": "nonprofit",
    "venue": {
     "en": "Art Center Nabi",
     "ko": "아트센터 나비"
    },
-   "lat": 37.571,
-   "lng": 126.98,
-   "url": null,
+   "lat": 37.5776,
+   "lng": 126.9817,
+   "url": "https://nabi.or.kr",
    "title": {
     "en": "The Dance of Karma: Weaving a New We",
     "ko": "업의 춤: 새로운 우리를 엮다"
@@ -1921,7 +1921,7 @@
   },
   {
    "id": "xlarge-hong",
-   "region": "onrequest",
+   "region": "samcheong",
    "type": "gallery",
    "venue": {
     "en": "xlarge",
@@ -1942,8 +1942,8 @@
    "end": "2026-12-24",
    "unofficialEn": true,
    "appointment": {
-    "en": "Wed–Sat, 12–6 p.m., 30-minute slots booked through xlargegallery.com; no same-day bookings. The address is sent after the booking is confirmed.",
-    "ko": "수–토 12:00–18:00, 30분 단위 예약(xlargegallery.com), 당일 예약 불가. 주소는 예약 확정 후 안내"
+    "en": "Samcheong area. Wed–Sat, 12–6 p.m., 30-minute slots booked through xlargegallery.com; no same-day bookings. The exact address is sent after the booking is confirmed.",
+    "ko": "삼청동 일대. 수–토 12:00–18:00, 30분 단위 예약(xlargegallery.com), 당일 예약 불가. 정확한 주소는 예약 확정 후 안내"
    }
   },
   {
@@ -2381,6 +2381,94 @@
     "en": "Title and dates from a third-party listing; not yet on the museum's site. Participating artists not announced.",
     "ko": "제목과 기간은 외부 전시 안내 사이트 기준이며 미술관 홈페이지 미게재. 참여 작가 미발표"
    }
+  },
+  {
+   "id": "artside-kang",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Artside Temporary (Artside Gallery), Tongui-dong",
+    "ko": "아트사이드 템포러리(아트사이드 갤러리), 통의동"
+   },
+   "lat": 37.5786,
+   "lng": 126.9718,
+   "url": "https://artside.org",
+   "title": {
+    "en": "Towards Purification",
+    "ko": "Towards Purification"
+   },
+   "artists": {
+    "en": "Kang Jun-seok",
+    "ko": "강준석"
+   },
+   "end": "2026-12-26"
+  },
+  {
+   "id": "artspace3-park",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Art Space 3",
+    "ko": "아트스페이스3"
+   },
+   "lat": 37.5785,
+   "lng": 126.9733,
+   "url": "https://artspace3.com",
+   "title": {
+    "en": "Some Things Glitter",
+    "ko": "어떤 것은 반짝이고"
+   },
+   "artists": {
+    "en": "Park Mi-hwa",
+    "ko": "박미화"
+   },
+   "start": "2026-11-11",
+   "end": "2026-12-04",
+   "unofficialEn": true
+  },
+  {
+   "id": "doosan-dec",
+   "region": "north",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Doosan Gallery, Doosan Art Center",
+    "ko": "두산아트센터 두산갤러리"
+   },
+   "lat": 37.5709,
+   "lng": 127.0006,
+   "url": "https://www.doosangallery.com",
+   "title": {
+    "en": "Doosan Gallery Group Exhibition",
+    "ko": "두산갤러리 기획전"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-12-09",
+   "end": "2027-01-30"
+  },
+  {
+   "id": "songeun-award26",
+   "region": "gangnam",
+   "type": "nonprofit",
+   "venue": {
+    "en": "SONGEUN",
+    "ko": "송은"
+   },
+   "lat": 37.5246,
+   "lng": 127.0452,
+   "url": "https://songeun.or.kr",
+   "title": {
+    "en": "The 26th SONGEUN Art Award",
+    "ko": "제26회 송은미술대상전"
+   },
+   "artists": {
+    "en": "20 finalists",
+    "ko": "본선 진출 작가 20인"
+   },
+   "start": "2026-12-16",
+   "end": "2027-02-20"
   }
  ]
 }
