@@ -45,8 +45,8 @@
   },
   {
    "id": "cheongdam",
-   "en": "Cheongdam",
-   "ko": "청담",
+   "en": "Dosan Park · Cheongdam",
+   "ko": "도산공원·청담",
    "area": "seoul"
   },
   {
@@ -829,7 +829,7 @@
   },
   {
    "id": "perrotin-ghadyanloo",
-   "region": "gangnam",
+   "region": "cheongdam",
    "type": "gallery",
    "venue": {
     "en": "Perrotin Seoul",
@@ -851,7 +851,7 @@
   },
   {
    "id": "whitecube-gates",
-   "region": "gangnam",
+   "region": "cheongdam",
    "type": "gallery",
    "venue": {
     "en": "White Cube Seoul",
