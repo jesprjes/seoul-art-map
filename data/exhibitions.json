@@ -2609,16 +2609,16 @@
    "region": "euljiro",
    "type": "gallery",
    "venue": {
-    "en": "Categorie, Euljiro",
-    "ko": "까떼고리(을지로)"
+    "en": "Categorie, 113 Samgak-dong, Jung-gu",
+    "ko": "까떼고리(중구 삼각동 113)"
    },
-   "lat": null,
-   "lng": null,
+   "lat": 37.5682,
+   "lng": 126.9858,
    "url": "https://www.categorie.org",
    "between": true,
    "flag": {
-    "en": "Venue details not yet confirmed: the space's website could not be checked, and its street address and current program are unverified.",
-    "ko": "공간 웹사이트를 확인하지 못해 주소와 현재 전시가 확인되지 않았습니다."
+    "en": "Current program not confirmed: the space's website could not be checked.",
+    "ko": "공간 웹사이트를 확인하지 못해 현재 전시가 확인되지 않았습니다."
    }
   },
   {
@@ -2712,23 +2712,19 @@
   },
   {
    "id": "bhak-venue",
-   "region": "hannam",
+   "region": "gangnam",
    "type": "gallery",
    "venue": {
-    "en": "BHAK",
-    "ko": "갤러리박 BHAK"
+    "en": "BHAK, 35 Dosan-daero 25-gil, Sinsa",
+    "ko": "갤러리박 BHAK(도산대로25길 35)"
    },
-   "lat": 37.5378,
-   "lng": 127.0042,
+   "lat": 37.5232,
+   "lng": 127.0292,
    "url": "https://galeriebhak.com",
    "between": true,
    "note": {
     "en": "Last show: Nam June Paik and Kim Ryu, White Noise (Aug. 20 – Sept. 23, 2026).",
     "ko": "직전 전시: <백남준–김류: 백색소음>(2026.8.20–9.23)"
-   },
-   "flag": {
-    "en": "Address differs by source: 19 Hannam-daero 40-gil (Frieze listing) and 322 Sowol-ro (2025 guide). Map dot uses the Hannam-daero address.",
-    "ko": "주소가 출처마다 다름: 한남대로40길 19(프리즈) / 소월로 322(2025년 가이드). 지도는 한남대로 주소 기준"
    }
   },
   {
@@ -2778,8 +2774,8 @@
    "url": "https://sangheeut.net",
    "between": true,
    "note": {
-    "en": "Last show: Organic Recipes (Oct. 16 – Nov. 21, 2026). Street address not published on the gallery's site.",
-    "ko": "직전 전시: <Organic Recipes>(2026.10.16–11.21). 갤러리 사이트에 상세 주소 미게시"
+    "en": "Last show: Organic Recipes (Oct. 16 – Nov. 21, 2026). Next show to be announced.",
+    "ko": "직전 전시: <Organic Recipes>(2026.10.16–11.21). 다음 전시 발표 예정"
    }
   },
   {
@@ -2838,20 +2834,58 @@
    "region": "west",
    "type": "museum",
    "venue": {
-    "en": "Yun Hyong-keun House, Seogyo-dong",
-    "ko": "윤형근의 집(서교동)"
+    "en": "Yun Hyong-keun House, 19-17 Wausan-ro 21-gil, Seogyo-dong",
+    "ko": "윤형근의 집(와우산로21길 19-17, 서교동)"
    },
-   "lat": null,
-   "lng": null,
+   "lat": 37.5527,
+   "lng": 126.9245,
    "url": "https://pkmgallery.com",
    "between": true,
    "note": {
-    "en": "The artist's former home and studio, opened by PKM Gallery and the Estate of Yun Hyong-keun in fall 2026. Closed for the season; reopens spring 2027.",
-    "ko": "PKM갤러리와 윤형근 에스테이트가 2026년 가을 공개한 작가의 옛 집과 작업실. 현재 시즌 종료, 2027년 봄 재개관"
+    "en": "The artist's former home and studio, opened by the Estate of Yun Hyong-keun with PKM Gallery. Its first run ended Oct. 17, 2026; it plans to open in spring and fall seasons from 2027.",
+    "ko": "윤형근 에스테이트와 PKM갤러리가 공개한 작가의 옛 집과 작업실. 첫 공개는 2026.10.17 종료, 2027년부터 봄·가을 시즌제로 운영 예정"
    },
    "appointment": {
-    "en": "Small-group visits by timed reservation.",
-    "ko": "시간대별 소규모 예약 관람"
+    "en": "Timed reservations only (four slots a day, eight visitors per slot during the 2026 run).",
+    "ko": "사전 예약제(2026년 운영 기준 하루 4회, 회차당 8명)"
+   }
+  },
+  {
+   "id": "newspring-venue",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "New Spring Project, 1F, 22 Itaewon-ro 45-gil",
+    "ko": "뉴스프링프로젝트(이태원로45길 22, 1층)"
+   },
+   "lat": 37.5375,
+   "lng": 126.9995,
+   "url": null,
+   "between": true,
+   "note": {
+    "en": "Last show found: Hojung Kim, Landscape of Earth (Aug. 25 – Sept. 23, 2026). Tue–Sat 11 a.m.–6 p.m.",
+    "ko": "마지막 확인 전시: 김호정 <대지의 풍경>(2026.8.25–9.23). 화–토 11:00–18:00"
+   }
+  },
+  {
+   "id": "hcstorage-venue",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Hyundai Card Storage, Itaewon",
+    "ko": "현대카드 스토리지(이태원)"
+   },
+   "lat": 37.5367,
+   "lng": 127.0003,
+   "url": "https://dive.hyundaicard.com/web/storage/spaceMain.hdc",
+   "between": true,
+   "note": {
+    "en": "Temporarily closed since June 1, 2026 for renovation; reopening date not yet announced.",
+    "ko": "리뉴얼 재개관을 위해 2026년 6월 1일부터 임시 휴관, 재개관일 미정"
+   },
+   "flag": {
+    "en": "Map position is approximate; street address not yet confirmed.",
+    "ko": "지도 위치는 대략적이며 상세 주소 확인 필요"
    }
   }
  ]
