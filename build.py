@@ -103,7 +103,8 @@ def main():
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(out)
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        "<url><loc>%s</loc><lastmod>%s</lastmod><changefreq>weekly</changefreq></url></urlset>\n" % (SITE, updated))
+        "<url><loc>%s</loc><lastmod>%s</lastmod><changefreq>weekly</changefreq></url>"
+        "<url><loc>%skorea/</loc><lastmod>%s</lastmod><changefreq>weekly</changefreq></url></urlset>\n" % (SITE, updated, SITE, updated))
     open(os.path.join(ROOT, "robots.txt"), "w").write("User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n" % SITE)
     print("built: %d exhibitions, %d venues, updated %s" % (n, len(venues), updated))
 
