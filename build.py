@@ -59,7 +59,7 @@ def main():
 
     n = len(shows)
     desc = ("Seoul Art Map: %d exhibitions on view now at %d museums, galleries and nonprofit spaces in Seoul and "
-            "Gyeonggi, mapped by neighborhood and updated daily. Plan what to see on your art trip to Korea. By JESPR." % (n, len(venues)))
+            "Gyeonggi, mapped by neighborhood and updated weekly. Plan what to see on your art trip to Korea. By JESPR." % (n, len(venues)))
     title = "Seoul Art Map: What's On Now in Seoul Museums and Galleries"
 
     events = []
@@ -103,7 +103,7 @@ def main():
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(out)
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        "<url><loc>%s</loc><lastmod>%s</lastmod><changefreq>daily</changefreq></url></urlset>\n" % (SITE, updated))
+        "<url><loc>%s</loc><lastmod>%s</lastmod><changefreq>weekly</changefreq></url></urlset>\n" % (SITE, updated))
     open(os.path.join(ROOT, "robots.txt"), "w").write("User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n" % SITE)
     print("built: %d exhibitions, %d venues, updated %s" % (n, len(venues), updated))
 
