@@ -2749,16 +2749,16 @@
    "region": "hannam",
    "type": "gallery",
    "venue": {
-    "en": "sangheeut, Haebangchon",
-    "ko": "상히읗(해방촌)"
+    "en": "sangheeut, 30 Sinheung-ro (Haebangchon)",
+    "ko": "상히읗(신흥로 30, 해방촌)"
    },
-   "lat": null,
-   "lng": null,
+   "lat": 37.5418,
+   "lng": 126.9893,
    "url": "https://sangheeut.net",
    "between": true,
    "note": {
-    "en": "Last show: Organic Recipes (Oct. 16 – Nov. 21, 2026). Next show to be announced.",
-    "ko": "직전 전시: <Organic Recipes>(2026.10.16–11.21). 다음 전시 발표 예정"
+    "en": "Last show: Organic Recipes (Oct. 16 – Nov. 21, 2026). Next show to be announced. Tue–Sat 11 a.m.–6 p.m., closed on public holidays.",
+    "ko": "직전 전시: <Organic Recipes>(2026.10.16–11.21). 다음 전시 발표 예정. 화–토 11:00–18:00, 공휴일 휴무"
    }
   },
   {
