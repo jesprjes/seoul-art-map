@@ -1,4 +1,4 @@
-# Seoul Art Map
+# Seoul Art On View
 
 A weekly updated map of current exhibitions at museums, galleries and nonprofit spaces in Seoul and Gyeonggi, by JESPR.
 

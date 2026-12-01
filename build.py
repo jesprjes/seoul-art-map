@@ -1,3 +1,4 @@
+import re
 #!/usr/bin/env python3
 """Build index.html, ko/index.html, sitemap.xml and robots.txt for seoulart.jes-pr.com.
 
@@ -10,6 +11,7 @@ Usage: python3 build.py   (run from the repository root)
 import datetime, html, json, os
 
 SITE = "https://seoulart.jes-pr.com/"
+INSTAGRAM = ""  # set to the full profile URL once the account exists, e.g. https://www.instagram.com/seoulartonview/
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
 
@@ -58,15 +60,15 @@ def main():
     static_list = "\n".join(parts)
 
     n = len(shows)
-    desc = ("%d exhibitions on view at %d Seoul galleries, museums and nonprofit spaces, mapped by neighborhood and "
-            "updated weekly. A visitor's guide to Seoul's art scene by JESPR." % (n, len(venues)))
-    title = "Seoul Art Map: Galleries, Museums & Exhibitions in Seoul"
+    desc = ("Seoul art map of %d exhibitions on view at %d galleries, museums and nonprofit art spaces, by neighborhood. "
+            "Updated weekly by JESPR, a global art PR agency." % (n, len(venues)))
+    title = "Seoul Art On View: Art Map of Galleries, Museums & Exhibitions"
     BY_EN = 'Provided by <a href="https://jes-pr.com/" target="_blank" rel="noopener">JESPR (제스퍼)</a>, a global art PR agency'
     BY_KO = '제공: <a href="https://jes-pr.com/" target="_blank" rel="noopener">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시'
-    ABOUT_EN = ("Seoul Art Map is a free guide to current exhibitions at Seoul galleries, museums and nonprofit art spaces, with some venues in Gyeonggi. "
+    ABOUT_EN = ("Seoul Art On View is a free Seoul art map: a guide to current exhibitions at galleries, museums and nonprofit art spaces in Seoul, with some venues in Gyeonggi. "
                 "It covers the main gallery districts: Samcheong and Bukchon, Hannam and Itaewon, Dosan Park and Cheongdam, Seongsu, and Gangnam, along with museums such as MMCA, SeMA and Leeum. "
                 "Listings are checked every week. For national and city museums elsewhere in Korea, see the Korea Public Museum Map.")
-    ABOUT_KO = ("서울 아트 맵은 서울 갤러리, 미술관, 비영리 전시 공간의 현재 전시를 정리한 무료 안내 지도입니다. 경기도 일부 공간도 포함합니다. "
+    ABOUT_KO = ("서울 전시 지도(Seoul Art On View)는 서울 갤러리, 미술관, 비영리 전시 공간의 현재 전시를 정리한 무료 안내 지도입니다. 경기도 일부 공간도 포함합니다. "
                 "삼청·북촌, 한남·이태원, 도산공원·청담, 성수, 강남 등 주요 갤러리 지역과 국립현대미술관, 서울시립미술관, 리움 같은 미술관을 다룹니다. "
                 "매주 업데이트합니다. 서울 밖 전국 국공립미술관은 전국 국공립미술관 맵에서 볼 수 있습니다.")
 
@@ -86,9 +88,15 @@ def main():
         if x.get("artists", {}).get("en"):
             ev["performer"] = {"@type": "Person", "name": x["artists"]["en"]}
         events.append(ev)
+    ORG = {"@type": "Organization", "@id": "https://jes-pr.com/#org", "name": "JESPR", "alternateName": "제스퍼",
+           "url": "https://jes-pr.com/", "description": "Global art PR agency based in Seoul."}
+    if INSTAGRAM:
+        ORG["sameAs"] = [INSTAGRAM]
     ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "WebSite", "name": "Seoul Art Map", "alternateName": ["Seoul Arts Map", "Seoul Gallery and Museum Guide"], "url": SITE, "inLanguage": ["en", "ko"],
-         "publisher": {"@type": "Organization", "name": "JESPR", "url": "https://jes-pr.com/"}},
+        {"@type": "WebSite", "@id": SITE + "#website", "name": "Seoul Art On View",
+         "alternateName": ["Seoul Art Map", "Seoul Gallery Map", "Seoul Galleries and Museums Map", "Seoul Art Guide", "Seoul exhibitions map"],
+         "description": desc, "url": SITE, "inLanguage": ["en", "ko"], "publisher": {"@id": "https://jes-pr.com/#org"}},
+        ORG,
         {"@type": "ItemList", "name": "Exhibitions on view in Seoul and Gyeonggi", "dateModified": updated,
          "numberOfItems": n,
          "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": ev} for i, ev in enumerate(events)]}]}
@@ -99,7 +107,7 @@ def main():
         '<link rel="canonical" href="%s">' % SITE,
         '<meta name="robots" content="index, follow">',
         '<meta property="og:type" content="website">',
-        '<meta property="og:site_name" content="Seoul Art Map by JESPR">',
+        '<meta property="og:site_name" content="Seoul Art On View by JESPR">',
         '<meta property="og:title" content="%s">' % e(title),
         '<meta property="og:description" content="%s">' % e(desc),
         '<meta property="og:url" content="%s">' % SITE,
@@ -140,19 +148,21 @@ def main():
             dates = ("%s–%s" % (kdate(x["start"]), kdate(x["end"]))) if x.get("start") else "%s까지" % kdate(x["end"])
             kparts.append("<li>%s%s<br>%s · %s</li>" % (title, (" · " + e(ka)) if ka and ka != kt else "", venue, dates))
         kparts.append("</ul></div>")
-    ktitle = "서울 아트 맵: 서울 갤러리·미술관 전시 지도"
-    kdesc = ("서울·경기 미술관, 갤러리, 비영리 공간의 현재 전시 %d건을 권역별 지도로 정리했습니다. 매주 업데이트합니다. 서울 전시 일정을 한 곳에서 확인하세요. 제작: JESPR." % n)
+    ktitle = "서울 전시 지도: 서울 갤러리·미술관 전시 일정 | 서울 아트 맵 Seoul Art On View"
+    kdesc = ("서울 아트 맵: 서울·경기 갤러리, 미술관, 비영리 공간의 현재 전시 %d건을 권역별 지도로 정리했습니다. 매주 업데이트합니다. 제공: JESPR(제스퍼), 글로벌 아트 홍보 에이전시." % n)
     kurl = SITE + "ko/"
     kld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "WebSite", "name": "서울 아트 맵", "alternateName": ["Seoul Art Map", "서울 전시 지도"], "url": kurl, "inLanguage": "ko",
-         "publisher": {"@type": "Organization", "name": "JESPR", "url": "https://jes-pr.com/"}}]}
+        {"@type": "WebSite", "@id": kurl + "#website", "name": "서울 전시 지도",
+         "alternateName": ["Seoul Art On View", "서울 아트 맵", "Seoul Art Map", "서울 갤러리 지도", "서울 미술관 전시 지도"],
+         "description": kdesc, "url": kurl, "inLanguage": "ko", "publisher": {"@id": "https://jes-pr.com/#org"}},
+        ORG]}
     khead = "\n".join([
         "<title>%s</title>" % ktitle,
         '<meta name="description" content="%s">' % e(kdesc),
         '<link rel="canonical" href="%s">' % kurl,
         '<meta name="robots" content="index, follow">',
         '<meta property="og:type" content="website">',
-        '<meta property="og:site_name" content="서울 아트 맵 by JESPR">',
+        '<meta property="og:site_name" content="서울 전시 지도 Seoul Art On View by JESPR">',
         '<meta property="og:title" content="%s">' % ktitle,
         '<meta property="og:description" content="%s">' % e(kdesc),
         '<meta property="og:url" content="%s">' % kurl,
@@ -171,6 +181,8 @@ def main():
         '<script>window.DEFAULT_LANG="ko";window.DATA_BASE="../";</script>',
     ])
     kout = tpl.replace('<html lang="en">', '<html lang="ko">', 1).replace("<!--SEO_HEAD-->", khead).replace("<!--STATIC_LIST-->", "\n".join(kparts)).replace("<!--ABOUT-->", e(ABOUT_KO)).replace("<!--BY-->", BY_KO)
+    kout = kout.replace('<h1 id="h-title">Seoul Art On View</h1>', '<h1 id="h-title">서울 전시 지도</h1>', 1)
+    kout = re.sub(r'(<p id="h-sub">).*?(</p>)', r'\g<1>서울 아트 맵: 서울·경기 갤러리, 미술관, 비영리 공간의 전시를 권역별로 정리했습니다. 매주 업데이트합니다.\g<2>', kout, count=1)
     os.makedirs(os.path.join(ROOT, "ko"), exist_ok=True)
     open(os.path.join(ROOT, "ko/index.html"), "w", encoding="utf-8").write(kout)
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(
