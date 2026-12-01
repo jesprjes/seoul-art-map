@@ -172,6 +172,8 @@ footer p { margin: 0; max-width: 80ch; }
 .mk[data-k="w"][aria-pressed="true"] { background: var(--card); color: #e0457b; border-color: #e0457b; }
 .mk[data-k="w"]:not([aria-pressed="true"]):hover { color: #e0457b; border-color: #e0457b; }
 .wishbtn .hrt { color: #e0457b; }
+.qbox { width: min(440px, 100%); border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 8px 16px; font: inherit; font-size: 14px; }
+.qbox:focus { outline: none; border-color: var(--ink); }
 </style>
 </head>
 <body>
@@ -190,6 +192,7 @@ footer p { margin: 0; max-width: 80ch; }
 </header>
 <div class="summary" id="summary" aria-live="polite"></div>
 <div class="filters">
+  <div class="row" id="f-search"><input type="search" id="q" class="qbox" autocomplete="off" aria-label="Search"></div>
   <div class="row" id="f-region"><span class="lbl" id="lbl-region">Area</span></div>
   <div class="row" id="f-status"><span class="lbl" id="lbl-status">Status</span></div>
   <div class="row" id="f-mark"><span class="lbl" id="lbl-mark">My list</span></div>
@@ -225,7 +228,7 @@ footer p { margin: 0; max-width: 80ch; }
       hint: "Tap a dot to see what's on at that museum. Tap a region to zoom. Pins are approximate.",
       mapsrc: "Boundaries: Statistics Korea via southkorea-maps",
       none: "No exhibitions match these filters.",
-      mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", mk_note: "Saved and seen marks stay in this browser only.",
+      sr_ph: "Search exhibition, artist or venue", mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", mk_note: "Saved and seen marks stay in this browser only.",
       foot1: "Compiled from museum websites, the national culture portal and published listings. Dates and titles can change; confirm with the venue before visiting or publishing.",
       foot2: "Items marked “To verify” have conflicting dates or titles across sources.",
       website: "Website",
@@ -247,7 +250,7 @@ footer p { margin: 0; max-width: 80ch; }
       hint: "점을 누르면 해당 미술관의 전시를, 지역을 누르면 지도가 확대됩니다. 핀 위치는 대략적입니다.",
       mapsrc: "경계: 통계청(southkorea-maps)",
       none: "조건에 맞는 전시가 없습니다.",
-      mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤어요", b_seen_done: "봤음", mk_note: "찜과 봤음 표시는 이 브라우저에만 저장됩니다.",
+      sr_ph: "전시, 작가, 공간 검색", mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤어요", b_seen_done: "봤음", mk_note: "찜과 봤음 표시는 이 브라우저에만 저장됩니다.",
       foot1: "각 공간 공식 사이트와 공개된 전시 정보를 바탕으로 정리했습니다. 일정과 제목은 바뀔 수 있으니 방문이나 보도 전 해당 공간에 확인하시기 바랍니다.",
       foot2: "‘확인 필요’ 표시는 출처마다 일정이나 제목이 다른 항목입니다.",
       website: "웹사이트",
@@ -256,7 +259,7 @@ footer p { margin: 0; max-width: 80ch; }
     }
   };
   var MON = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
-  var state = { lang: "en", region: "all", status: "all", type: "all", mark: "all", venue: null };
+  var state = { lang: "en", region: "all", status: "all", type: "all", mark: "all", venue: null, q: "" };
   var MK = "koreamuseummap-marks-v1", marks = {};
   try { marks = JSON.parse(localStorage.getItem(MK) || "{}") || {}; } catch (err) { marks = {}; }
   function saveMarks() { try { localStorage.setItem(MK, JSON.stringify(marks)); } catch (err) {} }
@@ -302,7 +305,7 @@ footer p { margin: 0; max-width: 80ch; }
 
   function active() {
     var t = today();
-    return DATA.exhibitions.map(function (e) { e._st = statusOf(e, t); return e; }).filter(function (e) { return e._st !== "ended"; });
+    return DATA.exhibitions.map(function (e) { e._st = statusOf(e, t); return e; }).filter(function (e) { return e._st !== "ended"; }).filter(matchQ);
   }
   function matchRegion(e) {
     if (state.region === "all") return true;
@@ -325,6 +328,18 @@ footer p { margin: 0; max-width: 80ch; }
     return b;
   }
   function sep() { var s = document.createElement("span"); s.className = "sep"; s.setAttribute("aria-hidden", "true"); return s; }
+
+  function matchQ(e) {
+    var q = (state.q || "").trim().toLowerCase();
+    if (!q) return true;
+    var r = regionById(e.region) || {};
+    var hay = [e.title && e.title.en, e.title && e.title.ko, e.artists && e.artists.en, e.artists && e.artists.ko, e.venue && e.venue.en, e.venue && e.venue.ko, r.en, r.ko].join(" ").toLowerCase();
+    return q.split(/\s+/).every(function (w) { return hay.indexOf(w) !== -1; });
+  }
+  (function () {
+    var qi = document.getElementById("q");
+    if (qi) qi.addEventListener("input", function () { state.q = qi.value; state.venue = null; render(); });
+  })();
 
   function renderFilters(list) {
     var L = state.lang, t = T[L];
@@ -383,7 +398,7 @@ footer p { margin: 0; max-width: 80ch; }
       b.addEventListener("click", function () {
         var st = b.getAttribute("data-st");
         state.status = (st === state.status && st !== "all") ? "all" : st;
-        if (st === "all") { state.region = "all"; state.type = "all"; state.mark = "all"; zoomTo(boundsFor("all"), true); }
+        if (st === "all") { state.region = "all"; state.type = "all"; state.mark = "all"; state.q = ""; (function () { var qi = document.getElementById("q"); if (qi) qi.value = ""; })(); zoomTo(boundsFor("all"), true); }
         state.venue = null; render();
         var lst = document.getElementById("list"); if (lst && lst.scrollIntoView) lst.scrollIntoView({ behavior: "smooth", block: "start" });
       });
@@ -568,6 +583,7 @@ footer p { margin: 0; max-width: 80ch; }
     document.getElementById("mapsrc").textContent = t.mapsrc;
     document.getElementById("foot1").textContent = t.foot1;
     document.getElementById("foot2").textContent = t.foot2 + " " + t.mk_note;
+    var qi0 = document.getElementById("q"); if (qi0) qi0.placeholder = t.sr_ph;
     var all = active();
     var wb = document.getElementById("wishbtn");
     if (wb) {
