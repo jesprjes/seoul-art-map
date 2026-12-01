@@ -60,8 +60,8 @@ def main():
     static_list = "\n".join(parts)
 
     n = len(shows)
-    desc = ("Seoul art map of %d exhibitions on view at %d galleries, museums and nonprofit art spaces, by neighborhood. "
-            "Updated weekly by JESPR, a global art PR agency." % (n, len(venues)))
+    desc = ("Seoul art map of current exhibitions at galleries and museums in Hannam, Samcheong, Cheongdam and Seongsu. "
+            "Updated weekly by JESPR, a global art PR agency.")
     title = "Seoul Art On View: Art Map of Galleries, Museums & Exhibitions"
     BY_EN = 'Provided by <a href="https://jes-pr.com/" target="_blank" rel="noopener">JESPR (제스퍼)</a>, a global art PR agency'
     BY_KO = '제공: <a href="https://jes-pr.com/" target="_blank" rel="noopener">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시'
@@ -149,7 +149,7 @@ def main():
             kparts.append("<li>%s%s<br>%s · %s</li>" % (title, (" · " + e(ka)) if ka and ka != kt else "", venue, dates))
         kparts.append("</ul></div>")
     ktitle = "서울 전시 지도: 서울 갤러리·미술관 전시 일정 | 서울 아트 맵 Seoul Art On View"
-    kdesc = ("서울 아트 맵: 서울·경기 갤러리, 미술관, 비영리 공간의 현재 전시 %d건을 권역별 지도로 정리했습니다. 매주 업데이트합니다. 제공: JESPR(제스퍼), 글로벌 아트 홍보 에이전시." % n)
+    kdesc = ("서울 아트 맵: 한남, 삼청, 청담, 성수 등 서울 갤러리와 미술관의 현재 전시를 권역별 지도로 정리했습니다. 매주 업데이트합니다. 제공: JESPR(제스퍼), 글로벌 아트 홍보 에이전시.")
     kurl = SITE + "ko/"
     kld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebSite", "@id": kurl + "#website", "name": "서울 전시 지도",
