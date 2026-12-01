@@ -58,9 +58,15 @@ def main():
     static_list = "\n".join(parts)
 
     n = len(shows)
-    desc = ("Seoul Art Map: %d exhibitions on view now at %d museums, galleries and nonprofit spaces in Seoul and "
-            "Gyeonggi, mapped by neighborhood and updated weekly. Plan what to see on your art trip to Korea. By JESPR." % (n, len(venues)))
-    title = "Seoul Art Map: What's On Now in Seoul Museums and Galleries"
+    desc = ("%d exhibitions on view at %d Seoul galleries, museums and nonprofit spaces, mapped by neighborhood and "
+            "updated weekly. A visitor's guide to Seoul's art scene by JESPR." % (n, len(venues)))
+    title = "Seoul Art Map: Galleries, Museums & Exhibitions in Seoul"
+    ABOUT_EN = ("Seoul Art Map is a free guide to current exhibitions at Seoul galleries, museums and nonprofit art spaces, with some venues in Gyeonggi. "
+                "It covers the main gallery districts: Samcheong and Bukchon, Hannam and Itaewon, Dosan Park and Cheongdam, Seongsu, and Gangnam, along with museums such as MMCA, SeMA and Leeum. "
+                "Listings are checked every week. For national and city museums elsewhere in Korea, see the Korea Public Museum Map. Compiled by JESPR, an art PR agency in Seoul.")
+    ABOUT_KO = ("서울 아트 맵은 서울 갤러리, 미술관, 비영리 전시 공간의 현재 전시를 정리한 무료 안내 지도입니다. 경기도 일부 공간도 포함합니다. "
+                "삼청·북촌, 한남·이태원, 도산공원·청담, 성수, 강남 등 주요 갤러리 지역과 국립현대미술관, 서울시립미술관, 리움 같은 미술관을 다룹니다. "
+                "매주 업데이트합니다. 서울 밖 전국 국공립미술관은 전국 국공립미술관 맵에서 볼 수 있습니다. 제작: 서울의 아트 PR 에이전시 JESPR.")
 
     events = []
     for x in shows:
@@ -79,7 +85,7 @@ def main():
             ev["performer"] = {"@type": "Person", "name": x["artists"]["en"]}
         events.append(ev)
     ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "WebSite", "name": "Seoul Art Map", "url": SITE, "inLanguage": ["en", "ko"],
+        {"@type": "WebSite", "name": "Seoul Art Map", "alternateName": ["Seoul Arts Map", "Seoul Gallery and Museum Guide"], "url": SITE, "inLanguage": ["en", "ko"],
          "publisher": {"@type": "Organization", "name": "JESPR", "url": "https://www.jes-pr.com/"}},
         {"@type": "ItemList", "name": "Exhibitions on view in Seoul and Gyeonggi", "dateModified": updated,
          "numberOfItems": n,
@@ -110,7 +116,7 @@ def main():
         '<meta name="last-modified" content="%s">' % updated,
         '<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"),
     ])
-    out = tpl.replace("<!--SEO_HEAD-->", head).replace("<!--STATIC_LIST-->", static_list)
+    out = tpl.replace("<!--SEO_HEAD-->", head).replace("<!--STATIC_LIST-->", static_list).replace("<!--ABOUT-->", e(ABOUT_EN))
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(out)
 
     # Korean page (static Korean title, description and pre-rendered list)
@@ -132,11 +138,11 @@ def main():
             dates = ("%s–%s" % (kdate(x["start"]), kdate(x["end"]))) if x.get("start") else "%s까지" % kdate(x["end"])
             kparts.append("<li>%s%s<br>%s · %s</li>" % (title, (" · " + e(ka)) if ka and ka != kt else "", venue, dates))
         kparts.append("</ul></div>")
-    ktitle = "서울 아트 맵: 서울·경기 미술관·갤러리 전시 지도"
+    ktitle = "서울 아트 맵: 서울 갤러리·미술관 전시 지도"
     kdesc = ("서울·경기 미술관, 갤러리, 비영리 공간의 현재 전시 %d건을 권역별 지도로 정리했습니다. 매주 업데이트합니다. 서울 전시 일정을 한 곳에서 확인하세요. 제작: JESPR." % n)
     kurl = SITE + "ko/"
     kld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "WebSite", "name": "서울 아트 맵", "alternateName": "Seoul Art Map", "url": kurl, "inLanguage": "ko",
+        {"@type": "WebSite", "name": "서울 아트 맵", "alternateName": ["Seoul Art Map", "서울 전시 지도"], "url": kurl, "inLanguage": "ko",
          "publisher": {"@type": "Organization", "name": "JESPR", "url": "https://www.jes-pr.com/"}}]}
     khead = "\n".join([
         "<title>%s</title>" % ktitle,
@@ -162,7 +168,7 @@ def main():
         '<script type="application/ld+json">%s</script>' % json.dumps(kld, ensure_ascii=False).replace("</", "<\\/"),
         '<script>window.DEFAULT_LANG="ko";window.DATA_BASE="../";</script>',
     ])
-    kout = tpl.replace('<html lang="en">', '<html lang="ko">', 1).replace("<!--SEO_HEAD-->", khead).replace("<!--STATIC_LIST-->", "\n".join(kparts))
+    kout = tpl.replace('<html lang="en">', '<html lang="ko">', 1).replace("<!--SEO_HEAD-->", khead).replace("<!--STATIC_LIST-->", "\n".join(kparts)).replace("<!--ABOUT-->", e(ABOUT_KO))
     os.makedirs(os.path.join(ROOT, "ko"), exist_ok=True)
     open(os.path.join(ROOT, "ko/index.html"), "w", encoding="utf-8").write(kout)
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(
