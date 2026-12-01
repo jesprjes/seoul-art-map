@@ -2605,23 +2605,6 @@
    }
   },
   {
-   "id": "categorie-venue",
-   "region": "euljiro",
-   "type": "gallery",
-   "venue": {
-    "en": "Categorie, 113 Samgak-dong, Jung-gu",
-    "ko": "까떼고리(중구 삼각동 113)"
-   },
-   "lat": 37.5682,
-   "lng": 126.9858,
-   "url": "https://www.categorie.org",
-   "between": true,
-   "flag": {
-    "en": "Current program not confirmed: the space's website could not be checked.",
-    "ko": "공간 웹사이트를 확인하지 못해 현재 전시가 확인되지 않았습니다."
-   }
-  },
-  {
    "id": "loop-venue",
    "region": "euljiro",
    "type": "nonprofit",
@@ -2887,6 +2870,28 @@
     "en": "Map position is approximate; street address not yet confirmed.",
     "ko": "지도 위치는 대략적이며 상세 주소 확인 필요"
    }
+  },
+  {
+   "id": "categorie-just",
+   "region": "euljiro",
+   "type": "gallery",
+   "venue": {
+    "en": "Categorie, 3F, 113 Samgak-dong, Jung-gu",
+    "ko": "까떼고리(중구 삼각동 113, 3층)"
+   },
+   "lat": 37.5682,
+   "lng": 126.9858,
+   "url": "https://www.categorie.org",
+   "title": {
+    "en": "Lines Touching",
+    "ko": "Lines Touching"
+   },
+   "artists": {
+    "en": "Tony Just",
+    "ko": "토니 저스트"
+   },
+   "start": "2026-11-17",
+   "end": "2026-12-12"
   }
  ]
 }
