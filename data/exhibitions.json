@@ -2892,6 +2892,40 @@
    },
    "start": "2026-11-17",
    "end": "2026-12-12"
+  },
+  {
+   "id": "cda-venue",
+   "region": "seongsu",
+   "type": "gallery",
+   "venue": {
+    "en": "CDA, 2F, 120 Achasan-ro, Seongsu",
+    "ko": "CDA(아차산로 120, 2층)"
+   },
+   "lat": 37.5442,
+   "lng": 127.0562,
+   "url": null,
+   "between": true,
+   "note": {
+    "en": "Last show: Becoming (Sept. 18 – Oct. 17, 2026).",
+    "ko": "직전 전시: <Becoming>(2026.9.18–10.17)"
+   }
+  },
+  {
+   "id": "thepage-venue",
+   "region": "seongsu",
+   "type": "gallery",
+   "venue": {
+    "en": "The Page Gallery, Galleria Foret, 32-14 Seoulsup 2-gil",
+    "ko": "더페이지갤러리(갤러리아 포레, 서울숲2길 32-14)"
+   },
+   "lat": 37.545,
+   "lng": 127.0418,
+   "url": "https://thepage-gallery.com",
+   "between": true,
+   "note": {
+    "en": "Last show: Up Against the Walls!, organized with Le Consortium, Dijon (Aug. 26 – Oct. 10, 2026). Tue–Sun 10:30 a.m.–6 p.m.",
+    "ko": "직전 전시: <Up Against the Walls!>(디종 르 콩소르시움 협업, 2026.8.26–10.10). 화–일 10:30–18:00"
+   }
   }
  ]
 }
