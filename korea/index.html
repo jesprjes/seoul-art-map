@@ -150,6 +150,13 @@ footer p { margin: 0; max-width: 80ch; }
   header.top, .summary, .filters { padding-left: 16px; padding-right: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+
+.marks { display: flex; gap: 8px; margin-top: 10px; }
+.mk { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 4px 11px; font-size: 12.5px; cursor: pointer; }
+.mk:hover { border-color: var(--ink); }
+.mk[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); font-weight: 600; }
+.card.seen { opacity: 0.6; }
+.card.seen h3 { text-decoration: line-through; text-decoration-thickness: 1px; }
 </style>
 </head>
 <body>
@@ -170,6 +177,7 @@ footer p { margin: 0; max-width: 80ch; }
 <div class="filters">
   <div class="row" id="f-region"><span class="lbl" id="lbl-region">Area</span></div>
   <div class="row" id="f-status"><span class="lbl" id="lbl-status">Status</span></div>
+  <div class="row" id="f-mark"><span class="lbl" id="lbl-mark">My list</span></div>
   <div class="row" id="f-type"><span class="lbl" id="lbl-type">Venue</span></div>
 </div>
 <main>
@@ -202,6 +210,7 @@ footer p { margin: 0; max-width: 80ch; }
       hint: "Tap a dot to see what's on at that museum. Tap a region to zoom. Pins are approximate.",
       mapsrc: "Boundaries: Statistics Korea via southkorea-maps",
       none: "No exhibitions match these filters.",
+      mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", mk_note: "Saved and seen marks stay in this browser only.",
       foot1: "Compiled from museum websites, the national culture portal and published listings. Dates and titles can change; confirm with the venue before visiting or publishing.",
       foot2: "Items marked “To verify” have conflicting dates or titles across sources.",
       website: "Website",
@@ -223,6 +232,7 @@ footer p { margin: 0; max-width: 80ch; }
       hint: "점을 누르면 해당 미술관의 전시를, 지역을 누르면 지도가 확대됩니다. 핀 위치는 대략적입니다.",
       mapsrc: "경계: 통계청(southkorea-maps)",
       none: "조건에 맞는 전시가 없습니다.",
+      mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤어요", b_seen_done: "봤음", mk_note: "찜과 봤음 표시는 이 브라우저에만 저장됩니다.",
       foot1: "각 공간 공식 사이트와 공개된 전시 정보를 바탕으로 정리했습니다. 일정과 제목은 바뀔 수 있으니 방문이나 보도 전 해당 공간에 확인하시기 바랍니다.",
       foot2: "‘확인 필요’ 표시는 출처마다 일정이나 제목이 다른 항목입니다.",
       website: "웹사이트",
@@ -231,7 +241,18 @@ footer p { margin: 0; max-width: 80ch; }
     }
   };
   var MON = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
-  var state = { lang: "en", region: "all", status: "all", type: "all", venue: null };
+  var state = { lang: "en", region: "all", status: "all", type: "all", mark: "all", venue: null };
+  var MK = "koreamuseummap-marks-v1", marks = {};
+  try { marks = JSON.parse(localStorage.getItem(MK) || "{}") || {}; } catch (err) { marks = {}; }
+  function saveMarks() { try { localStorage.setItem(MK, JSON.stringify(marks)); } catch (err) {} }
+  function markOf(e) { return marks[e.id] || {}; }
+  function matchMark(e) {
+    if (state.mark === "all") return true;
+    var m = markOf(e);
+    if (state.mark === "wish") return !!m.w;
+    if (state.mark === "seen") return !!m.s;
+    return !m.s;
+  }
   var DATA, MAP, svg, gDots, VB = { x: 0, y: 0, w: 1000, h: 1000 }, anim = null;
 
   function today() {
@@ -292,12 +313,13 @@ footer p { margin: 0; max-width: 80ch; }
 
   function renderFilters(list) {
     var L = state.lang, t = T[L];
-    var fr = document.getElementById("f-region"), fs = document.getElementById("f-status"), ft = document.getElementById("f-type");
-    [fr, fs, ft].forEach(function (el) { while (el.children.length > 1) el.removeChild(el.lastChild); });
+    var fr = document.getElementById("f-region"), fs = document.getElementById("f-status"), ft = document.getElementById("f-type"), fm = document.getElementById("f-mark");
+    [fr, fs, ft, fm].forEach(function (el) { while (el.children.length > 1) el.removeChild(el.lastChild); });
     document.getElementById("lbl-region").textContent = t.area;
     document.getElementById("lbl-status").textContent = t.status;
     document.getElementById("lbl-type").textContent = t.type;
-    var base = list.filter(function (e) { return matchStatus(e) && matchType(e); });
+    document.getElementById("lbl-mark").textContent = t.mk_label;
+    var base = list.filter(function (e) { return matchStatus(e) && matchType(e) && matchMark(e); });
     function cnt(fn) { return base.filter(fn).length; }
     fr.appendChild(chip(t.all, base.length, state.region === "all", function () { setRegion("all"); }));
     [["capital", t.a_capital], ["metro", t.a_metro], ["provinces", t.a_provinces]].forEach(function (a) {
@@ -310,12 +332,17 @@ footer p { margin: 0; max-width: 80ch; }
     });
     fr.appendChild(sep());
     var lk = document.createElement("a"); lk.className = "chip"; lk.href = "https://seoulart.jes-pr.com/"; lk.style.cssText = "text-decoration:none;display:inline-flex;align-items:center;gap:6px;background:var(--accent-soft);color:var(--accent);border-color:var(--accent);font-weight:600"; lk.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>' + esc((L === "ko" ? "서울·경기 맵" : "Seoul & Gyeonggi map")) + " \u2192"; fr.appendChild(lk);
-    var b2 = list.filter(function (e) { return matchRegion(e) && matchType(e); });
+    var b2 = list.filter(function (e) { return matchRegion(e) && matchType(e) && matchMark(e); });
     [["all", t.st_all], ["on", t.st_on], ["new", t.st_new], ["closing", t.st_closing], ["soon", t.st_soon]].forEach(function (p) {
       var n = p[0] === "all" ? b2.length : b2.filter(function (e) { var s = state.status; state.status = p[0]; var m = matchStatus(e); state.status = s; return m; }).length;
       fs.appendChild(chip(p[1], n, state.status === p[0], function () { state.status = p[0]; state.venue = null; render(); }));
     });
-    var b3 = list.filter(function (e) { return matchRegion(e) && matchStatus(e); });
+    var b3 = list.filter(function (e) { return matchRegion(e) && matchStatus(e) && matchMark(e); });
+    var b4 = list.filter(function (e) { return matchRegion(e) && matchStatus(e) && matchType(e); });
+    [["all", t.mk_all], ["wish", t.mk_wish], ["seen", t.mk_seen], ["unseen", t.mk_unseen]].forEach(function (p) {
+      var n = b4.filter(function (e) { var m = markOf(e); return p[0] === "all" ? true : p[0] === "wish" ? !!m.w : p[0] === "seen" ? !!m.s : !m.s; }).length;
+      fm.appendChild(chip(p[1], n, state.mark === p[0], function () { state.mark = p[0]; state.venue = null; render(); }));
+    });
     [["all", t.ty_all], ["national", t.national], ["metro", t.metro], ["provincial", t.provincial]].forEach(function (p) {
       var n = p[0] === "all" ? b3.length : b3.filter(function (e) { return e.type === p[0]; }).length;
       ft.appendChild(chip(p[1], n, state.type === p[0], function () { state.type = p[0]; state.venue = null; render(); }));
@@ -341,7 +368,7 @@ footer p { margin: 0; max-width: 80ch; }
       b.addEventListener("click", function () {
         var st = b.getAttribute("data-st");
         state.status = (st === state.status && st !== "all") ? "all" : st;
-        if (st === "all") { state.region = "all"; state.type = "all"; zoomTo(boundsFor("all"), true); }
+        if (st === "all") { state.region = "all"; state.type = "all"; state.mark = "all"; zoomTo(boundsFor("all"), true); }
         state.venue = null; render();
         var lst = document.getElementById("list"); if (lst && lst.scrollIntoView) lst.scrollIntoView({ behavior: "smooth", block: "start" });
       });
@@ -383,7 +410,7 @@ footer p { margin: 0; max-width: 80ch; }
       items.forEach(function (e) {
         var a = document.createElement("article");
         var sc = e._st === "on" ? "" : " s-" + e._st;
-        a.className = "card" + sc + (state.venue && keyOf(e) === state.venue ? " hl" : "");
+        a.className = "card" + sc + (markOf(e).s ? " seen" : "") + (state.venue && keyOf(e) === state.venue ? " hl" : "");
         a.id = "e-" + e.id;
         var venue = esc(e.venue[L]);
         if (e.url) venue = '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + venue + "</a>";
@@ -394,7 +421,16 @@ footer p { margin: 0; max-width: 80ch; }
           '<div class="artists">' + esc(e.artists[L]) + "</div>" +
           '<div class="dates">' + esc(range(e, L)) + "</div>") +
           (e.appointment ? '<div class="appt"><b>' + t.appt + "</b> " + esc(e.appointment[L]) + "</div>" : "") +
-          (e.flag ? '<div class="flag"><b>' + t.verify + "</b> " + esc(e.flag[L]) + "</div>" : "");
+          (e.flag ? '<div class="flag"><b>' + t.verify + "</b> " + esc(e.flag[L]) + "</div>" : "") +
+          (e._st === "between" ? "" : '<div class="marks"><button type="button" class="mk" data-k="w" aria-pressed="' + !!markOf(e).w + '">' + esc(markOf(e).w ? "\u2665 " + t.b_wished : "\u2661 " + t.b_wish) + '</button><button type="button" class="mk" data-k="s" aria-pressed="' + !!markOf(e).s + '">' + esc((markOf(e).s ? "\u2713 " + t.b_seen_done : t.b_seen)) + "</button></div>");
+        Array.prototype.forEach.call(a.querySelectorAll("button.mk"), function (btn) {
+          btn.addEventListener("click", function () {
+            var m = marks[e.id] || {}, k = btn.getAttribute("data-k");
+            if (m[k]) delete m[k]; else m[k] = 1;
+            if (m.w || m.s) marks[e.id] = m; else delete marks[e.id];
+            saveMarks(); render();
+          });
+        });
         cards.appendChild(a);
       });
       sec.appendChild(cards);
@@ -516,9 +552,9 @@ footer p { margin: 0; max-width: 80ch; }
     document.getElementById("hint").textContent = t.hint;
     document.getElementById("mapsrc").textContent = t.mapsrc;
     document.getElementById("foot1").textContent = t.foot1;
-    document.getElementById("foot2").textContent = t.foot2;
+    document.getElementById("foot2").textContent = t.foot2 + " " + t.mk_note;
     var all = active();
-    var shown = all.filter(function (e) { return matchRegion(e) && matchStatus(e) && matchType(e); });
+    var shown = all.filter(function (e) { return matchRegion(e) && matchStatus(e) && matchType(e) && matchMark(e); });
     shownCache = shown;
     renderFilters(all);
     renderSummary(all, shown);
