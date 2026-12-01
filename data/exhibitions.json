@@ -282,7 +282,7 @@
   {
    "id": "artsonje-koizumi",
    "region": "samcheong",
-   "type": "nonprofit",
+   "type": "museum",
    "venue": {
     "en": "Art Sonje Center, Space 2",
     "ko": "아트선재센터 스페이스 2"
@@ -304,7 +304,7 @@
   {
    "id": "artsonje-choi",
    "region": "samcheong",
-   "type": "nonprofit",
+   "type": "museum",
    "venue": {
     "en": "Art Sonje Center, Space 1",
     "ko": "아트선재센터 스페이스 1"
@@ -326,7 +326,7 @@
   {
    "id": "artsonje-verticals",
    "region": "samcheong",
-   "type": "nonprofit",
+   "type": "museum",
    "venue": {
     "en": "Art Sonje Center, garden and The Underground",
     "ko": "아트선재센터 야외 정원·더 언더그라운드"
@@ -348,7 +348,7 @@
   {
    "id": "artsonje-2mc1dj",
    "region": "samcheong",
-   "type": "nonprofit",
+   "type": "museum",
    "venue": {
     "en": "Art Sonje Center, Art Hall",
     "ko": "아트선재센터 아트홀"
