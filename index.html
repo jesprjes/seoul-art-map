@@ -443,7 +443,7 @@ footer p { margin: 0; max-width: 80ch; }
       fr.appendChild(chip(r[L], n, state.region === r.id, function () { setRegion(r.id); }));
     });
     fr.appendChild(sep());
-    var lk = document.createElement("a"); lk.className = "chip"; lk.href = "korea/"; lk.style.cssText = "text-decoration:none;color:inherit;display:inline-block"; lk.textContent = (L === "ko" ? "전국 국공립미술관" : "Korea: public museums") + " \u2192"; fr.appendChild(lk);
+    var lk = document.createElement("a"); lk.className = "chip"; lk.href = "korea/"; lk.style.cssText = "text-decoration:none;display:inline-flex;align-items:center;gap:6px;background:var(--accent-soft);color:var(--accent);border-color:var(--accent);font-weight:600"; lk.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>' + esc((L === "ko" ? "전국 국공립미술관" : "Korea: public museums")) + " \u2192"; fr.appendChild(lk);
     var b2 = list.filter(function (e) { return matchRegion(e) && matchType(e); });
     [["all", t.st_all], ["on", t.st_on], ["new", t.st_new], ["closing", t.st_closing], ["soon", t.st_soon]].forEach(function (p) {
       var n = p[0] === "all" ? b2.length : b2.filter(function (e) { var s = state.status; state.status = p[0]; var m = matchStatus(e); state.status = s; return m; }).length;
