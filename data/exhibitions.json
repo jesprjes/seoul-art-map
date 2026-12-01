@@ -2926,6 +2926,90 @@
     "en": "Last show: Up Against the Walls!, organized with Le Consortium, Dijon (Aug. 26 – Oct. 10, 2026). Tue–Sun 10:30 a.m.–6 p.m.",
     "ko": "직전 전시: <Up Against the Walls!>(디종 르 콩소르시움 협업, 2026.8.26–10.10). 화–일 10:30–18:00"
    }
+  },
+  {
+   "id": "gs-central-pyo",
+   "region": "central",
+   "type": "gallery",
+   "venue": {
+    "en": "Groundseesaw Central (3F Grand Central, 14 Sejong-daero)",
+    "ko": "그라운드시소 센트럴(세종대로 14 그랜드센트럴 3층)"
+   },
+   "lat": 37.556,
+   "lng": 126.972,
+   "url": "https://groundseesaw.co.kr",
+   "title": {
+    "en": "Pyo Gi-sik: How Did the Light Fall to Sparkle So Differently",
+    "ko": "표기식 사진전: 빛은 어떻게 떨어졌길래 모두 다르게 반짝여서"
+   },
+   "unofficialEn": true,
+   "artists": {
+    "en": "Pyo Gi-sik",
+    "ko": "표기식"
+   },
+   "start": "2026-09-23",
+   "end": "2027-03-01"
+  },
+  {
+   "id": "gs-yongsan-walls",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Groundseesaw Yongsan (8F Living Park, I'Park Mall, 55 Hangang-daero 23-gil)",
+    "ko": "그라운드시소 용산(한강대로23길 55 아이파크몰 리빙파크 8층)"
+   },
+   "lat": 37.5299,
+   "lng": 126.9648,
+   "url": "https://groundseesaw.co.kr",
+   "title": {
+    "en": "Brad Walls: Dynamic Lives, Art of the Moment",
+    "ko": "브래드 월스 사진전: 역동하는 삶, 찰나의 예술"
+   },
+   "unofficialEn": true,
+   "artists": {
+    "en": "Brad Walls",
+    "ko": "브래드 월스"
+   },
+   "start": "2026-09-11",
+   "end": "2027-03-01"
+  },
+  {
+   "id": "gs-hannam-venue",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Groundseesaw Hannam (B1 Nine One Hannam, 91 Hannam-daero)",
+    "ko": "그라운드시소 한남(한남대로 91 나인원 한남 지하)"
+   },
+   "lat": 37.5345,
+   "lng": 127.0078,
+   "url": "https://groundseesaw.co.kr",
+   "between": true,
+   "flag": {
+    "en": "Last show: Seongryul, Summer-Like Us (from Apr. 30, 2026). Sources give different end dates (Sept. 27 and Nov. 22); the next show is not confirmed.",
+    "ko": "직전 전시: 성률 기획전 <여름을 닮은 우리>(2026.4.30–). 종료일이 자료마다 다름(9.27, 11.22). 다음 전시 미확인"
+   },
+   "note": {
+    "en": "Daily 10 a.m.–7 p.m. (last admission 6 p.m.).",
+    "ko": "매일 10:00–19:00(입장 마감 18:00)"
+   }
+  },
+  {
+   "id": "gs-east-venue",
+   "region": "seongsu",
+   "type": "gallery",
+   "venue": {
+    "en": "Groundseesaw East (2F East Pole, 402 Achasan-ro, Gwangjin-gu)",
+    "ko": "그라운드시소 이스트(광진구 아차산로 402 이스트폴 2층)"
+   },
+   "lat": 37.5373,
+   "lng": 127.0866,
+   "url": "https://groundseesaw.co.kr",
+   "between": true,
+   "note": {
+    "en": "Last shows: Jo Eun, Today's Garden, and Lee Kihoon, Tomorrow's Paradise (July 17 – Nov. 29, 2026). Daily 10 a.m.–7 p.m.",
+    "ko": "직전 전시: 조은 원화전 <오늘의 정원>, 이기훈 원화전 <내일의 낙원>(2026.7.17–11.29). 매일 10:00–19:00"
+   }
   }
  ]
 }
