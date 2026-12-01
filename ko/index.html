@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서울 아트 맵: 서울·경기 미술관·갤러리 전시 지도</title>
+<meta name="description" content="서울·경기 미술관, 갤러리, 비영리 공간의 현재 전시 103건을 권역별 지도로 정리했습니다. 매주 업데이트합니다. 서울 전시 일정을 한 곳에서 확인하세요. 제작: JESPR.">
+<link rel="canonical" href="https://seoulart.jes-pr.com/ko/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="서울 아트 맵 by JESPR">
+<meta property="og:title" content="서울 아트 맵: 서울·경기 미술관·갤러리 전시 지도">
+<meta property="og:description" content="서울·경기 미술관, 갤러리, 비영리 공간의 현재 전시 103건을 권역별 지도로 정리했습니다. 매주 업데이트합니다. 서울 전시 일정을 한 곳에서 확인하세요. 제작: JESPR.">
+<meta property="og:url" content="https://seoulart.jes-pr.com/ko/">
+<meta property="og:image" content="https://seoulart.jes-pr.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://seoulart.jes-pr.com/og.png">
+<link rel="alternate" hreflang="en" href="https://seoulart.jes-pr.com/">
+<link rel="alternate" hreflang="ko" href="https://seoulart.jes-pr.com/ko/">
+<link rel="alternate" hreflang="x-default" href="https://seoulart.jes-pr.com/">
+<meta name="last-modified" content="2026-12-01">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "서울 아트 맵", "alternateName": "Seoul Art Map", "url": "https://seoulart.jes-pr.com/ko/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "JESPR", "url": "https://www.jes-pr.com/"}}]}</script>
+<script>window.DEFAULT_LANG="ko";window.DATA_BASE="../";</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Layout: sticky map left, region-grouped listings right; stacks on phones. */
+  --paper: #f4f5f7;
+  --ink: #15171c;
+  --muted: #646a76;
+  --line: #d8dbe1;
+  --land: #e7e9ee;
+  --land-seoul: #ffffff;
+  --accent: #2b3fd6;
+  --accent-soft: #e3e6fb;
+  --warn: #a2560b;
+  --warn-soft: #fbefdd;
+  --new: #0f7a52;
+  --new-soft: #dcf2e8;
+  --closing: #b0302a;
+  --closing-soft: #f8e1df;
+  --card: #ffffff;
+  --display: "Instrument Serif", "Times New Roman", serif;
+  --body: "IBM Plex Sans", "IBM Plex Sans KR", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #121419; --ink: #eceef2; --muted: #9aa0ac; --line: #2c3039;
+    --land: #1b1e25; --land-seoul: #242833; --accent: #8b98ff; --accent-soft: #232a55;
+    --warn: #f0b467; --warn-soft: #3a2a14; --new: #5fd3a2; --new-soft: #12352a;
+    --closing: #ff8a83; --closing-soft: #3d1c1a; --card: #181b21; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #121419; --ink: #eceef2; --muted: #9aa0ac; --line: #2c3039;
+  --land: #1b1e25; --land-seoul: #242833; --accent: #8b98ff; --accent-soft: #232a55;
+  --warn: #f0b467; --warn-soft: #3a2a14; --new: #5fd3a2; --new-soft: #12352a;
+  --closing: #ff8a83; --closing-soft: #3d1c1a; --card: #181b21; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+html[lang="ko"] body { font-family: "IBM Plex Sans KR", "IBM Plex Sans", system-ui, sans-serif; word-break: keep-all; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+header.top { padding: 28px 24px 18px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: end; justify-content: space-between; }
+.brand h1 { font-family: var(--display); font-weight: 400; font-size: clamp(30px, 4.4vw, 46px); line-height: 1.02; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+html[lang="ko"] .brand h1 { font-family: "IBM Plex Sans KR", sans-serif; font-weight: 600; font-size: clamp(26px, 3.6vw, 36px); letter-spacing: -0.02em; }
+.brand p { margin: 8px 0 0; color: var(--muted); max-width: 62ch; }
+.meta { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.stamp { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--card); }
+.lang a { text-decoration: none; padding: 5px 14px; border-radius: 999px; font-size: 13px; font-weight: 500; color: var(--muted); }
+.lang a[aria-current="true"] { background: var(--ink); color: var(--paper); }
+
+.summary { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 14px 24px; border-bottom: 1px solid var(--line); font-size: 14px; }
+.summary b { font-variant-numeric: tabular-nums; font-weight: 600; }
+.summary span { color: var(--muted); }
+.summary button.sum { all: unset; cursor: pointer; padding: 2px 0; border-bottom: 1px solid transparent; }
+.summary button.sum:hover { border-bottom-color: var(--ink); }
+.summary button.sum:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.summary button.sum[aria-pressed="true"] { border-bottom: 2px solid var(--ink); }
+.summary button.sum[aria-pressed="true"] span { color: var(--ink); }
+
+.filters { padding: 14px 24px; display: grid; gap: 10px; border-bottom: 1px solid var(--line); }
+.row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.row .lbl { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); min-width: 64px; }
+html[lang="ko"] .row .lbl { text-transform: none; letter-spacing: 0; }
+.chip { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; }
+.chip:hover { border-color: var(--ink); }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.chip .n { color: var(--muted); margin-left: 4px; font-variant-numeric: tabular-nums; }
+.chip[aria-pressed="true"] .n { color: inherit; opacity: 0.7; }
+.sep { width: 1px; height: 20px; background: var(--line); margin: 0 4px; }
+
+main { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: start; }
+.mapwrap { position: sticky; top: 0; height: 100vh; padding: 16px; border-right: 1px solid var(--line); display: flex; flex-direction: column; gap: 8px; }
+.map { flex: 1; min-height: 0; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; position: relative; }
+.map svg { width: 100%; height: 100%; display: block; touch-action: manipulation; }
+.map .muni { fill: var(--land); stroke: var(--line); }
+.map .muni.seoul { fill: var(--land-seoul); }
+.map .mlabel { fill: var(--muted); font-family: var(--body); pointer-events: none; }
+.map .dot { fill: var(--accent); stroke: var(--card); cursor: pointer; }
+.map .dot.dim { opacity: 0.18; }
+.map .dot.sel { fill: var(--ink); }
+.map .dcount { fill: #fff; font-family: var(--body); font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.maphint { font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--paper); font-size: 12px; padding: 4px 8px; border-radius: 4px; white-space: nowrap; transform: translate(-50%, -130%); display: none; }
+
+.list { padding: 8px 24px 48px; display: grid; gap: 28px; }
+.region h2 { font-family: var(--display); font-weight: 400; font-size: 26px; margin: 18px 0 2px; display: flex; align-items: baseline; gap: 10px; }
+html[lang="ko"] .region h2 { font-family: "IBM Plex Sans KR", sans-serif; font-weight: 600; font-size: 20px; }
+.region h2 small { font-family: var(--body); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.region .area { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+html[lang="ko"] .region .area { text-transform: none; letter-spacing: 0; }
+.cards { display: grid; gap: 10px; margin-top: 10px; }
+.card { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--line); border-radius: 4px; padding: 14px 16px; display: grid; gap: 4px; scroll-margin-top: 16px; }
+.card.s-new { border-left-color: var(--new); }
+.card.s-closing { border-left-color: var(--closing); }
+.card.s-soon { border-left-color: var(--accent); }
+.card.hl { outline: 2px solid var(--accent); }
+.card .top { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+.card .venue { font-size: 13px; font-weight: 500; }
+.card .venue a { text-decoration: none; border-bottom: 1px solid var(--line); }
+.card .venue a:hover { border-color: var(--ink); }
+.pill { font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.pill.s-new { background: var(--new-soft); color: var(--new); }
+.pill.s-closing { background: var(--closing-soft); color: var(--closing); }
+.pill.s-soon { background: var(--accent-soft); color: var(--accent); }
+.pill.s-on { background: var(--paper); color: var(--muted); border: 1px solid var(--line); }
+.pill.s-between { background: var(--paper); color: var(--muted); border: 1px dashed var(--line); }
+.card.s-between { border-left-color: var(--line); }
+.card.s-between h3 { color: var(--muted); font-size: 15px; font-weight: 400; }
+.note { margin-top: 4px; font-size: 13px; color: var(--muted); }
+.dot.between { fill: var(--paper); }
+.card h3 { margin: 2px 0 0; font-size: 18px; font-weight: 500; line-height: 1.3; text-wrap: balance; }
+.card h3 i { font-style: italic; }
+.card h3 .tr { font-size: 12px; font-weight: 400; color: var(--muted); font-style: normal; margin-left: 6px; white-space: nowrap; }
+.card .artists { color: var(--muted); font-size: 14px; }
+.card .dates { font-size: 13px; font-variant-numeric: tabular-nums; }
+.card .type { color: var(--muted); }
+.flag { margin-top: 4px; font-size: 13px; background: var(--warn-soft); color: var(--warn); padding: 6px 10px; border-radius: 4px; }
+.flag b { font-weight: 600; }
+.appt { margin-top: 4px; font-size: 13px; background: var(--accent-soft); color: var(--accent); padding: 6px 10px; border-radius: 4px; }
+.appt b { font-weight: 600; }
+.empty { color: var(--muted); padding: 24px 0; }
+
+footer { padding: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); display: grid; gap: 6px; }
+footer p { margin: 0; max-width: 80ch; }
+
+@media (max-width: 860px) {
+  main { grid-template-columns: 1fr; }
+  .mapwrap { position: relative; height: 62vh; min-height: 340px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .list { padding: 8px 16px 40px; }
+  header.top, .summary, .filters { padding-left: 16px; padding-right: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+
+.marks { display: flex; gap: 8px; margin-top: 10px; }
+.mk { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 4px 11px; font-size: 12.5px; cursor: pointer; }
+.mk:hover { border-color: var(--ink); }
+.mk[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); font-weight: 600; }
+.card.seen { opacity: 0.6; }
+.card.seen h3 { text-decoration: line-through; text-decoration-thickness: 1px; }
+.wishbtn { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; font-weight: 600; }
+.wishbtn:hover { border-color: var(--ink); }
+.wishbtn[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.mk[data-k="w"][aria-pressed="true"] { background: var(--card); color: #e0457b; border-color: #e0457b; }
+.mk[data-k="w"]:not([aria-pressed="true"]):hover { color: #e0457b; border-color: #e0457b; }
+.wishbtn .hrt { color: #e0457b; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1 id="h-title">Seoul Art Map</h1>
+    <p id="h-sub">What's on now at museums, galleries and nonprofit spaces in Seoul and Gyeonggi, by neighborhood. Updated weekly.</p>
+  </div>
+  <div class="meta">
+    <button type="button" class="wishbtn" id="wishbtn" aria-pressed="false"></button> <span class="stamp" id="stamp"></span>
+    <nav class="lang" aria-label="Language">
+      <a href="#en" id="l-en">EN</a>
+      <a href="#ko" id="l-ko">국문</a>
+    </nav>
+  </div>
+</header>
+<div class="summary" id="summary" aria-live="polite"></div>
+<div class="filters">
+  <div class="row" id="f-region"><span class="lbl" id="lbl-region">Area</span></div>
+  <div class="row" id="f-status"><span class="lbl" id="lbl-status">Status</span></div>
+  <div class="row" id="f-mark"><span class="lbl" id="lbl-mark">My list</span></div>
+  <div class="row" id="f-type"><span class="lbl" id="lbl-type">Venue</span></div>
+</div>
+<main>
+  <section class="mapwrap" aria-label="Map">
+    <div class="map" id="map"><div class="tip" id="tip"></div></div>
+    <div class="maphint"><span id="hint"></span><span id="mapsrc"></span></div>
+  </section>
+  <section class="list" id="list" aria-label="Exhibitions"><div class="region-static"><h2>삼청·북촌·서촌</h2><ul>
+<li><strong>&lt;2026 스튜디오 프로젝트 3: 류준열×박선민&gt;</strong> · 류준열, 박선민<br><a href="http://www.sarubia.org" rel="noopener">프로젝트 스페이스 사루비아</a> · 2026.11.13–2026.12.3</li>
+<li><strong>&lt;어떤 것은 반짝이고&gt;</strong> · 박미화<br><a href="https://artspace3.com" rel="noopener">아트스페이스3</a> · 2026.11.11–2026.12.4</li>
+<li><strong>&lt;흰 우유의 어둠&gt;</strong> · 박광수<br>학고재 · 2026.11.5–2026.12.5</li>
+<li><strong>&lt;올해의 작가상 2026&gt;</strong> · 이해민선, 이정우, 전현선, 홍진훤<br><a href="https://www.mmca.go.kr" rel="noopener">국립현대미술관 서울</a> · 2026.7.24–2026.12.6</li>
+<li><strong>&lt;2mc1dj: 사건 볼륨 3&gt;</strong> · 김희천, 이하령, 홍승택<br><a href="https://artsonje.org" rel="noopener">아트선재센터 아트홀</a> · 2026.10.27–2026.12.6</li>
+<li><strong>&lt;mustard seed garden grave&gt;</strong> · 최수련<br><a href="https://gallerychosun.com" rel="noopener">갤러리조선</a> · 2026.10.10–2026.12.9</li>
+<li><strong>&lt;업의 춤: 새로운 우리를 엮다&gt;</strong> · 단체전<br><a href="https://nabi.or.kr" rel="noopener">아트센터 나비</a> · 2026.11.6–2026.12.12</li>
+<li><strong>&lt;미물&gt;</strong> · 권순영, 함진<br><a href="https://www.drawingroom.kr" rel="noopener">드로잉룸, 서촌</a> · 2026.11.6–2026.12.12</li>
+<li><strong>&lt;(no)thing&gt;</strong> · 이명호<br><a href="https://www.galleryhyundai.com" rel="noopener">갤러리현대</a> · 2026.10.29–2026.12.20</li>
+<li><strong>&lt;목소리를 위한 7개의 에피소드&gt;</strong> · 홍승혜<br><a href="https://xlargegallery.com" rel="noopener">엑스라지</a> · 2026.11.11–2026.12.24</li>
+<li><strong>&lt;Paradise&gt;</strong> · 안창홍<br><a href="https://www.arariogallery.com" rel="noopener">아라리오갤러리 서울</a> · 2026.11.4–2026.12.26</li>
+<li><strong>&lt;Towards Purification&gt;</strong> · 강준석<br><a href="https://artside.org" rel="noopener">아트사이드 템포러리(아트사이드 갤러리), 통의동</a> · 2026.12.26까지</li>
+<li><strong>&lt;불, 어느 아카이브&gt;</strong> · 고이즈미 메이로<br><a href="https://artsonje.org" rel="noopener">아트선재센터 스페이스 2</a> · 2026.10.27–2026.12.27</li>
+<li><strong>&lt;이갈이&gt;</strong> · 최하늘<br><a href="https://artsonje.org" rel="noopener">아트선재센터 스페이스 1</a> · 2026.10.27–2026.12.27</li>
+<li><strong>&lt;버티컬즈&gt;</strong> · 7인 단체전<br><a href="https://artsonje.org" rel="noopener">아트선재센터 야외 정원·더 언더그라운드</a> · 2026.10.27–2026.12.27</li>
+<li><strong>&lt;IMAGINATIO&gt;</strong> · 박민준<br><a href="https://www.galleryhyundai.com" rel="noopener">갤러리현대</a> · 2026.11.11–2026.12.27</li>
+<li><strong>&lt;Floating I&gt;</strong> · 정영도<br><a href="https://pkmgallery.com" rel="noopener">PKM 갤러리·PKM+</a> · 2026.11.13–2026.12.30</li>
+<li><strong>&lt;세 번째 시: 에스 데블린, 다시 집으로&gt;</strong> · 에스 데블린<br>푸투라서울 · 2026.8.20–2027.1.17</li>
+<li><strong>&lt;BLANK&gt;</strong> · 제니 홀저<br><a href="https://www.kukjegallery.com" rel="noopener">국제갤러리 한옥</a> · 2026.11.19–2027.1.31</li>
+<li><strong>&lt;줄기와 마디&gt;</strong> · 이희준<br><a href="https://www.kukjegallery.com" rel="noopener">국제갤러리 K1·K2</a> · 2026.11.19–2027.1.31</li>
+<li><strong>&lt;서도호&gt;</strong><br><a href="https://www.mmca.go.kr" rel="noopener">국립현대미술관 서울</a> · 2026.8.27–2027.2.9</li>
+<li><strong>&lt;Morphing&gt;</strong> · 김태동<br><a href="https://museumhanmi.or.kr" rel="noopener">뮤지엄한미 삼청별관</a> · 2026.11.20–2027.2.14</li>
+<li><strong>&lt;The Works: Roger Ballen&gt;</strong> · 로저 발렌<br><a href="https://museumhanmi.or.kr" rel="noopener">뮤지엄한미 삼청</a> · 2026.10.16–2027.2.21</li>
+<li><strong>&lt;읽기의 기술: 종이에서 픽셀로&gt;</strong> · 단체전<br><a href="https://www.mmca.go.kr" rel="noopener">국립현대미술관 서울 6·7전시실, 전시마당</a> · 2026.11.27–2027.4.11</li>
+<li><strong>&lt;DCF COLLECTION: 대림문화재단 소장품전&gt;</strong> · 소장품전<br>대림미술관 · 2026.10.30–2027.5.30</li>
+</ul></div>
+<div class="region-static"><h2>광화문·중구</h2><ul>
+<li><strong>&lt;그대로&gt;</strong> · 김택상<br><a href="https://www.johyungallery.com" rel="noopener">조현화랑 서울, 신라호텔 아케이드(지하 1층)</a> · 2026.8.26–2026.12.6</li>
+<li><strong>&lt;언폴드엑스 2026: 리얼리티 체크&gt;</strong> · 8개국 28팀 참여(레이첼 매클린, 료이치 쿠로카와, 이진 등)<br>문화역서울284 · 2026.11.26–2026.12.9</li>
+<li><strong>&lt;I의 외침, E의 독백&gt;</strong> · 단체전<br>OCI미술관 · 2026.10.29–2026.12.17</li>
+<li><strong>&lt;게오르그 바젤리츠&gt;</strong><br>세화미술관 · 2026.8.13–2026.12.27</li>
+<li><strong>&lt;마나(MANA)&gt;</strong> · 고요손, 곽지수, 구동희, 머피염, 이형구, 정금형<br><a href="https://ilmin.org" rel="noopener">일민미술관</a> · 2026.11.25–2027.1.24</li>
+<li><strong>&lt;이상원: Seasons in Light&gt;</strong> · 이상원<br><a href="https://deptmapp.shinsegae.com/culture/gallery/exhibition/list.do" rel="noopener">신세계갤러리 본점(신세계백화점 본점, 명동)</a> · 2026.11.11–2027.1.26</li>
+<li><strong>&lt;린 허쉬만 리슨: 나의 [나]들&gt;</strong> · 린 허쉬만 리슨<br><a href="https://sema.seoul.go.kr" rel="noopener">서울시립미술관 서소문본관</a> · 2026.10.21–2027.2.21</li>
+<li><strong>&lt;현대카드 컬처프로젝트 31 웨인 티보: The Order of Things&gt;</strong> · 웨인 티보<br><a href="https://ddp.or.kr" rel="noopener">동대문디자인플라자(DDP) 뮤지엄 전시 1관</a> · 2026.9.19–2027.2.21</li>
+<li><strong>&lt;요모조모 이슬기&gt;</strong> · 이슬기<br><a href="https://sema.seoul.go.kr" rel="noopener">서울시립미술관 서소문본관</a> · 2026.11.26–2027.2.28</li>
+<li><strong>&lt;데보라 터브빌: 분위기&gt;</strong> · 데보라 터브빌<br>피크닉 · 2026.10.23–2027.2.28</li>
+<li><strong>&lt;표기식 사진전: 빛은 어떻게 떨어졌길래 모두 다르게 반짝여서&gt;</strong> · 표기식<br><a href="https://groundseesaw.co.kr" rel="noopener">그라운드시소 센트럴(세종대로 14 그랜드센트럴 3층)</a> · 2026.9.23–2027.3.1</li>
+<li><strong>&lt;송수련컬렉션 기증기획전 관조―추상&gt;</strong> · 송수련컬렉션 기증 작품<br><a href="https://sema.seoul.go.kr" rel="noopener">서울시립미술관 서소문본관</a> · 2026.12.17–2027.3.21</li>
+<li><strong>&lt;파리의 이방인&gt;</strong> · 단체전<br><a href="https://www.mmca.go.kr" rel="noopener">국립현대미술관 덕수궁</a> · 2026.12.17–2027.5.9</li>
+</ul></div>
+<div class="region-static"><h2>을지로·충무로</h2><ul>
+<li><strong>&lt;Anyway,&gt;</strong> · 이안 하, 요나스 모스바허<br>PS CENTER(을지예술센터, 창경궁로5다길 18, 3층) · 2026.11.13–2026.12.11</li>
+<li><strong>&lt;Lines Touching&gt;</strong> · 토니 저스트<br><a href="https://www.categorie.org" rel="noopener">까떼고리(중구 삼각동 113, 3층)</a> · 2026.11.17–2026.12.12</li>
+</ul></div>
+<div class="region-static"><h2>평창·부암</h2><ul>
+<li><strong>&lt;7 Stages&gt;</strong> · 단체전<br><a href="https://www.primarypractice.kr" rel="noopener">프라이머리 프랙티스(부암동)</a> · 2026.10.31–2026.12.6</li>
+<li><strong>&lt;환기미술관 하이라이트 II&gt;</strong> · 김환기<br><a href="https://whankimuseum.org" rel="noopener">환기미술관</a> · 2026.12.31까지</li>
+<li><strong>&lt;오귀원 초대전&gt;</strong> · 오귀원<br>김종영미술관 · 2026.11.13–2027.1.10</li>
+<li><strong>&lt;오윤&gt;</strong><br><a href="https://sema.seoul.go.kr" rel="noopener">서울시립 미술아카이브</a> · 2026.8.27–2027.2.14</li>
+<li><strong>&lt;한국미술 0년: 42개의 이야기&gt;</strong> · 단체전<br>토탈미술관 · 2026.10.16–2027.2.28</li>
+</ul></div>
+<div class="region-static"><h2>성북</h2><ul>
+<li><strong>&lt;상서(箱書)&gt;</strong> · 소장품전<br><a href="https://kansong.org" rel="noopener">간송미술관</a> · 2026.12.6까지</li>
+<li><strong>&lt;THE REAL REAL&gt;</strong> · Dahoon Nam<br><a href="https://www.gallerybbm.com" rel="noopener">BB&amp;M(성북동)</a> · 2026.10.31–2026.12.12</li>
+<li><strong>&lt;서세옥·서도호: 어루만지다(撫)&gt;</strong> · 서세옥, 서도호<br>성북구립미술관 · 2026.10.20–2026.12.20</li>
+<li><strong>&lt;템플&gt;</strong> · 박승모<br><a href="https://www.woosongallery.com" rel="noopener">우손갤러리 서울</a> · 2026.11.27–2027.1.30</li>
+</ul></div>
+<div class="region-static"><h2>대학로·서울 북부</h2><ul>
+<li><strong>&lt;소장품, 시대의 장면들&gt;</strong> · 소장품전<br>아르코미술관 · 2026.10.16–2026.12.6</li>
+<li><strong>&lt;포토 디스커버리 프로젝트: 기계적 시선, 접촉하여 보기&gt;</strong> · 단체전<br><a href="https://sema.seoul.go.kr" rel="noopener">서울시립 사진미술관</a> · 2026.10.28–2026.12.20</li>
+<li><strong>&lt;두산갤러리 기획전&gt;</strong> · 미발표<br><a href="https://www.doosangallery.com" rel="noopener">두산아트센터 두산갤러리</a> · 2026.12.9–2027.1.30</li>
+<li><strong>&lt;2026 ARKO LEAP&gt;</strong> · 단체전<br>아르코미술관 · 2026.12.18–2027.2.14</li>
+<li><strong>&lt;사운드는 언제나 살아있다&gt;</strong> · 크시슈토프 보디츠코, 리그나, 조르카 볼니, 김 크리스틴 선 외<br><a href="https://sema.seoul.go.kr" rel="noopener">서울시립 북서울미술관</a> · 2026.12.10–2027.3.21</li>
+<li><strong>&lt;확산의 물결&gt;</strong> · 정희섭, 문선호, 이경모, 홍순태, 장진필, 이은주<br><a href="https://sema.seoul.go.kr" rel="noopener">서울시립 사진미술관</a> · 2026.11.25–2027.3.21</li>
+<li><strong>&lt;권병준: 내 마음속에 너는&gt;</strong> · 권병준<br><a href="https://sema.seoul.go.kr" rel="noopener">서울시립 북서울미술관</a> · 2026.6.11–2027.5.16</li>
+</ul></div>
+<div class="region-static"><h2>연희</h2><ul>
+<li><strong>&lt;미지&gt;</strong> · 김병진<br><a href="https://www.chapterii.org" rel="noopener">챕터투(연남동)</a> · 2026.11.13–2026.12.24</li>
+<li><strong>&lt;박서보와 흐엉 도딘: 비움 그 충만&gt;</strong> · 박서보, 흐엉 도딘<br>박서보미술관 · 2026.8.21–2027.1.3</li>
+</ul></div>
+<div class="region-static"><h2>한남·이태원·경리단</h2><ul>
+<li><strong>&lt;유실물은 스스로 발견되지 않는다&gt;</strong> · 단체전<br>가나아트 한남 · 2026.10.30–2026.12.1</li>
+<li><strong>&lt;연옥의 사물들&gt;</strong> · 잭슨홍<br><a href="https://gallerysp.com" rel="noopener">갤러리 SP(회나무로44가길 30)</a> · 2026.11.5–2026.12.4</li>
+<li><strong>&lt;POSTFOREST&gt;</strong> · 유이치 히라코<br>갤러리바톤 · 2026.10.22–2026.12.5</li>
+<li><strong>&lt;휘청이는 새벽&gt;</strong> · 김지영<br>P21 · 2026.10.30–2026.12.12</li>
+<li><strong>&lt;새로운 연속&gt;</strong> · 김윤신<br><a href="https://www.lehmannmaupin.com" rel="noopener">리만머핀 서울</a> · 2026.11.5–2026.12.24</li>
+<li><strong>&lt;구정아: 우스모스&gt;</strong> · 구정아<br><a href="https://www.leeumhoam.org" rel="noopener">리움미술관</a> · 2026.9.5–2026.12.27</li>
+<li><strong>&lt;작품의 몸&gt;</strong> · 안나 레아 후흐트<br>마이어리거울프(한남) · 2026.11.18–2027.1.7</li>
+<li><strong>&lt;The Wild Asphalt&gt;</strong> · 팸 에블린<br><a href="https://www.pacegallery.com" rel="noopener">페이스 서울</a> · 2026.11.12–2027.1.9</li>
+<li><strong>&lt;Floating Islands&gt;</strong> · 백승아<br><a href="https://www.gladstonegallery.com" rel="noopener">글래드스톤 서울(한남)</a> · 2026.11.12–2027.1.9</li>
+<li><strong>&lt;Joy / The structure of feeling / Be with me always, take any form&gt;</strong> · 라이언 갠더<br><a href="https://www.estherschipper.com" rel="noopener">에스더쉬퍼 서울</a> · 2026.11.21–2027.1.16</li>
+<li><strong>&lt;바보&gt;</strong> · 김현진<br><a href="https://duartesequeira.com" rel="noopener">두아르트 스퀘이라 서울(한남대로20길 61-17)</a> · 2026.11.15–2027.1.16</li>
+<li><strong>&lt;Me,eyewater,The cat,and etc...&gt;</strong> · 하시즈메 유야<br><a href="https://www.whitestone-gallery.com" rel="noopener">화이트스톤갤러리 서울(소월로 70)</a> · 2026.12.6–2027.1.24</li>
+<li><strong>&lt;형태의 대화&gt;</strong> · 토니 크랙<br><a href="https://ropac.net" rel="noopener">타데우스 로팍 서울 포트힐</a> · 2026.11.26–2027.2.13</li>
+<li><strong>&lt;솔 르윗: 열린 구조&gt;</strong> · 솔 르윗<br><a href="https://apma.amorepacific.com" rel="noopener">아모레퍼시픽미술관</a> · 2026.9.1–2027.2.28</li>
+<li><strong>&lt;브래드 월스 사진전: 역동하는 삶, 찰나의 예술&gt;</strong> · 브래드 월스<br><a href="https://groundseesaw.co.kr" rel="noopener">그라운드시소 용산(한강대로23길 55 아이파크몰 리빙파크 8층)</a> · 2026.9.11–2027.3.1</li>
+<li><strong>&lt;마리 앙투아네트 스타일&gt;</strong> · 단체전<br><a href="https://www.museum.go.kr" rel="noopener">국립중앙박물관 특별전시실 2</a> · 2026.12.18–2027.3.31</li>
+<li><strong>&lt;모던 아트의 탄생: 스위스 쿤스트하우스 취리히 소장품 특별전&gt;</strong> · 모네, 마티스, 피카소, 샤갈, 브랑쿠시, 자코메티 외<br><a href="https://www.museum.go.kr" rel="noopener">국립중앙박물관 특별전시실 1</a> · 2026.11.27–2027.4.18</li>
+</ul></div>
+<div class="region-static"><h2>도산공원·청담</h2><ul>
+<li><strong>&lt;African Still Life&gt;</strong> · 시어스터 게이츠<br><a href="https://www.whitecube.com" rel="noopener">화이트 큐브 서울</a> · 2026.11.4–2026.12.18</li>
+<li><strong>&lt;모든 먼 것은 닫혀 있다&gt;</strong> · 김솔이, 서영, 송시영, 임다울, 잔쟈<br><a href="https://www.hitecollection.com" rel="noopener">하이트컬렉션</a> · 2026.10.24–2026.12.19</li>
+<li><strong>&lt;Things We Brought Home&gt;</strong> · Lee Jieun, Kim Gideon<br><a href="https://www.kimreeaa.com" rel="noopener">김리아갤러리(청담)</a> · 2026.11.26–2026.12.23</li>
+<li><strong>&lt;Paradise Opens Tomorrow&gt;</strong> · 메흐디 가디안루<br><a href="https://www.perrotin.com" rel="noopener">페로탕 서울</a> · 2026.11.5–2026.12.24</li>
+<li><strong>&lt;LUGO&gt;</strong> · 장 줄리앙<br><a href="https://deptmapp.shinsegae.com/culture/gallery/exhibition/list.do" rel="noopener">신세계갤러리 청담(분더샵 청담)</a> · 2026.12.3–2027.1.5</li>
+<li><strong>&lt;ALONE TOGETHER&gt;</strong> · Larissa Bates, Erin Milez, Carson Monahan, Marcelle Reinecke, Bryan Rogers, Lily Taylor<br><a href="https://lazymike.art" rel="noopener">Lazy Mike, 청담</a> · 2026.11.17–2027.1.9</li>
+<li><strong>&lt;제26회 송은미술대상전&gt;</strong> · 본선 진출 작가 20인<br><a href="https://songeun.or.kr" rel="noopener">송은</a> · 2026.12.16–2027.2.20</li>
+</ul></div>
+<div class="region-static"><h2>강남·신사·대치·잠실</h2><ul>
+<li><strong>&lt;시간(時間)&gt;</strong> · 소장품전<br>호림박물관 신사분관 · 2026.12.12까지</li>
+<li><strong>&lt;현대회화 하이라이트: 시대의 초상&gt;</strong> · 폴 델보, 마르크 샤갈, 윌렘 드 쿠닝, 쿠사마 야요이, 데이비드 호크니, 조지 콘도, 아드리안 게니, 니콜라스 파티 외<br>글로벌세아 아트스페이스(대치동 S-TOWER) · 2026.9.15–2027.1.9</li>
+<li><strong>&lt;더 익숙하고 훨씬 낯선&gt;</strong> · 수자 라인하르트<br><a href="https://www.galleryjj.org" rel="noopener">갤러리JJ(신사)</a> · 2026.12.4–2027.1.16</li>
+<li><strong>&lt;From Michel Delacroix, With Love&gt;</strong> · 미셸 들라크루아<br><a href="https://www.lottemuseum.com" rel="noopener">롯데뮤지엄, 롯데월드타워, 잠실</a> · 2026.12.4–2027.3.7</li>
+</ul></div>
+<div class="region-static"><h2>서초·반포</h2><ul>
+<li><strong>&lt;로딩존&gt;</strong> · 신석호, 양윤화<br><a href="https://www.isu.co.kr/kor/culture/spaceisu.jsp" rel="noopener">스페이스 이수(이수그룹 사옥 로비, 반포동)</a> · 2026.11.14–2027.1.29</li>
+</ul></div>
+<div class="region-static"><h2>성수·서울숲</h2><ul>
+<li><strong>&lt;형태의 사이&gt;</strong> · 단체전<br><a href="http://www.atelieraki.com" rel="noopener">아뜰리에 아키</a> · 2026.11.5–2026.12.19</li>
+</ul></div>
+<div class="region-static"><h2>여의도·서울 서부</h2><ul>
+<li><strong>&lt;대지로부터-Return to Mother Earth&gt;</strong> · 이하림<br><a href="http://www.kimsechoong.com" rel="noopener">김세중미술관(효창원로70길 35)</a> · 2026.11.14–2026.12.5</li>
+<li><strong>&lt;Parikalpita-혼방된 상상력의 한 형태&gt;</strong> · 김주환<br><a href="http://www.kimsechoong.com" rel="noopener">김세중미술관(효창원로70길 35)</a> · 2026.11.14–2026.12.5</li>
+<li><strong>&lt;과몰입 주의: Over-immersion&gt;</strong> · 이샛별, 정지윤<br><a href="http://azulejogallery.com" rel="noopener">아줄레주 갤러리, 신촌</a> · 2026.11.19–2026.12.15</li>
+<li><strong>&lt;친구, 그리고 이웃&gt;</strong> · 카우스<br>스페이스K 서울 · 2026.7.23–2026.12.27</li>
+<li><strong>&lt;2026 서서울미술관 뉴미디어 신진작가전: 탈피하지 못하는 뱀은&gt;</strong> · 단체전<br><a href="https://sema.seoul.go.kr" rel="noopener">서울시립 서서울미술관</a> · 2026.11.5–2027.2.28</li>
+<li><strong>&lt;조르조 모란디&gt;</strong><br>더현대 서울 ALT.1 · 2026.11.21–2027.3.1</li>
+<li><strong>&lt;정원 프로젝트: 새겨지는 것들&gt;</strong> · 김윤신, 신미경, 오묘초<br>퐁피두센터 한화 63 아우돌프 가든 · 2027.3.7까지</li>
+<li><strong>&lt;샤갈, 너머의 여정&gt;</strong> · 마르크 샤갈<br>퐁피두센터 한화 제1전시실 · 2026.11.24–2027.3.28</li>
+</ul></div>
+<div class="region-static"><h2>과천</h2><ul>
+<li><strong>&lt;위프레도 람: 새로운 신세계&gt;</strong> · 위프레도 람<br>K&amp;L 뮤지엄 · 2026.12.27까지</li>
+<li><strong>&lt;조지아 오키프와 미국 모더니즘&gt;</strong> · 조지아 오키프, 찰스 데무스, 마스든 하틀리, 존 마린, 앨프리드 스티글리츠<br><a href="https://www.mmca.go.kr" rel="noopener">국립현대미술관 과천 제2전시실</a> · 2026.11.12–2027.3.21</li>
+<li><strong>&lt;과천관 40주년 프로젝트: 빛의 상상들&gt;</strong> · 제임스 터렐, 이반 나바로, 김아영, 필립 파레노 외<br><a href="https://www.mmca.go.kr" rel="noopener">국립현대미술관 과천</a> · 2026.7.10–2027.10.31</li>
+</ul></div>
+<div class="region-static"><h2>용인·수원·안산</h2><ul>
+<li><strong>&lt;2026 아트스펙트럼 &lt;방이있고모든라디오가각기다른주파수를향하고있다&gt;&gt;</strong> · 23인(팀)<br><a href="https://www.leeumhoam.org" rel="noopener">호암미술관(용인)</a> · 2026.12.27까지</li>
+<li><strong>&lt;사랑노동아시아하기&gt;</strong> · 아시아 8개 지역 14인(팀)<br><a href="https://gmoma.ggcf.kr" rel="noopener">경기도미술관(안산)</a> · 2026.10.29–2027.2.14</li>
+<li><strong>&lt;이영일&gt;</strong><br><a href="https://suma.suwon.go.kr" rel="noopener">수원시립미술관</a> · 2026.11.24–2027.3.7</li>
+<li><strong>&lt;현대 트랜스로컬 시리즈: 하늘의 잔물결을 따라&gt;</strong> · 크리스틴 선 김, 제인 진 카이젠, 비비안 카쿠리, 비아히츠 외<br><a href="https://njp.ggcf.kr" rel="noopener">백남준아트센터(용인)</a> · 2026.11.5–2027.3.28</li>
+</ul></div></section>
+</main>
+<footer>
+  <p id="foot1"></p>
+  <p id="foot2"></p>
+</footer>
+<script>
+(function () {
+  "use strict";
+  var T = {
+    en: {
+      title: "Seoul Art Map",
+      sub: "What's on now at museums, galleries and nonprofit spaces in Seoul and Gyeonggi, by neighborhood. Updated weekly.",
+      updated: "Updated",
+      area: "Area", status: "Status", type: "Venue",
+      all: "All", seoul: "Seoul", gyeonggi: "Gyeonggi",
+      st_all: "All", st_on: "On view", st_new: "Just opened", st_soon: "Opening soon", st_closing: "Closing soon",
+      ty_all: "All", museum: "Museum", gallery: "Gallery", nonprofit: "Nonprofit",
+      through: "Through", opens: "Opens",
+      verify: "To verify:", tr: "unofficial translation", appt: "By appointment:",
+      st_between: "Between shows", betweenTitle: "No current exhibition listed. Check the venue before visiting.",
+      showing: "shown", venues: "venues", onview: "on view", soon: "opening soon", closing: "closing within 2 weeks",
+      hint: "Tap a dot to see what's on at that venue. Tap an area to zoom.",
+      mapsrc: "Boundaries: Statistics Korea via southkorea-maps",
+      none: "No exhibitions match these filters.",
+      mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", mk_note: "Saved and seen marks stay in this browser only.",
+      foot1: "Compiled from venue websites and published listings. Dates and titles can change; confirm with the venue before visiting or publishing.",
+      foot2: "Items marked “To verify” have conflicting dates or titles across sources.",
+      website: "Website",
+      days: function (n) { return n === 0 ? "Last day" : n === 1 ? "1 day left" : n + " days left"; },
+      opensIn: function (n) { return n === 1 ? "Opens tomorrow" : "Opens in " + n + " days"; }
+    },
+    ko: {
+      title: "서울 아트 맵",
+      sub: "미술관, 갤러리, 비영리 공간의 전시를 권역별로 정리했습니다.",
+      updated: "업데이트",
+      area: "권역", status: "상태", type: "공간",
+      all: "전체", seoul: "서울", gyeonggi: "경기",
+      st_all: "전체", st_on: "전시 중", st_new: "새로 개막", st_soon: "개막 예정", st_closing: "곧 종료",
+      ty_all: "전체", museum: "미술관·박물관", gallery: "갤러리", nonprofit: "비영리",
+      through: "", opens: "개막",
+      verify: "확인 필요:", tr: "", appt: "예약제:",
+      st_between: "전시 준비 중", betweenTitle: "현재 공개된 전시가 없습니다. 방문 전 공간에 확인하세요.",
+      showing: "건 표시", venues: "곳", onview: "건 전시 중", soon: "건 개막 예정", closing: "건 2주 내 종료",
+      hint: "점을 누르면 해당 공간의 전시를, 권역을 누르면 지도가 확대됩니다.",
+      mapsrc: "경계: 통계청(southkorea-maps)",
+      none: "조건에 맞는 전시가 없습니다.",
+      mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤어요", b_seen_done: "봤음", mk_note: "찜과 봤음 표시는 이 브라우저에만 저장됩니다.",
+      foot1: "각 공간 공식 사이트와 공개된 전시 정보를 바탕으로 정리했습니다. 일정과 제목은 바뀔 수 있으니 방문이나 보도 전 해당 공간에 확인하시기 바랍니다.",
+      foot2: "‘확인 필요’ 표시는 출처마다 일정이나 제목이 다른 항목입니다.",
+      website: "웹사이트",
+      days: function (n) { return n === 0 ? "오늘 종료" : n + "일 남음"; },
+      opensIn: function (n) { return n === 1 ? "내일 개막" : n + "일 후 개막"; }
+    }
+  };
+  var MON = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
+  var state = { lang: "en", region: "all", status: "all", type: "all", mark: "all", venue: null };
+  var MK = "seoulartmap-marks-v1", marks = {};
+  try { marks = JSON.parse(localStorage.getItem(MK) || "{}") || {}; } catch (err) { marks = {}; }
+  function saveMarks() { try { localStorage.setItem(MK, JSON.stringify(marks)); } catch (err) {} }
+  function markOf(e) { return marks[e.id] || {}; }
+  function matchMark(e) {
+    if (state.mark === "all") return true;
+    var m = markOf(e);
+    if (state.mark === "wish") return !!m.w;
+    if (state.mark === "seen") return !!m.s;
+    return !m.s;
+  }
+  var DATA, MAP, svg, gDots, VB = { x: 0, y: 0, w: 1000, h: 1000 }, anim = null;
+
+  function today() {
+    var s = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+    return new Date(s + "T00:00:00Z");
+  }
+  function D(s) { return s ? new Date(s + "T00:00:00Z") : null; }
+  function dayDiff(a, b) { return Math.round((b - a) / 86400000); }
+  function fmt(d, L) {
+    if (L === "ko") return d.getUTCFullYear() + "." + (d.getUTCMonth() + 1) + "." + d.getUTCDate();
+    return MON[d.getUTCMonth()] + " " + d.getUTCDate() + ", " + d.getUTCFullYear();
+  }
+  function range(e, L) {
+    var s = D(e.start), en = D(e.end);
+    if (L === "ko") return (s ? fmt(s, L) : "") + "–" + fmt(en, L);
+    if (!s) return "Through " + fmt(en, L);
+    if (s.getUTCFullYear() === en.getUTCFullYear()) return MON[s.getUTCMonth()] + " " + s.getUTCDate() + " – " + fmt(en, L);
+    return fmt(s, L) + " – " + fmt(en, L);
+  }
+  function statusOf(e, t) {
+    if (e.between) return "between";
+    var s = D(e.start), en = D(e.end);
+    if (en < t) return "ended";
+    if (s && s > t) return "soon";
+    if (dayDiff(t, en) <= 14) return "closing";
+    if (s && dayDiff(s, t) <= 14) return "new";
+    return "on";
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function proj(lng, lat) { var p = MAP.proj; return [(lng - p.lon0) * p.k * p.s, (p.lat1 - lat) * p.s]; }
+  function regionById(id) { for (var i = 0; i < DATA.regions.length; i++) if (DATA.regions[i].id === id) return DATA.regions[i]; }
+
+  function active() {
+    var t = today();
+    return DATA.exhibitions.map(function (e) { e._st = statusOf(e, t); return e; }).filter(function (e) { return e._st !== "ended"; });
+  }
+  function matchRegion(e) {
+    if (state.region === "all") return true;
+    if (state.region === "seoul" || state.region === "gyeonggi") return regionById(e.region).area === state.region;
+    return e.region === state.region;
+  }
+  function matchStatus(e) {
+    if (state.status === "all") return true;
+    if (state.status === "on") return e._st === "on" || e._st === "new" || e._st === "closing";
+    return e._st === state.status;
+  }
+  function matchType(e) { return state.type === "all" || e.type === state.type; }
+
+  function chip(label, n, pressed, onclick) {
+    var b = document.createElement("button");
+    b.className = "chip"; b.type = "button";
+    b.setAttribute("aria-pressed", pressed ? "true" : "false");
+    b.innerHTML = esc(label) + (n != null ? '<span class="n">' + n + "</span>" : "");
+    b.addEventListener("click", onclick);
+    return b;
+  }
+  function sep() { var s = document.createElement("span"); s.className = "sep"; s.setAttribute("aria-hidden", "true"); return s; }
+
+  function renderFilters(list) {
+    var L = state.lang, t = T[L];
+    var fr = document.getElementById("f-region"), fs = document.getElementById("f-status"), ft = document.getElementById("f-type"), fm = document.getElementById("f-mark");
+    [fr, fs, ft, fm].forEach(function (el) { while (el.children.length > 1) el.removeChild(el.lastChild); });
+    document.getElementById("lbl-region").textContent = t.area;
+    document.getElementById("lbl-status").textContent = t.status;
+    document.getElementById("lbl-type").textContent = t.type;
+    document.getElementById("lbl-mark").textContent = t.mk_label;
+    var base = list.filter(function (e) { return matchStatus(e) && matchType(e) && matchMark(e); });
+    function cnt(fn) { return base.filter(fn).length; }
+    fr.appendChild(chip(t.all, base.length, state.region === "all", function () { setRegion("all"); }));
+    fr.appendChild(chip(t.seoul, cnt(function (e) { return regionById(e.region).area === "seoul"; }), state.region === "seoul", function () { setRegion("seoul"); }));
+    fr.appendChild(chip(t.gyeonggi, cnt(function (e) { return regionById(e.region).area === "gyeonggi"; }), state.region === "gyeonggi", function () { setRegion("gyeonggi"); }));
+    fr.appendChild(sep());
+    DATA.regions.forEach(function (r) {
+      var n = cnt(function (e) { return e.region === r.id; });
+      fr.appendChild(chip(r[L], n, state.region === r.id, function () { setRegion(r.id); }));
+    });
+    fr.appendChild(sep());
+    var lk = document.createElement("a"); lk.className = "chip"; lk.href = (window.DATA_BASE || "") + "korea/"; lk.style.cssText = "text-decoration:none;display:inline-flex;align-items:center;gap:6px;background:var(--accent-soft);color:var(--accent);border-color:var(--accent);font-weight:600"; lk.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>' + esc((L === "ko" ? "전국 국공립미술관" : "Korea: public museums")) + " \u2192"; fr.appendChild(lk);
+    var b2 = list.filter(function (e) { return matchRegion(e) && matchType(e) && matchMark(e); });
+    [["all", t.st_all], ["on", t.st_on], ["new", t.st_new], ["closing", t.st_closing], ["soon", t.st_soon]].forEach(function (p) {
+      var n = p[0] === "all" ? b2.length : b2.filter(function (e) { var s = state.status; state.status = p[0]; var m = matchStatus(e); state.status = s; return m; }).length;
+      fs.appendChild(chip(p[1], n, state.status === p[0], function () { state.status = p[0]; state.venue = null; render(); }));
+    });
+    var b3 = list.filter(function (e) { return matchRegion(e) && matchStatus(e) && matchMark(e); });
+    var b4 = list.filter(function (e) { return matchRegion(e) && matchStatus(e) && matchType(e); });
+    [["all", t.mk_all], ["wish", t.mk_wish], ["seen", t.mk_seen], ["unseen", t.mk_unseen]].forEach(function (p) {
+      var n = b4.filter(function (e) { var m = markOf(e); return p[0] === "all" ? true : p[0] === "wish" ? !!m.w : p[0] === "seen" ? !!m.s : !m.s; }).length;
+      fm.appendChild(chip(p[1], n, state.mark === p[0], function () { state.mark = p[0]; state.venue = null; render(); }));
+    });
+    [["all", t.ty_all], ["museum", t.museum], ["gallery", t.gallery], ["nonprofit", t.nonprofit]].forEach(function (p) {
+      var n = p[0] === "all" ? b3.length : b3.filter(function (e) { return e.type === p[0]; }).length;
+      ft.appendChild(chip(p[1], n, state.type === p[0], function () { state.type = p[0]; state.venue = null; render(); }));
+    });
+  }
+
+  function setRegion(id) { state.region = id; state.venue = null; render(); zoomTo(boundsFor(id), true); }
+
+  function renderSummary(all, shown) {
+    var t = T[state.lang], L = state.lang;
+    var venues = {}; shown.forEach(function (e) { venues[e.venue.en.split(",")[0]] = 1; });
+    var on = all.filter(function (e) { return e._st !== "soon" && e._st !== "between"; }).length;
+    var soon = all.filter(function (e) { return e._st === "soon"; }).length;
+    var cl = all.filter(function (e) { return e._st === "closing"; }).length;
+    var el = document.getElementById("summary");
+    var sep = L === "ko" ? "" : " ";
+    var first = L === "ko" ? t.showing + " · " + Object.keys(venues).length + t.venues : t.showing + " at " + Object.keys(venues).length + " " + t.venues;
+    function item(st, n, label) {
+      return '<button type="button" class="sum" data-st="' + st + '" aria-pressed="' + (state.status === st) + '"><b>' + n + "</b>" + sep + "<span>" + label + "</span></button>";
+    }
+    el.innerHTML = item("all", shown.length, first) + item("on", on, t.onview) + item("soon", soon, t.soon) + item("closing", cl, t.closing);
+    Array.prototype.forEach.call(el.querySelectorAll("button.sum"), function (b) {
+      b.addEventListener("click", function () {
+        var st = b.getAttribute("data-st");
+        state.status = (st === state.status && st !== "all") ? "all" : st;
+        if (st === "all") { state.region = "all"; state.type = "all"; state.mark = "all"; zoomTo(boundsFor("all"), true); }
+        state.venue = null; render();
+        var lst = document.getElementById("list"); if (lst && lst.scrollIntoView) lst.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+  }
+
+  function pillText(e) {
+    var t = T[state.lang], tdy = today();
+    if (e._st === "between") return t.st_between;
+    if (e._st === "soon") return t.opensIn(dayDiff(tdy, D(e.start)));
+    if (e._st === "closing") return t.days(dayDiff(tdy, D(e.end)));
+    if (e._st === "new") return t.st_new;
+    return t.st_on;
+  }
+
+  function titleHTML(e) {
+    var L = state.lang, t = T[L];
+    if (L === "ko") return "&lt;" + esc(e.title.ko) + "&gt;";
+    return "<i>" + esc(e.title.en) + "</i>" + (e.unofficialEn ? '<span class="tr">(' + t.tr + ")</span>" : "");
+  }
+
+  function renderList(shown) {
+    var L = state.lang, t = T[L];
+    var el = document.getElementById("list");
+    el.innerHTML = "";
+    if (!shown.length) { el.innerHTML = '<p class="empty">' + t.none + "</p>"; return; }
+    var order = { closing: 0, new: 1, on: 2, soon: 3, between: 4 };
+    DATA.regions.forEach(function (r) {
+      var items = shown.filter(function (e) { return e.region === r.id; });
+      if (!items.length) return;
+      items.sort(function (a, b) {
+        if (a._st === "between" || b._st === "between") { if (a._st !== b._st) return order[a._st] - order[b._st]; return a.venue.en < b.venue.en ? -1 : 1; }
+        if (a._st === "soon" || b._st === "soon") { if (a._st !== b._st) return order[a._st] - order[b._st]; if (a._st === "soon") return D(a.start) - D(b.start); }
+        return D(a.end) - D(b.end);
+      });
+      var sec = document.createElement("section"); sec.className = "region"; sec.id = "r-" + r.id;
+      sec.innerHTML = '<div class="area">' + (r.area === "seoul" ? t.seoul : t.gyeonggi) + "</div><h2>" + esc(r[L]) + " <small>" + items.length + "</small></h2>";
+      var cards = document.createElement("div"); cards.className = "cards";
+      items.forEach(function (e) {
+        var a = document.createElement("article");
+        var sc = e._st === "on" ? "" : " s-" + e._st;
+        a.className = "card" + sc + (markOf(e).s ? " seen" : "") + (state.venue && keyOf(e) === state.venue ? " hl" : "");
+        a.id = "e-" + e.id;
+        var venue = esc(e.venue[L]);
+        if (e.url) venue = '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + venue + "</a>";
+        a.innerHTML =
+          '<div class="top"><span class="venue">' + venue + ' <span class="type">· ' + t[e.type] + '</span></span><span class="pill s-' + e._st + '">' + esc(pillText(e)) + "</span></div>" +
+          (e._st === "between" ? "<h3>" + esc(t.betweenTitle) + "</h3>" + (e.note ? '<div class="note">' + esc(e.note[L]) + "</div>" : "") :
+          "<h3>" + titleHTML(e) + "</h3>" +
+          '<div class="artists">' + esc(e.artists[L]) + "</div>" +
+          '<div class="dates">' + esc(range(e, L)) + "</div>") +
+          (e.appointment ? '<div class="appt"><b>' + t.appt + "</b> " + esc(e.appointment[L]) + "</div>" : "") +
+          (e.flag ? '<div class="flag"><b>' + t.verify + "</b> " + esc(e.flag[L]) + "</div>" : "") +
+          (e._st === "between" ? "" : '<div class="marks"><button type="button" class="mk" data-k="w" aria-pressed="' + !!markOf(e).w + '">' + esc(markOf(e).w ? "\u2665 " + t.b_wished : "\u2661 " + t.b_wish) + '</button><button type="button" class="mk" data-k="s" aria-pressed="' + !!markOf(e).s + '">' + esc((markOf(e).s ? "\u2713 " + t.b_seen_done : t.b_seen)) + "</button></div>");
+        Array.prototype.forEach.call(a.querySelectorAll("button.mk"), function (btn) {
+          btn.addEventListener("click", function () {
+            var m = marks[e.id] || {}, k = btn.getAttribute("data-k");
+            if (m[k]) delete m[k]; else m[k] = 1;
+            if (m.w || m.s) marks[e.id] = m; else delete marks[e.id];
+            saveMarks(); render();
+          });
+        });
+        cards.appendChild(a);
+      });
+      sec.appendChild(cards);
+      el.appendChild(sec);
+    });
+  }
+
+  function keyOf(e) { return e.lat == null ? "nomap-" + e.id : e.lat.toFixed(4) + "," + e.lng.toFixed(4); }
+
+  // ---------- map ----------
+  var NS = "http://www.w3.org/2000/svg";
+  function mk(tag, attrs) { var n = document.createElementNS(NS, tag); for (var k in attrs) n.setAttribute(k, attrs[k]); return n; }
+  var LABELS = { "Gwacheon-si": 1, "Yongin-si": 1, "Suwon-si": 1, "Ansan-si": 1, "Seongnam-si": 1, "Goyang-si": 1, "Anyang-si": 1, "Hanam-si": 1, "Guri-si": 1, "Bucheon-si": 1, "Uiwang-si": 1, "Gwangmyeong-si": 1, "Hwaseong-si": 1, "Siheung-si": 1, "Gunpo-si": 1 };
+  var labelEls = [];
+  function buildMap() {
+    var host = document.getElementById("map");
+    svg = mk("svg", { viewBox: "0 0 " + MAP.w + " " + MAP.h, role: "img", "aria-label": "Map of Seoul and Gyeonggi" });
+    var gLand = mk("g", {}), gLab = mk("g", {});
+    var merged = {};
+    MAP.features.forEach(function (f) {
+      var p = mk("path", { d: f.d, "class": "muni" + (f.seoul ? " seoul" : ""), "vector-effect": "non-scaling-stroke", "stroke-width": "0.8" });
+      gLand.appendChild(p);
+      var base = f.en.replace(/(-si)(.*)$/, "$1");
+      if (LABELS[base] && !merged[base]) { merged[base] = { ko: f.ko.replace(/^(.+?시).*$/, "$1"), en: base.replace("-si", ""), xs: [], ys: [] }; }
+      if (LABELS[base]) { merged[base].xs.push(f.cx); merged[base].ys.push(f.cy); }
+      if (f.seoul) {
+        var tx = mk("text", { x: f.cx, y: f.cy, "class": "mlabel", "text-anchor": "middle", "data-seoul": "1" });
+        tx._en = f.en.replace("-gu", ""); tx._ko = f.ko; gLab.appendChild(tx); labelEls.push(tx);
+      }
+    });
+    Object.keys(merged).forEach(function (k) {
+      var m = merged[k];
+      var cx = m.xs.reduce(function (a, b) { return a + b; }, 0) / m.xs.length, cy = m.ys.reduce(function (a, b) { return a + b; }, 0) / m.ys.length;
+      var tx = mk("text", { x: cx, y: cy, "class": "mlabel", "text-anchor": "middle" });
+      tx._en = m.en; tx._ko = m.ko; gLab.appendChild(tx); labelEls.push(tx);
+    });
+    gDots = mk("g", {});
+    svg.appendChild(gLand); svg.appendChild(gLab); svg.appendChild(gDots);
+    host.insertBefore(svg, host.firstChild);
+  }
+
+  function boundsFor(id) {
+    var pts = DATA.exhibitions.filter(function (e) {
+      if (id === "all") return true;
+      var r = regionById(e.region);
+      if (id === "seoul" || id === "gyeonggi") return r.area === id;
+      return e.region === id;
+    }).filter(function (e) { return e.lat != null; }).map(function (e) { return proj(e.lng, e.lat); });
+    if (!pts.length) return { x: 0, y: 0, w: MAP.w, h: MAP.h };
+    var x0 = Math.min.apply(null, pts.map(function (p) { return p[0]; })), x1 = Math.max.apply(null, pts.map(function (p) { return p[0]; }));
+    var y0 = Math.min.apply(null, pts.map(function (p) { return p[1]; })), y1 = Math.max.apply(null, pts.map(function (p) { return p[1]; }));
+    var w = Math.max(x1 - x0, 40), h = Math.max(y1 - y0, 40), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+    var host = document.getElementById("map").getBoundingClientRect();
+    var ar = host.width / Math.max(host.height, 1) || 1;
+    w *= 1.35; h *= 1.35;
+    if (w / h > ar) h = w / ar; else w = h * ar;
+    return { x: cx - w / 2, y: cy - h / 2, w: w, h: h };
+  }
+
+  function setVB(b) { VB = b; svg.setAttribute("viewBox", b.x + " " + b.y + " " + b.w + " " + b.h); drawDots(); }
+  function zoomTo(b, animate) {
+    if (anim) cancelAnimationFrame(anim);
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!animate || reduce) { setVB(b); return; }
+    var a = VB, t0 = performance.now(), dur = 450;
+    function step(now) {
+      var k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+      setVB({ x: a.x + (b.x - a.x) * e, y: a.y + (b.y - a.y) * e, w: a.w + (b.w - a.w) * e, h: a.h + (b.h - a.h) * e });
+      if (k < 1) anim = requestAnimationFrame(step);
+    }
+    anim = requestAnimationFrame(step);
+  }
+
+  var shownCache = [];
+  function drawDots() {
+    if (!gDots) return;
+    while (gDots.firstChild) gDots.removeChild(gDots.firstChild);
+    var host = document.getElementById("map").getBoundingClientRect();
+    var upp = VB.w / Math.max(host.width, 1); // svg units per css px
+    var showSeoulLabels = upp < 0.9;
+    labelEls.forEach(function (tx) {
+      var isSeoul = tx.getAttribute("data-seoul") === "1";
+      tx.style.display = isSeoul && !showSeoulLabels ? "none" : "";
+      tx.setAttribute("font-size", (isSeoul ? 10 : 11.5) * upp);
+      tx.textContent = state.lang === "ko" ? tx._ko : tx._en;
+    });
+    var groups = {};
+    shownCache.forEach(function (e) { if (e.lat == null) return; var k = keyOf(e); (groups[k] = groups[k] || { e: e, items: [] }).items.push(e); });
+    var all = {};
+    DATA.exhibitions.forEach(function (e) { all[keyOf(e)] = e; });
+    Object.keys(groups).forEach(function (k) {
+      var g = groups[k], p = proj(g.e.lng, g.e.lat), n = g.items.length;
+      var r = (n > 1 ? 9 : 6.5) * upp;
+      var c = mk("circle", { cx: p[0], cy: p[1], r: r, "class": "dot" + (g.items.every(function (x) { return x._st === "between"; }) ? " between" : "") + (state.venue === k ? " sel" : "") + (state.venue && state.venue !== k ? " dim" : ""), "stroke-width": 1.5 * upp, tabindex: "0", role: "button" });
+      var name = g.e.venue[state.lang].split(/,| /)[0] === "" ? g.e.venue[state.lang] : g.e.venue[state.lang].replace(/,.*$/, "");
+      c.setAttribute("aria-label", name + " (" + n + ")");
+      c.addEventListener("click", function () { selectVenue(k); });
+      c.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); selectVenue(k); } });
+      c.addEventListener("mouseenter", function () { showTip(name + " · " + n, p); });
+      c.addEventListener("mouseleave", hideTip);
+      gDots.appendChild(c);
+      if (n > 1) { var tx = mk("text", { x: p[0], y: p[1], "class": "dcount", "font-size": 10 * upp }); tx.textContent = n; gDots.appendChild(tx); }
+    });
+  }
+  function showTip(text, p) {
+    var tip = document.getElementById("tip"), host = document.getElementById("map").getBoundingClientRect();
+    tip.textContent = text; tip.style.display = "block";
+    tip.style.left = ((p[0] - VB.x) / VB.w * host.width) + "px";
+    tip.style.top = ((p[1] - VB.y) / VB.h * host.height) + "px";
+  }
+  function hideTip() { document.getElementById("tip").style.display = "none"; }
+  function selectVenue(k) {
+    state.venue = state.venue === k ? null : k;
+    render();
+    if (state.venue) {
+      var first = shownCache.filter(function (e) { return keyOf(e) === k; })[0];
+      var el = first && document.getElementById("e-" + first.id);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  }
+
+  // ---------- render ----------
+  function render() {
+    var L = state.lang, t = T[L];
+    document.documentElement.lang = L;
+    document.title = L === "ko" ? "서울 아트 맵: 서울·경기 미술관·갤러리 전시 지도" : "Seoul Art Map: What's On in Seoul and Gyeonggi Museums and Galleries";
+    document.getElementById("h-title").textContent = t.title;
+    document.getElementById("h-sub").textContent = t.sub;
+    document.getElementById("l-en").setAttribute("aria-current", L === "en" ? "true" : "false");
+    document.getElementById("l-ko").setAttribute("aria-current", L === "ko" ? "true" : "false");
+    document.getElementById("stamp").textContent = t.updated + " " + fmt(D(DATA.updated), L);
+    document.getElementById("hint").textContent = t.hint;
+    document.getElementById("mapsrc").textContent = t.mapsrc;
+    document.getElementById("foot1").textContent = t.foot1;
+    document.getElementById("foot2").textContent = t.foot2 + " " + t.mk_note;
+    var all = active();
+    var wb = document.getElementById("wishbtn");
+    if (wb) {
+      var wn = all.filter(function (e) { return !!markOf(e).w; }).length;
+      wb.innerHTML = '<span class="hrt">\u2665</span> ' + (L === "ko" ? "찜한 전시" : "Saved") + " " + wn;
+      wb.setAttribute("aria-pressed", state.mark === "wish" ? "true" : "false");
+      wb.onclick = function () {
+        if (state.mark === "wish") { state.mark = "all"; }
+        else { state.mark = "wish"; state.region = "all"; state.status = "all"; state.type = "all"; zoomTo(boundsFor("all"), true); }
+        state.venue = null; render();
+      };
+    }
+    var shown = all.filter(function (e) { return matchRegion(e) && matchStatus(e) && matchType(e) && matchMark(e); });
+    shownCache = shown;
+    renderFilters(all);
+    renderSummary(all, shown);
+    renderList(shown);
+    drawDots();
+  }
+
+  function readHash() {
+    var h = (location.hash || "").replace("#", "");
+    if (h === "ko" || h === "en") return h;
+    if (window.DEFAULT_LANG) return window.DEFAULT_LANG;
+    var nav = (navigator.language || "en").toLowerCase();
+    return nav.indexOf("ko") === 0 ? "ko" : "en";
+  }
+  window.addEventListener("hashchange", function () { state.lang = readHash(); render(); });
+  window.addEventListener("resize", function () { zoomTo(boundsFor(state.region), false); });
+
+  Promise.all([
+    fetch((window.DATA_BASE || "") + "data/exhibitions.json").then(function (r) { return r.json(); }),
+    fetch((window.DATA_BASE || "") + "data/map.json").then(function (r) { return r.json(); })
+  ]).then(function (res) {
+    DATA = res[0]; MAP = res[1];
+    state.lang = readHash();
+    buildMap();
+    render();
+    zoomTo(boundsFor("all"), false);
+  }).catch(function () {
+    document.getElementById("list").innerHTML = '<p class="empty">Could not load exhibition data. Reload the page to try again.</p>';
+  });
+})();
+</script>
+</body>
+</html>
+
+</body></html>
