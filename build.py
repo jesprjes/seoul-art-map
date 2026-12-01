@@ -61,14 +61,14 @@ def main():
     desc = ("%d exhibitions on view at %d Seoul galleries, museums and nonprofit spaces, mapped by neighborhood and "
             "updated weekly. A visitor's guide to Seoul's art scene by JESPR." % (n, len(venues)))
     title = "Seoul Art Map: Galleries, Museums & Exhibitions in Seoul"
-    BY_EN = 'Operated by <a href="https://www.jes-pr.com/" target="_blank" rel="noopener">JESPR</a> (제스퍼), an international art PR agency in Seoul.'
-    BY_KO = '운영: <a href="https://www.jes-pr.com/" target="_blank" rel="noopener">JESPR(제스퍼)</a>, 서울의 국제 아트 PR 에이전시'
+    BY_EN = 'Provided by <a href="https://jes-pr.com/" target="_blank" rel="noopener">JESPR (제스퍼)</a>, a global art PR agency'
+    BY_KO = '제공: <a href="https://jes-pr.com/" target="_blank" rel="noopener">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시'
     ABOUT_EN = ("Seoul Art Map is a free guide to current exhibitions at Seoul galleries, museums and nonprofit art spaces, with some venues in Gyeonggi. "
                 "It covers the main gallery districts: Samcheong and Bukchon, Hannam and Itaewon, Dosan Park and Cheongdam, Seongsu, and Gangnam, along with museums such as MMCA, SeMA and Leeum. "
-                "Listings are checked every week. For national and city museums elsewhere in Korea, see the Korea Public Museum Map. Compiled by JESPR, an art PR agency in Seoul.")
+                "Listings are checked every week. For national and city museums elsewhere in Korea, see the Korea Public Museum Map.")
     ABOUT_KO = ("서울 아트 맵은 서울 갤러리, 미술관, 비영리 전시 공간의 현재 전시를 정리한 무료 안내 지도입니다. 경기도 일부 공간도 포함합니다. "
                 "삼청·북촌, 한남·이태원, 도산공원·청담, 성수, 강남 등 주요 갤러리 지역과 국립현대미술관, 서울시립미술관, 리움 같은 미술관을 다룹니다. "
-                "매주 업데이트합니다. 서울 밖 전국 국공립미술관은 전국 국공립미술관 맵에서 볼 수 있습니다. 제작: 서울의 아트 PR 에이전시 JESPR.")
+                "매주 업데이트합니다. 서울 밖 전국 국공립미술관은 전국 국공립미술관 맵에서 볼 수 있습니다.")
 
     events = []
     for x in shows:
@@ -88,7 +88,7 @@ def main():
         events.append(ev)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebSite", "name": "Seoul Art Map", "alternateName": ["Seoul Arts Map", "Seoul Gallery and Museum Guide"], "url": SITE, "inLanguage": ["en", "ko"],
-         "publisher": {"@type": "Organization", "name": "JESPR", "url": "https://www.jes-pr.com/"}},
+         "publisher": {"@type": "Organization", "name": "JESPR", "url": "https://jes-pr.com/"}},
         {"@type": "ItemList", "name": "Exhibitions on view in Seoul and Gyeonggi", "dateModified": updated,
          "numberOfItems": n,
          "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": ev} for i, ev in enumerate(events)]}]}
@@ -145,7 +145,7 @@ def main():
     kurl = SITE + "ko/"
     kld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebSite", "name": "서울 아트 맵", "alternateName": ["Seoul Art Map", "서울 전시 지도"], "url": kurl, "inLanguage": "ko",
-         "publisher": {"@type": "Organization", "name": "JESPR", "url": "https://www.jes-pr.com/"}}]}
+         "publisher": {"@type": "Organization", "name": "JESPR", "url": "https://jes-pr.com/"}}]}
     khead = "\n".join([
         "<title>%s</title>" % ktitle,
         '<meta name="description" content="%s">' % e(kdesc),

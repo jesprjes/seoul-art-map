@@ -23,7 +23,7 @@
 <link rel="alternate" hreflang="ko" href="https://seoulart.jes-pr.com/ko/">
 <link rel="alternate" hreflang="x-default" href="https://seoulart.jes-pr.com/">
 <meta name="last-modified" content="2026-12-01">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "서울 아트 맵", "alternateName": ["Seoul Art Map", "서울 전시 지도"], "url": "https://seoulart.jes-pr.com/ko/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "JESPR", "url": "https://www.jes-pr.com/"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "서울 아트 맵", "alternateName": ["Seoul Art Map", "서울 전시 지도"], "url": "https://seoulart.jes-pr.com/ko/", "inLanguage": "ko", "publisher": {"@type": "Organization", "name": "JESPR", "url": "https://jes-pr.com/"}}]}</script>
 <script>window.DEFAULT_LANG="ko";window.DATA_BASE="../";</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -181,6 +181,9 @@ footer p { margin: 0; max-width: 80ch; }
 .card .go { margin-top: 8px; font-size: 13px; }
 .card .go a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
 .card .go a:hover { color: var(--ink); border-color: var(--ink); }
+.brand .by { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+.brand .by a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+.brand .by a:hover { border-color: var(--ink); }
 </style>
 </head>
 <body>
@@ -188,6 +191,7 @@ footer p { margin: 0; max-width: 80ch; }
   <div class="brand">
     <h1 id="h-title">Seoul Art Map</h1>
     <p id="h-sub">What's on now at museums, galleries and nonprofit spaces in Seoul and Gyeonggi, by neighborhood. Updated weekly.</p>
+    <p id="by" class="by">제공: <a href="https://jes-pr.com/" target="_blank" rel="noopener">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시</p>
   </div>
   <div class="meta">
     <button type="button" class="wishbtn" id="wishbtn" aria-pressed="false"></button> <span class="stamp" id="stamp"></span>
@@ -345,8 +349,7 @@ footer p { margin: 0; max-width: 80ch; }
 </ul></div></section>
 </main>
 <footer>
-  <p id="about">서울 아트 맵은 서울 갤러리, 미술관, 비영리 전시 공간의 현재 전시를 정리한 무료 안내 지도입니다. 경기도 일부 공간도 포함합니다. 삼청·북촌, 한남·이태원, 도산공원·청담, 성수, 강남 등 주요 갤러리 지역과 국립현대미술관, 서울시립미술관, 리움 같은 미술관을 다룹니다. 매주 업데이트합니다. 서울 밖 전국 국공립미술관은 전국 국공립미술관 맵에서 볼 수 있습니다. 제작: 서울의 아트 PR 에이전시 JESPR.</p>
-  <p id="by">운영: <a href="https://www.jes-pr.com/" target="_blank" rel="noopener">JESPR(제스퍼)</a>, 서울의 국제 아트 PR 에이전시</p>
+  <p id="about">서울 아트 맵은 서울 갤러리, 미술관, 비영리 전시 공간의 현재 전시를 정리한 무료 안내 지도입니다. 경기도 일부 공간도 포함합니다. 삼청·북촌, 한남·이태원, 도산공원·청담, 성수, 강남 등 주요 갤러리 지역과 국립현대미술관, 서울시립미술관, 리움 같은 미술관을 다룹니다. 매주 업데이트합니다. 서울 밖 전국 국공립미술관은 전국 국공립미술관 맵에서 볼 수 있습니다.</p>
   <p id="foot1"></p>
   <p id="foot2"></p>
 </footer>
@@ -369,8 +372,8 @@ footer p { margin: 0; max-width: 80ch; }
       hint: "Tap a dot to see what's on at that venue. Tap an area to zoom.",
       mapsrc: "Boundaries: Statistics Korea via southkorea-maps",
       none: "No exhibitions match these filters.",
-      sr_ph: "Search exhibition, artist or venue", dir: "Directions", by: "Operated by <a href=\"https://www.jes-pr.com/\" target=\"_blank\" rel=\"noopener\">JESPR</a> (제스퍼), an international art PR agency in Seoul.", mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", mk_note: "Saved and seen marks stay in this browser only.",
-      about: "Seoul Art Map is a free guide to current exhibitions at Seoul galleries, museums and nonprofit art spaces, with some venues in Gyeonggi. It covers the main gallery districts: Samcheong and Bukchon, Hannam and Itaewon, Dosan Park and Cheongdam, Seongsu, and Gangnam, along with museums such as MMCA, SeMA and Leeum. Listings are checked every week. For national and city museums elsewhere in Korea, see the Korea Public Museum Map. Compiled by JESPR, an art PR agency in Seoul.",
+      sr_ph: "Search exhibition, artist or venue", dir: "Directions", by: "Provided by <a href=\"https://jes-pr.com/\" target=\"_blank\" rel=\"noopener\">JESPR (제스퍼)</a>, a global art PR agency", mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", mk_note: "Saved and seen marks stay in this browser only.",
+      about: "Seoul Art Map is a free guide to current exhibitions at Seoul galleries, museums and nonprofit art spaces, with some venues in Gyeonggi. It covers the main gallery districts: Samcheong and Bukchon, Hannam and Itaewon, Dosan Park and Cheongdam, Seongsu, and Gangnam, along with museums such as MMCA, SeMA and Leeum. Listings are checked every week. For national and city museums elsewhere in Korea, see the Korea Public Museum Map.",
       foot1: "Compiled from venue websites and published listings. Dates and titles can change; confirm with the venue before visiting or publishing.",
       foot2: "Items marked “To verify” have conflicting dates or titles across sources.",
       website: "Website",
@@ -392,8 +395,8 @@ footer p { margin: 0; max-width: 80ch; }
       hint: "점을 누르면 해당 공간의 전시를, 권역을 누르면 지도가 확대됩니다.",
       mapsrc: "경계: 통계청(southkorea-maps)",
       none: "조건에 맞는 전시가 없습니다.",
-      sr_ph: "전시, 작가, 공간 검색", dir: "길찾기", by: "운영: <a href=\"https://www.jes-pr.com/\" target=\"_blank\" rel=\"noopener\">JESPR(제스퍼)</a>, 서울의 국제 아트 PR 에이전시", mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤어요", b_seen_done: "봤음", mk_note: "찜과 봤음 표시는 이 브라우저에만 저장됩니다.",
-      about: "서울 아트 맵은 서울 갤러리, 미술관, 비영리 전시 공간의 현재 전시를 정리한 무료 안내 지도입니다. 경기도 일부 공간도 포함합니다. 삼청·북촌, 한남·이태원, 도산공원·청담, 성수, 강남 등 주요 갤러리 지역과 국립현대미술관, 서울시립미술관, 리움 같은 미술관을 다룹니다. 매주 업데이트합니다. 서울 밖 전국 국공립미술관은 전국 국공립미술관 맵에서 볼 수 있습니다. 제작: 서울의 아트 PR 에이전시 JESPR.",
+      sr_ph: "전시, 작가, 공간 검색", dir: "길찾기", by: "제공: <a href=\"https://jes-pr.com/\" target=\"_blank\" rel=\"noopener\">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시", mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤어요", b_seen_done: "봤음", mk_note: "찜과 봤음 표시는 이 브라우저에만 저장됩니다.",
+      about: "서울 아트 맵은 서울 갤러리, 미술관, 비영리 전시 공간의 현재 전시를 정리한 무료 안내 지도입니다. 경기도 일부 공간도 포함합니다. 삼청·북촌, 한남·이태원, 도산공원·청담, 성수, 강남 등 주요 갤러리 지역과 국립현대미술관, 서울시립미술관, 리움 같은 미술관을 다룹니다. 매주 업데이트합니다. 서울 밖 전국 국공립미술관은 전국 국공립미술관 맵에서 볼 수 있습니다.",
       foot1: "각 공간 공식 사이트와 공개된 전시 정보를 바탕으로 정리했습니다. 일정과 제목은 바뀔 수 있으니 방문이나 보도 전 해당 공간에 확인하시기 바랍니다.",
       foot2: "‘확인 필요’ 표시는 출처마다 일정이나 제목이 다른 항목입니다.",
       website: "웹사이트",
