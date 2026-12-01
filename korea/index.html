@@ -157,6 +157,9 @@ footer p { margin: 0; max-width: 80ch; }
 .mk[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); font-weight: 600; }
 .card.seen { opacity: 0.6; }
 .card.seen h3 { text-decoration: line-through; text-decoration-thickness: 1px; }
+.wishbtn { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; font-weight: 600; }
+.wishbtn:hover { border-color: var(--ink); }
+.wishbtn[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 </style>
 </head>
 <body>
@@ -166,7 +169,7 @@ footer p { margin: 0; max-width: 80ch; }
     <p id="h-sub">What's on now at national, city and provincial art museums across Korea. Updated weekly.</p>
   </div>
   <div class="meta">
-    <span class="stamp" id="stamp"></span>
+    <button type="button" class="wishbtn" id="wishbtn" aria-pressed="false"></button> <span class="stamp" id="stamp"></span>
     <nav class="lang" aria-label="Language">
       <a href="#en" id="l-en">EN</a>
       <a href="#ko" id="l-ko">국문</a>
@@ -554,6 +557,17 @@ footer p { margin: 0; max-width: 80ch; }
     document.getElementById("foot1").textContent = t.foot1;
     document.getElementById("foot2").textContent = t.foot2 + " " + t.mk_note;
     var all = active();
+    var wb = document.getElementById("wishbtn");
+    if (wb) {
+      var wn = all.filter(function (e) { return !!markOf(e).w; }).length;
+      wb.textContent = "\u2665 " + (L === "ko" ? "찜한 전시" : "Saved") + " " + wn;
+      wb.setAttribute("aria-pressed", state.mark === "wish" ? "true" : "false");
+      wb.onclick = function () {
+        if (state.mark === "wish") { state.mark = "all"; }
+        else { state.mark = "wish"; state.region = "all"; state.status = "all"; state.type = "all"; zoomTo(boundsFor("all"), true); }
+        state.venue = null; render();
+      };
+    }
     var shown = all.filter(function (e) { return matchRegion(e) && matchStatus(e) && matchType(e) && matchMark(e); });
     shownCache = shown;
     renderFilters(all);
