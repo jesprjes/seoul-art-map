@@ -63,6 +63,11 @@ html[lang="ko"] .brand h1 { font-family: "IBM Plex Sans KR", sans-serif; font-we
 .summary { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 14px 24px; border-bottom: 1px solid var(--line); font-size: 14px; }
 .summary b { font-variant-numeric: tabular-nums; font-weight: 600; }
 .summary span { color: var(--muted); }
+.summary button.sum { all: unset; cursor: pointer; padding: 2px 0; border-bottom: 1px solid transparent; }
+.summary button.sum:hover { border-bottom-color: var(--ink); }
+.summary button.sum:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.summary button.sum[aria-pressed="true"] { border-bottom: 2px solid var(--ink); }
+.summary button.sum[aria-pressed="true"] span { color: var(--ink); }
 
 .filters { padding: 14px 24px; display: grid; gap: 10px; border-bottom: 1px solid var(--line); }
 .row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
@@ -307,13 +312,21 @@ footer p { margin: 0; max-width: 80ch; }
     var soon = all.filter(function (e) { return e._st === "soon"; }).length;
     var cl = all.filter(function (e) { return e._st === "closing"; }).length;
     var el = document.getElementById("summary");
-    if (L === "ko") {
-      el.innerHTML = "<div><b>" + shown.length + "</b><span>" + t.showing + " · " + Object.keys(venues).length + t.venues + "</span></div>" +
-        "<div><b>" + on + "</b><span>" + t.onview + "</span></div><div><b>" + soon + "</b><span>" + t.soon + "</span></div><div><b>" + cl + "</b><span>" + t.closing + "</span></div>";
-    } else {
-      el.innerHTML = "<div><b>" + shown.length + "</b> <span>" + t.showing + " at " + Object.keys(venues).length + " " + t.venues + "</span></div>" +
-        "<div><b>" + on + "</b> <span>" + t.onview + "</span></div><div><b>" + soon + "</b> <span>" + t.soon + "</span></div><div><b>" + cl + "</b> <span>" + t.closing + "</span></div>";
+    var sep = L === "ko" ? "" : " ";
+    var first = L === "ko" ? t.showing + " · " + Object.keys(venues).length + t.venues : t.showing + " at " + Object.keys(venues).length + " " + t.venues;
+    function item(st, n, label) {
+      return '<button type="button" class="sum" data-st="' + st + '" aria-pressed="' + (state.status === st) + '"><b>' + n + "</b>" + sep + "<span>" + label + "</span></button>";
     }
+    el.innerHTML = item("all", shown.length, first) + item("on", on, t.onview) + item("soon", soon, t.soon) + item("closing", cl, t.closing);
+    Array.prototype.forEach.call(el.querySelectorAll("button.sum"), function (b) {
+      b.addEventListener("click", function () {
+        var st = b.getAttribute("data-st");
+        state.status = (st === state.status && st !== "all") ? "all" : st;
+        if (st === "all") { state.region = "all"; state.type = "all"; zoomTo(boundsFor("all"), true); }
+        state.venue = null; render();
+        var lst = document.getElementById("list"); if (lst && lst.scrollIntoView) lst.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
   }
 
   function pillText(e) {

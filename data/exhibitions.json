@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "regions": [
   {
    "id": "samcheong",
@@ -11,6 +11,12 @@
    "id": "central",
    "en": "Gwanghwamun · Jung-gu",
    "ko": "광화문·중구",
+   "area": "seoul"
+  },
+  {
+   "id": "euljiro",
+   "en": "Euljiro · Chungmuro",
+   "ko": "을지로·충무로",
    "area": "seoul"
   },
   {
@@ -53,6 +59,12 @@
    "id": "gangnam",
    "en": "Gangnam · Sinsa · Daechi · Jamsil",
    "ko": "강남·신사·대치·잠실",
+   "area": "seoul"
+  },
+  {
+   "id": "seocho",
+   "en": "Seocho · Banpo",
+   "ko": "서초·반포",
    "area": "seoul"
   },
   {
@@ -1281,28 +1293,6 @@
    "unofficialEn": true
   },
   {
-   "id": "gana-lichen",
-   "region": "pyeongchang",
-   "type": "gallery",
-   "venue": {
-    "en": "Gana Art Center, Pyeongchang",
-    "ko": "가나아트센터(평창동)"
-   },
-   "lat": 37.6125,
-   "lng": 126.9765,
-   "url": null,
-   "title": {
-    "en": "Li Chen: A New Eastern Spirit – Genuine and Otherworldly",
-    "ko": "Li Chen: A New Eastern Spirit – Genuine and Otherworldly"
-   },
-   "artists": {
-    "en": "Li Chen",
-    "ko": "리천"
-   },
-   "start": "2026-10-15",
-   "end": "2026-11-22"
-  },
-  {
    "id": "kcy-oh",
    "region": "pyeongchang",
    "type": "museum",
@@ -1531,58 +1521,6 @@
    "unofficialEn": true
   },
   {
-   "id": "sangheeut-organic",
-   "region": "hannam",
-   "type": "gallery",
-   "venue": {
-    "en": "sangheeut, Haebangchon",
-    "ko": "상히읗(해방촌)"
-   },
-   "lat": 37.5432,
-   "lng": 126.987,
-   "url": null,
-   "title": {
-    "en": "Organic Recipes",
-    "ko": "Organic Recipes"
-   },
-   "artists": {
-    "en": "Not confirmed",
-    "ko": "미확인"
-   },
-   "start": "2026-10-16",
-   "end": "2026-11-21",
-   "flag": {
-    "en": "Artists not confirmed; dates from a third-party listing.",
-    "ko": "참여 작가 미확인, 기간은 외부 전시 목록 기준"
-   }
-  },
-  {
-   "id": "willingndealing-white",
-   "region": "samcheong",
-   "type": "nonprofit",
-   "venue": {
-    "en": "Space Willing N Dealing",
-    "ko": "스페이스 윌링앤딜링"
-   },
-   "lat": 37.5805,
-   "lng": 126.9705,
-   "url": null,
-   "title": {
-    "en": "Take Time to See White",
-    "ko": "Take Time to See White"
-   },
-   "artists": {
-    "en": "Not confirmed",
-    "ko": "미확인"
-   },
-   "start": "2026-10-29",
-   "end": "2026-11-21",
-   "flag": {
-    "en": "Location to confirm: the space's own site gives Jahamun-ro 48-1 (Seochon), but one listing places it in Itaewon-Hannam. Artists not confirmed.",
-    "ko": "위치 확인 필요: 공간 공식 사이트는 자하문로 48-1(서촌), 일부 목록은 이태원·한남으로 표기. 참여 작가 미확인"
-   }
-  },
-  {
    "id": "pp-7stages",
    "region": "pyeongchang",
    "type": "nonprofit",
@@ -1719,28 +1657,6 @@
    },
    "start": "2026-11-18",
    "end": "2027-01-07"
-  },
-  {
-   "id": "twr-urbanek",
-   "region": "hannam",
-   "type": "gallery",
-   "venue": {
-    "en": "ThisWeekendRoom",
-    "ko": "디스위켄드룸"
-   },
-   "lat": 37.5378,
-   "lng": 127.0068,
-   "url": null,
-   "title": {
-    "en": "tales of appearance",
-    "ko": "나타남의 이야기"
-   },
-   "artists": {
-    "en": "Emil Urbanek",
-    "ko": "에밀 우르바넥"
-   },
-   "start": "2026-10-17",
-   "end": "2026-11-21"
   },
   {
    "id": "amado-jung",
@@ -2444,15 +2360,19 @@
    "lng": 127.0006,
    "url": "https://www.doosangallery.com",
    "title": {
-    "en": "Doosan Gallery Group Exhibition",
+    "en": "Doosan Gallery Special Exhibition",
     "ko": "두산갤러리 기획전"
    },
    "artists": {
-    "en": "Group exhibition",
-    "ko": "단체전"
+    "en": "Not yet announced",
+    "ko": "미발표"
    },
    "start": "2026-12-09",
-   "end": "2027-01-30"
+   "end": "2027-01-30",
+   "flag": {
+    "en": "The gallery lists only the program name and dates; title and artists not yet announced.",
+    "ko": "갤러리가 기획전 명칭과 기간만 공개했으며, 전시 제목과 참여 작가는 아직 발표되지 않았습니다."
+   }
   },
   {
    "id": "songeun-award26",
@@ -2475,6 +2395,158 @@
    },
    "start": "2026-12-16",
    "end": "2027-02-20"
+  },
+  {
+   "id": "shinsegae-leesangwon",
+   "region": "central",
+   "type": "gallery",
+   "venue": {
+    "en": "Shinsegae Gallery, Shinsegae Department Store Main Store, Myeongdong",
+    "ko": "신세계갤러리 본점(신세계백화점 본점, 명동)"
+   },
+   "lat": 37.5609,
+   "lng": 126.981,
+   "url": "https://deptmapp.shinsegae.com/culture/gallery/exhibition/list.do",
+   "title": {
+    "en": "Lee Sang-won: Seasons in Light",
+    "ko": "이상원: Seasons in Light"
+   },
+   "artists": {
+    "en": "Lee Sang-won",
+    "ko": "이상원"
+   },
+   "start": "2026-11-11",
+   "end": "2027-01-26",
+   "flag": {
+    "en": "English spelling of the artist's name is ours; the gallery lists the name in Korean only.",
+    "ko": "작가명 영문 표기는 자체 표기(갤러리는 국문만 표기)."
+   }
+  },
+  {
+   "id": "spaceisu-loadingzone",
+   "region": "seocho",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Space ISU, ISU Group building lobby, Banpo",
+    "ko": "스페이스 이수(이수그룹 사옥 로비, 반포동)"
+   },
+   "lat": 37.502,
+   "lng": 126.9965,
+   "url": "https://www.isu.co.kr/kor/culture/spaceisu.jsp",
+   "title": {
+    "en": "Loading Zone",
+    "ko": "로딩존"
+   },
+   "artists": {
+    "en": "Seokho Shin, Yang Yunhwa",
+    "ko": "신석호, 양윤화"
+   },
+   "start": "2026-11-14",
+   "end": "2027-01-29"
+  },
+  {
+   "id": "pscenter-anyway",
+   "region": "euljiro",
+   "type": "nonprofit",
+   "venue": {
+    "en": "PS CENTER, Euljiro (3F, 18 Changgyeonggung-ro 5da-gil)",
+    "ko": "PS CENTER(을지예술센터, 창경궁로5다길 18, 3층)"
+   },
+   "lat": 37.5672,
+   "lng": 126.9965,
+   "url": null,
+   "title": {
+    "en": "Anyway,",
+    "ko": "Anyway,"
+   },
+   "artists": {
+    "en": "Ian Ha, Jonas Mosbacher",
+    "ko": "이안 하, 요나스 모스바허"
+   },
+   "start": "2026-11-13",
+   "end": "2026-12-11",
+   "flag": {
+    "en": "Details from a magazine feature and a listing site; the space's own site could not be checked. Open Tuesday–Saturday.",
+    "ko": "잡지 기사와 전시 정보 사이트 기준이며, 공간 공식 사이트는 확인하지 못했습니다. 화–토 운영."
+   }
+  },
+  {
+   "id": "shinsegaecheongdam-jullien",
+   "region": "cheongdam",
+   "type": "gallery",
+   "venue": {
+    "en": "Shinsegae Gallery Cheongdam, Boon the Shop Cheongdam",
+    "ko": "신세계갤러리 청담(분더샵 청담)"
+   },
+   "lat": 37.5253,
+   "lng": 127.0449,
+   "url": "https://deptmapp.shinsegae.com/culture/gallery/exhibition/list.do",
+   "title": {
+    "en": "LUGO",
+    "ko": "LUGO"
+   },
+   "artists": {
+    "en": "Jean Jullien",
+    "ko": "장 줄리앙"
+   },
+   "start": "2026-12-03",
+   "end": "2027-01-05",
+   "flag": {
+    "en": "Dates from press reports of Dec. 1, 2026; an earlier announcement gave a Dec. 2 opening. Not yet listed on the gallery's site.",
+    "ko": "기간은 2026년 12월 1일자 보도 기준이며, 앞서 12월 2일 개막으로 알려진 바 있음. 갤러리 사이트에는 아직 미게재."
+   }
+  },
+  {
+   "id": "wooson-parkseungmo",
+   "region": "seongbuk",
+   "type": "gallery",
+   "venue": {
+    "en": "Wooson Gallery Seoul",
+    "ko": "우손갤러리 서울"
+   },
+   "lat": 37.5915,
+   "lng": 127.0035,
+   "url": "https://www.woosongallery.com",
+   "title": {
+    "en": "Temple",
+    "ko": "템플"
+   },
+   "artists": {
+    "en": "Seungmo Park",
+    "ko": "박승모"
+   },
+   "start": "2026-11-27",
+   "end": "2027-01-30",
+   "flag": {
+    "en": "Korean title from a press report; the gallery's site gives the title in English only. Its Daegu space shows The Origins over the same dates.",
+    "ko": "국문 제목은 언론 보도 기준(갤러리 사이트는 영문만 표기). 같은 기간 대구 공간에서는 <더 오리진> 전시."
+   }
+  },
+  {
+   "id": "smp-diffusion",
+   "region": "north",
+   "type": "museum",
+   "venue": {
+    "en": "Seoul Museum of Photography",
+    "ko": "서울시립 사진미술관"
+   },
+   "lat": 37.6535,
+   "lng": 127.047,
+   "url": "https://sema.seoul.go.kr",
+   "title": {
+    "en": "Waves of Diffusion",
+    "ko": "확산의 물결"
+   },
+   "artists": {
+    "en": "Jeong Hee-seop, Moon Seon-ho, Lee Kyung-mo, Hong Soon-tae, Jang Jin-pil, Lee Eun-ju",
+    "ko": "정희섭, 문선호, 이경모, 홍순태, 장진필, 이은주"
+   },
+   "start": "2026-11-25",
+   "end": "2027-03-21",
+   "flag": {
+    "en": "English title from a listing site and English spellings of the artists' names are ours; not yet confirmed by the museum.",
+    "ko": "영문 제목은 전시 정보 사이트 기준, 작가명 영문 표기는 자체 표기로 미술관 확인 전."
+   }
   }
  ]
 }
