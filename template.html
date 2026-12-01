@@ -152,6 +152,9 @@ footer p { margin: 0; max-width: 80ch; }
 .wishbtn { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; font-weight: 600; }
 .wishbtn:hover { border-color: var(--ink); }
 .wishbtn[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.mk[data-k="w"][aria-pressed="true"] { background: var(--card); color: #e0457b; border-color: #e0457b; }
+.mk[data-k="w"]:not([aria-pressed="true"]):hover { color: #e0457b; border-color: #e0457b; }
+.wishbtn .hrt { color: #e0457b; }
 </style>
 </head>
 <body>
@@ -564,7 +567,7 @@ footer p { margin: 0; max-width: 80ch; }
     var wb = document.getElementById("wishbtn");
     if (wb) {
       var wn = all.filter(function (e) { return !!markOf(e).w; }).length;
-      wb.textContent = "\u2665 " + (L === "ko" ? "찜한 전시" : "Saved") + " " + wn;
+      wb.innerHTML = '<span class="hrt">\u2665</span> ' + (L === "ko" ? "찜한 전시" : "Saved") + " " + wn;
       wb.setAttribute("aria-pressed", state.mark === "wish" ? "true" : "false");
       wb.onclick = function () {
         if (state.mark === "wish") { state.mark = "all"; }
