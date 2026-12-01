@@ -115,6 +115,11 @@ html[lang="ko"] .region .area { text-transform: none; letter-spacing: 0; }
 .pill.s-closing { background: var(--closing-soft); color: var(--closing); }
 .pill.s-soon { background: var(--accent-soft); color: var(--accent); }
 .pill.s-on { background: var(--paper); color: var(--muted); border: 1px solid var(--line); }
+.pill.s-between { background: var(--paper); color: var(--muted); border: 1px dashed var(--line); }
+.card.s-between { border-left-color: var(--line); }
+.card.s-between h3 { color: var(--muted); font-size: 15px; font-weight: 400; }
+.note { margin-top: 4px; font-size: 13px; color: var(--muted); }
+.dot.between { fill: var(--paper); }
 .card h3 { margin: 2px 0 0; font-size: 18px; font-weight: 500; line-height: 1.3; text-wrap: balance; }
 .card h3 i { font-style: italic; }
 .card h3 .tr { font-size: 12px; font-weight: 400; color: var(--muted); font-style: normal; margin-left: 6px; white-space: nowrap; }
@@ -184,6 +189,7 @@ footer p { margin: 0; max-width: 80ch; }
       ty_all: "All", museum: "Museum", gallery: "Gallery", nonprofit: "Nonprofit",
       through: "Through", opens: "Opens",
       verify: "To verify:", tr: "unofficial translation", appt: "By appointment:",
+      st_between: "Between shows", betweenTitle: "No current exhibition listed. Check the venue before visiting.",
       showing: "shown", venues: "venues", onview: "on view", soon: "opening soon", closing: "closing within 2 weeks",
       hint: "Tap a dot to see what's on at that venue. Tap an area to zoom.",
       mapsrc: "Boundaries: Statistics Korea via southkorea-maps",
@@ -204,6 +210,7 @@ footer p { margin: 0; max-width: 80ch; }
       ty_all: "전체", museum: "미술관·박물관", gallery: "갤러리", nonprofit: "비영리",
       through: "", opens: "개막",
       verify: "확인 필요:", tr: "", appt: "예약제:",
+      st_between: "전시 준비 중", betweenTitle: "현재 공개된 전시가 없습니다. 방문 전 공간에 확인하세요.",
       showing: "건 표시", venues: "곳", onview: "건 전시 중", soon: "건 개막 예정", closing: "건 2주 내 종료",
       hint: "점을 누르면 해당 공간의 전시를, 권역을 누르면 지도가 확대됩니다.",
       mapsrc: "경계: 통계청(southkorea-maps)",
@@ -237,6 +244,7 @@ footer p { margin: 0; max-width: 80ch; }
     return fmt(s, L) + " – " + fmt(en, L);
   }
   function statusOf(e, t) {
+    if (e.between) return "between";
     var s = D(e.start), en = D(e.end);
     if (en < t) return "ended";
     if (s && s > t) return "soon";
@@ -308,7 +316,7 @@ footer p { margin: 0; max-width: 80ch; }
   function renderSummary(all, shown) {
     var t = T[state.lang], L = state.lang;
     var venues = {}; shown.forEach(function (e) { venues[e.venue.en.split(",")[0]] = 1; });
-    var on = all.filter(function (e) { return e._st !== "soon"; }).length;
+    var on = all.filter(function (e) { return e._st !== "soon" && e._st !== "between"; }).length;
     var soon = all.filter(function (e) { return e._st === "soon"; }).length;
     var cl = all.filter(function (e) { return e._st === "closing"; }).length;
     var el = document.getElementById("summary");
@@ -331,6 +339,7 @@ footer p { margin: 0; max-width: 80ch; }
 
   function pillText(e) {
     var t = T[state.lang], tdy = today();
+    if (e._st === "between") return t.st_between;
     if (e._st === "soon") return t.opensIn(dayDiff(tdy, D(e.start)));
     if (e._st === "closing") return t.days(dayDiff(tdy, D(e.end)));
     if (e._st === "new") return t.st_new;
@@ -348,11 +357,12 @@ footer p { margin: 0; max-width: 80ch; }
     var el = document.getElementById("list");
     el.innerHTML = "";
     if (!shown.length) { el.innerHTML = '<p class="empty">' + t.none + "</p>"; return; }
-    var order = { closing: 0, new: 1, on: 2, soon: 3 };
+    var order = { closing: 0, new: 1, on: 2, soon: 3, between: 4 };
     DATA.regions.forEach(function (r) {
       var items = shown.filter(function (e) { return e.region === r.id; });
       if (!items.length) return;
       items.sort(function (a, b) {
+        if (a._st === "between" || b._st === "between") { if (a._st !== b._st) return order[a._st] - order[b._st]; return a.venue.en < b.venue.en ? -1 : 1; }
         if (a._st === "soon" || b._st === "soon") { if (a._st !== b._st) return order[a._st] - order[b._st]; if (a._st === "soon") return D(a.start) - D(b.start); }
         return D(a.end) - D(b.end);
       });
@@ -368,9 +378,10 @@ footer p { margin: 0; max-width: 80ch; }
         if (e.url) venue = '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + venue + "</a>";
         a.innerHTML =
           '<div class="top"><span class="venue">' + venue + ' <span class="type">· ' + t[e.type] + '</span></span><span class="pill s-' + e._st + '">' + esc(pillText(e)) + "</span></div>" +
+          (e._st === "between" ? "<h3>" + esc(t.betweenTitle) + "</h3>" + (e.note ? '<div class="note">' + esc(e.note[L]) + "</div>" : "") :
           "<h3>" + titleHTML(e) + "</h3>" +
           '<div class="artists">' + esc(e.artists[L]) + "</div>" +
-          '<div class="dates">' + esc(range(e, L)) + "</div>" +
+          '<div class="dates">' + esc(range(e, L)) + "</div>") +
           (e.appointment ? '<div class="appt"><b>' + t.appt + "</b> " + esc(e.appointment[L]) + "</div>" : "") +
           (e.flag ? '<div class="flag"><b>' + t.verify + "</b> " + esc(e.flag[L]) + "</div>" : "");
         cards.appendChild(a);
@@ -466,7 +477,7 @@ footer p { margin: 0; max-width: 80ch; }
     Object.keys(groups).forEach(function (k) {
       var g = groups[k], p = proj(g.e.lng, g.e.lat), n = g.items.length;
       var r = (n > 1 ? 9 : 6.5) * upp;
-      var c = mk("circle", { cx: p[0], cy: p[1], r: r, "class": "dot" + (state.venue === k ? " sel" : "") + (state.venue && state.venue !== k ? " dim" : ""), "stroke-width": 1.5 * upp, tabindex: "0", role: "button" });
+      var c = mk("circle", { cx: p[0], cy: p[1], r: r, "class": "dot" + (g.items.every(function (x) { return x._st === "between"; }) ? " between" : "") + (state.venue === k ? " sel" : "") + (state.venue && state.venue !== k ? " dim" : ""), "stroke-width": 1.5 * upp, tabindex: "0", role: "button" });
       var name = g.e.venue[state.lang].split(/,| /)[0] === "" ? g.e.venue[state.lang] : g.e.venue[state.lang].replace(/,.*$/, "");
       c.setAttribute("aria-label", name + " (" + n + ")");
       c.addEventListener("click", function () { selectVenue(k); });

@@ -1454,28 +1454,6 @@
    "end": "2026-12-12"
   },
   {
-   "id": "whitestone-three",
-   "region": "hannam",
-   "type": "gallery",
-   "venue": {
-    "en": "Whitestone Gallery Seoul",
-    "ko": "화이트스톤갤러리 서울"
-   },
-   "lat": 37.541,
-   "lng": 126.996,
-   "url": "https://www.whitestone-gallery.com",
-   "title": {
-    "en": "three: three is a magic number 23",
-    "ko": "three: three is a magic number 23"
-   },
-   "artists": {
-    "en": "Group exhibition",
-    "ko": "단체전"
-   },
-   "start": "2026-10-17",
-   "end": "2026-11-29"
-  },
-  {
    "id": "aki-betweenforms",
    "region": "seongsu",
    "type": "gallery",
@@ -1610,33 +1588,6 @@
    "end": "2027-02-13"
   },
   {
-   "id": "ranee-vestiges",
-   "region": "hannam",
-   "type": "gallery",
-   "venue": {
-    "en": "Ranee Seoul, UN Village",
-    "ko": "라니서울(유엔빌리지)"
-   },
-   "lat": 37.5355,
-   "lng": 127.0115,
-   "url": null,
-   "title": {
-    "en": "VESTIGES: How What Remains Lingers",
-    "ko": "VESTIGES: 남겨진 것들이 머무는 방식"
-   },
-   "artists": {
-    "en": "Nam Shinoh, Hwang Wonhae",
-    "ko": "남신오, 황원해"
-   },
-   "start": "2026-10-08",
-   "end": "2026-11-27",
-   "unofficialEn": true,
-   "appointment": {
-    "en": "House gallery; past shows required booking via Naver. Confirm before visiting.",
-    "ko": "주택형 하우스 갤러리, 이전 전시는 네이버 예약제. 방문 전 확인 필요"
-   }
-  },
-  {
    "id": "mrw-hucht",
    "region": "hannam",
    "type": "gallery",
@@ -1657,29 +1608,6 @@
    },
    "start": "2026-11-18",
    "end": "2027-01-07"
-  },
-  {
-   "id": "amado-jung",
-   "region": "hannam",
-   "type": "nonprofit",
-   "venue": {
-    "en": "Amado Art Space",
-    "ko": "아마도예술공간"
-   },
-   "lat": 37.5352,
-   "lng": 126.9985,
-   "url": null,
-   "title": {
-    "en": "In Search of the Letter the Ghost Swallowed II",
-    "ko": "유령이 삼켜버린 편지를 찾아서 Ⅱ"
-   },
-   "artists": {
-    "en": "Jung Jungwha",
-    "ko": "정정화"
-   },
-   "start": "2026-10-30",
-   "end": "2026-11-29",
-   "unofficialEn": true
   },
   {
    "id": "ganahannam-lost",
@@ -2546,6 +2474,384 @@
    "flag": {
     "en": "English title from a listing site and English spellings of the artists' names are ours; not yet confirmed by the museum.",
     "ko": "영문 제목은 전시 정보 사이트 기준, 작가명 영문 표기는 자체 표기로 미술관 확인 전."
+   }
+  },
+  {
+   "id": "duarte-kimhyunjin",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Duarte Sequeira Seoul, 61-17 Hannam-daero 20-gil",
+    "ko": "두아르트 스퀘이라 서울(한남대로20길 61-17)"
+   },
+   "lat": 37.5352,
+   "lng": 127.006,
+   "url": "https://duartesequeira.com",
+   "title": {
+    "en": "Fool",
+    "ko": "바보"
+   },
+   "artists": {
+    "en": "Hyunjin Kim",
+    "ko": "김현진"
+   },
+   "start": "2026-11-15",
+   "end": "2027-01-16",
+   "flag": {
+    "en": "Korean spelling of the artist's name is ours; the gallery lists it in English.",
+    "ko": "작가명 국문 표기는 영문 표기 기준 추정"
+   }
+  },
+  {
+   "id": "sp-jacksonhong",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Gallery SP, 30 Hoenamu-ro 44ga-gil",
+    "ko": "갤러리 SP(회나무로44가길 30)"
+   },
+   "lat": 37.5375,
+   "lng": 126.9965,
+   "url": "https://gallerysp.com",
+   "title": {
+    "en": "Objects of Purgatory",
+    "ko": "연옥의 사물들"
+   },
+   "artists": {
+    "en": "Jackson Hong",
+    "ko": "잭슨홍"
+   },
+   "start": "2026-11-05",
+   "end": "2026-12-04"
+  },
+  {
+   "id": "kimsechoong-leeharim",
+   "region": "west",
+   "type": "museum",
+   "venue": {
+    "en": "Kim Se-Choong Museum, Hyochang-dong",
+    "ko": "김세중미술관(효창원로70길 35)"
+   },
+   "lat": 37.5412,
+   "lng": 126.9612,
+   "url": "http://www.kimsechoong.com",
+   "title": {
+    "en": "From the Earth: Return to Mother Earth",
+    "ko": "대지로부터-Return to Mother Earth"
+   },
+   "artists": {
+    "en": "Lee Harim",
+    "ko": "이하림"
+   },
+   "start": "2026-11-14",
+   "end": "2026-12-05",
+   "unofficialEn": true,
+   "flag": {
+    "en": "English spelling of the artist's name is ours. Tue–Sun 11 a.m.–5 p.m.",
+    "ko": "작가명 영문 표기는 임의 표기. 화–일 11:00–17:00"
+   }
+  },
+  {
+   "id": "kimsechoong-kimjoohwan",
+   "region": "west",
+   "type": "museum",
+   "venue": {
+    "en": "Kim Se-Choong Museum, Hyochang-dong",
+    "ko": "김세중미술관(효창원로70길 35)"
+   },
+   "lat": 37.5412,
+   "lng": 126.9612,
+   "url": "http://www.kimsechoong.com",
+   "title": {
+    "en": "Parikalpita: A Form of Blended Imagination",
+    "ko": "Parikalpita-혼방된 상상력의 한 형태"
+   },
+   "artists": {
+    "en": "Kim Joohwan",
+    "ko": "김주환"
+   },
+   "start": "2026-11-14",
+   "end": "2026-12-05",
+   "unofficialEn": true,
+   "flag": {
+    "en": "English spelling of the artist's name is ours.",
+    "ko": "작가명 영문 표기는 임의 표기"
+   }
+  },
+  {
+   "id": "whitestone-hashizume",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Whitestone Gallery Seoul, 70 Sowol-ro",
+    "ko": "화이트스톤갤러리 서울(소월로 70)"
+   },
+   "lat": 37.541,
+   "lng": 126.996,
+   "url": "https://www.whitestone-gallery.com",
+   "title": {
+    "en": "Me,eyewater,The cat,and etc...",
+    "ko": "Me,eyewater,The cat,and etc..."
+   },
+   "artists": {
+    "en": "Yuya Hashizume",
+    "ko": "하시즈메 유야"
+   },
+   "start": "2026-12-06",
+   "end": "2027-01-24",
+   "flag": {
+    "en": "The gallery gives the title in English only; Korean spelling of the artist's name is ours.",
+    "ko": "갤러리가 영문 제목만 게시. 작가명 국문 표기는 임의 표기"
+   }
+  },
+  {
+   "id": "categorie-venue",
+   "region": "euljiro",
+   "type": "gallery",
+   "venue": {
+    "en": "Categorie, Euljiro",
+    "ko": "까떼고리(을지로)"
+   },
+   "lat": null,
+   "lng": null,
+   "url": "https://www.categorie.org",
+   "between": true,
+   "flag": {
+    "en": "Venue details not yet confirmed: the space's website could not be checked, and its street address and current program are unverified.",
+    "ko": "공간 웹사이트를 확인하지 못해 주소와 현재 전시가 확인되지 않았습니다."
+   }
+  },
+  {
+   "id": "loop-venue",
+   "region": "euljiro",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Alternative Space LOOP (3F, 172-1 Cheonggyecheon-ro)",
+    "ko": "대안공간 루프(청계천로 172-1, 3층)"
+   },
+   "lat": 37.5682,
+   "lng": 126.9988,
+   "url": "http://altspaceloop.com",
+   "between": true,
+   "note": {
+    "en": "Moved from Hongdae to Euljiro in December 2025. Last show: Minja Gu, Middle Ground: (Im)possible Kitchen (Oct. 16 – Nov. 14, 2026). Tue–Sat 10 a.m.–7 p.m.",
+    "ko": "2025년 12월 홍대에서 을지로로 이전. 직전 전시: 구민자 개인전 <Middle Ground: (불)가능한 식탁>(2026.10.16–11.14). 화–토 10:00–19:00"
+   }
+  },
+  {
+   "id": "ranee-venue",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Ranee Seoul, UN Village",
+    "ko": "라니서울(유엔빌리지)"
+   },
+   "lat": 37.5355,
+   "lng": 127.0115,
+   "url": "https://raneeseoul.com",
+   "between": true,
+   "note": {
+    "en": "Last show: VESTIGES: The Ways Things Remain (Oct. 8 – Nov. 27, 2026). No next show listed on the gallery's site.",
+    "ko": "직전 전시: <VESTIGES: 남겨진 것들이 머무는 방식>(2026.10.8–11.27). 갤러리 사이트에 다음 전시 미게시"
+   },
+   "appointment": {
+    "en": "House gallery; past shows required booking via Naver. Confirm before visiting.",
+    "ko": "주택형 하우스 갤러리, 이전 전시는 네이버 예약제. 방문 전 확인 필요"
+   }
+  },
+  {
+   "id": "amado-venue",
+   "region": "hannam",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Amado Art Space",
+    "ko": "아마도예술공간"
+   },
+   "lat": 37.5352,
+   "lng": 126.9985,
+   "url": "https://amadoart.org",
+   "between": true,
+   "note": {
+    "en": "Last show: Jungwha Jung, Searching for the Letters Swallowed by a Ghost II (through Nov. 29, 2026). Tue–Sun 11 a.m.–6 p.m.",
+    "ko": "직전 전시: 정정화 개인전 <유령이 삼켜버린 편지를 찾아서 Ⅱ>(~2026.11.29). 화–일 11:00–18:00"
+   }
+  },
+  {
+   "id": "royal-venue",
+   "region": "gangnam",
+   "type": "gallery",
+   "venue": {
+    "en": "Gallery Royal, Royal&Co House B1, Nonhyeon",
+    "ko": "갤러리로얄(로얄앤코하우스 B1, 논현로 709)"
+   },
+   "lat": 37.5197,
+   "lng": 127.0315,
+   "url": "https://royallounge.iroyalbath.com/gallery/current_exh",
+   "between": true,
+   "note": {
+    "en": "Last listed show: Lee Jeongmi, Times (Aug. 20 – Oct. 31, 2026).",
+    "ko": "직전 게시 전시: 이정미 개인전 <시간들>(2026.8.20–10.31)"
+   }
+  },
+  {
+   "id": "gallthes-venue",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "GALLTHE'S, Gourmet 494 Hannam",
+    "ko": "갤더스(고메이494 한남, 한남대로 91)"
+   },
+   "lat": 37.5345,
+   "lng": 127.0078,
+   "url": null,
+   "between": true,
+   "note": {
+    "en": "Last show: An Sohyun, Child of the Han River (Sept. 1 – Oct. 25, 2026). Closed Mondays.",
+    "ko": "직전 전시: 안소현 개인전 <한강의 아이>(2026.9.1–10.25). 월요일 휴관"
+   }
+  },
+  {
+   "id": "bhak-venue",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "BHAK",
+    "ko": "갤러리박 BHAK"
+   },
+   "lat": 37.5378,
+   "lng": 127.0042,
+   "url": "https://galeriebhak.com",
+   "between": true,
+   "note": {
+    "en": "Last show: Nam June Paik and Kim Ryu, White Noise (Aug. 20 – Sept. 23, 2026).",
+    "ko": "직전 전시: <백남준–김류: 백색소음>(2026.8.20–9.23)"
+   },
+   "flag": {
+    "en": "Address differs by source: 19 Hannam-daero 40-gil (Frieze listing) and 322 Sowol-ro (2025 guide). Map dot uses the Hannam-daero address.",
+    "ko": "주소가 출처마다 다름: 한남대로40길 19(프리즈) / 소월로 322(2025년 가이드). 지도는 한남대로 주소 기준"
+   }
+  },
+  {
+   "id": "moda-venue",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "MODA Gallery, 3F–4F, 132 Noksapyeong-daero",
+    "ko": "모다갤러리(녹사평대로 132, 3·4층)"
+   },
+   "lat": 37.537,
+   "lng": 126.987,
+   "url": null,
+   "between": true,
+   "note": {
+    "en": "No current exhibition found. Last confirmed show: Where the Mind Blooms (March 21 – May 31, 2026).",
+    "ko": "현재 전시 확인 안 됨. 마지막 확인 전시: <나를 담은 자리>(2026.3.21–5.31)"
+   }
+  },
+  {
+   "id": "wwf-venue",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Working With Friend (WWF), 162 Hannam-daero",
+    "ko": "워킹위드프렌드(한남대로 162)"
+   },
+   "lat": 37.5398,
+   "lng": 127.003,
+   "url": "https://wwf.kr",
+   "between": true,
+   "note": {
+    "en": "No current exhibition listed on the gallery's site. Tue–Sat 11 a.m.–8 p.m., Sun 1–8 p.m.",
+    "ko": "갤러리 사이트에 현재 전시 미게시. 화–토 11:00–20:00, 일 13:00–20:00"
+   }
+  },
+  {
+   "id": "sangheeut-venue",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "sangheeut, Haebangchon",
+    "ko": "상히읗(해방촌)"
+   },
+   "lat": null,
+   "lng": null,
+   "url": "https://sangheeut.net",
+   "between": true,
+   "note": {
+    "en": "Last show: Organic Recipes (Oct. 16 – Nov. 21, 2026). Street address not published on the gallery's site.",
+    "ko": "직전 전시: <Organic Recipes>(2026.10.16–11.21). 갤러리 사이트에 상세 주소 미게시"
+   }
+  },
+  {
+   "id": "twr-venue",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "ThisWeekendRoom, 30 Hannam-daero 42-gil",
+    "ko": "디스위켄드룸(한남대로42길 30)"
+   },
+   "lat": 37.5385,
+   "lng": 127.004,
+   "url": "http://thisweekendroom.com",
+   "between": true,
+   "note": {
+    "en": "Last show: Emil Urbánek (through Nov. 21, 2026). Wed–Sat noon–7 p.m.",
+    "ko": "직전 전시: 에밀 우르바넥 개인전(~2026.11.21). 수–토 12:00–19:00"
+   }
+  },
+  {
+   "id": "foundry-venue",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "FOUNDRY SEOUL, 223 Itaewon-ro",
+    "ko": "파운드리 서울(이태원로 223)"
+   },
+   "lat": 37.5368,
+   "lng": 126.9985,
+   "url": "https://foundryseoul.net",
+   "between": true,
+   "note": {
+    "en": "Last gallery show: Yulia Iosilzon, Zero Gravity (Aug. 22 – Oct. 3, 2026).",
+    "ko": "직전 전시: 율리아 아이오실존 개인전 <무중력>(2026.8.22–10.3)"
+   }
+  },
+  {
+   "id": "whistle-venue",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Whistle, 12 Hoenamu-ro 13-gil (Gyeongnidan)",
+    "ko": "휘슬(회나무로13길 12, 경리단)"
+   },
+   "lat": 37.5385,
+   "lng": 126.9905,
+   "url": "https://whistlewhistle.kr",
+   "between": true,
+   "note": {
+    "en": "Last show: Modes of Emergence (Sept. 1 – Oct. 17, 2026). Tue–Sat 1–7 p.m.",
+    "ko": "직전 전시: <Modes of Emergence>(2026.9.1–10.17). 화–토 13:00–19:00"
+   }
+  },
+  {
+   "id": "yunhouse-venue",
+   "region": "west",
+   "type": "museum",
+   "venue": {
+    "en": "Yun Hyong-keun House, Seogyo-dong",
+    "ko": "윤형근의 집(서교동)"
+   },
+   "lat": null,
+   "lng": null,
+   "url": "https://pkmgallery.com",
+   "between": true,
+   "note": {
+    "en": "The artist's former home and studio, opened by PKM Gallery and the Estate of Yun Hyong-keun in fall 2026. Closed for the season; reopens spring 2027.",
+    "ko": "PKM갤러리와 윤형근 에스테이트가 2026년 가을 공개한 작가의 옛 집과 작업실. 현재 시즌 종료, 2027년 봄 재개관"
+   },
+   "appointment": {
+    "en": "Small-group visits by timed reservation.",
+    "ko": "시간대별 소규모 예약 관람"
    }
   }
  ]
