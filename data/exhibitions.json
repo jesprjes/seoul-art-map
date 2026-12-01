@@ -3010,6 +3010,27 @@
     "en": "Last shows: Jo Eun, Today's Garden, and Lee Kihoon, Tomorrow's Paradise (July 17 – Nov. 29, 2026). Daily 10 a.m.–7 p.m.",
     "ko": "직전 전시: 조은 원화전 <오늘의 정원>, 이기훈 원화전 <내일의 낙원>(2026.7.17–11.29). 매일 10:00–19:00"
    }
+  },
+  {
+   "id": "coreana-venue",
+   "region": "gangnam",
+   "type": "museum",
+   "venue": {
+    "en": "Coreana Museum of Art (827 Eonju-ro, Gangnam-gu)",
+    "ko": "코리아나미술관(강남구 언주로 827)"
+   },
+   "lat": 37.5218,
+   "lng": 127.0235,
+   "url": "http://www.spacec.co.kr/gallery/gallery2",
+   "between": true,
+   "note": {
+    "en": "Last show: Sansu/Pungyeong (Landscapes), a collection exhibition (Sept. 10 – Nov. 27, 2026). Regular hours Tue–Fri 11 a.m.–6:30 p.m., Sat noon–6:30 p.m.; closed Sun and Mon. Admission is ticketed.",
+    "ko": "직전 전시: 소장품 기획전 <산수/풍경>(2026.9.10–11.27). 운영 시간 화–금 11:00–18:30, 토 12:00–18:30, 일·월 휴관. 유료 관람."
+   },
+   "flag": {
+    "en": "Pin is approximate. Next exhibition not yet announced; check the museum's site.",
+    "ko": "위치 표시는 대략적입니다. 다음 전시는 아직 확인되지 않았으니 미술관 사이트에서 확인하세요."
+   }
   }
  ]
 }

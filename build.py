@@ -61,6 +61,8 @@ def main():
     desc = ("%d exhibitions on view at %d Seoul galleries, museums and nonprofit spaces, mapped by neighborhood and "
             "updated weekly. A visitor's guide to Seoul's art scene by JESPR." % (n, len(venues)))
     title = "Seoul Art Map: Galleries, Museums & Exhibitions in Seoul"
+    BY_EN = 'Operated by <a href="https://www.jes-pr.com/" target="_blank" rel="noopener">JESPR</a> (제스퍼), an international art PR agency in Seoul.'
+    BY_KO = '운영: <a href="https://www.jes-pr.com/" target="_blank" rel="noopener">JESPR(제스퍼)</a>, 서울의 국제 아트 PR 에이전시'
     ABOUT_EN = ("Seoul Art Map is a free guide to current exhibitions at Seoul galleries, museums and nonprofit art spaces, with some venues in Gyeonggi. "
                 "It covers the main gallery districts: Samcheong and Bukchon, Hannam and Itaewon, Dosan Park and Cheongdam, Seongsu, and Gangnam, along with museums such as MMCA, SeMA and Leeum. "
                 "Listings are checked every week. For national and city museums elsewhere in Korea, see the Korea Public Museum Map. Compiled by JESPR, an art PR agency in Seoul.")
@@ -116,7 +118,7 @@ def main():
         '<meta name="last-modified" content="%s">' % updated,
         '<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"),
     ])
-    out = tpl.replace("<!--SEO_HEAD-->", head).replace("<!--STATIC_LIST-->", static_list).replace("<!--ABOUT-->", e(ABOUT_EN))
+    out = tpl.replace("<!--SEO_HEAD-->", head).replace("<!--STATIC_LIST-->", static_list).replace("<!--ABOUT-->", e(ABOUT_EN)).replace("<!--BY-->", BY_EN)
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(out)
 
     # Korean page (static Korean title, description and pre-rendered list)
@@ -168,7 +170,7 @@ def main():
         '<script type="application/ld+json">%s</script>' % json.dumps(kld, ensure_ascii=False).replace("</", "<\\/"),
         '<script>window.DEFAULT_LANG="ko";window.DATA_BASE="../";</script>',
     ])
-    kout = tpl.replace('<html lang="en">', '<html lang="ko">', 1).replace("<!--SEO_HEAD-->", khead).replace("<!--STATIC_LIST-->", "\n".join(kparts)).replace("<!--ABOUT-->", e(ABOUT_KO))
+    kout = tpl.replace('<html lang="en">', '<html lang="ko">', 1).replace("<!--SEO_HEAD-->", khead).replace("<!--STATIC_LIST-->", "\n".join(kparts)).replace("<!--ABOUT-->", e(ABOUT_KO)).replace("<!--BY-->", BY_KO)
     os.makedirs(os.path.join(ROOT, "ko"), exist_ok=True)
     open(os.path.join(ROOT, "ko/index.html"), "w", encoding="utf-8").write(kout)
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(
