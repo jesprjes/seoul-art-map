@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-08",
  "regions": [
   {
    "id": "seoul",
@@ -304,10 +304,20 @@
    "lat": 37.6422,
    "lng": 127.0642,
    "url": "https://sema.seoul.go.kr",
-   "between": true,
-   "note": {
-    "en": "An international exchange show on sound is planned for December. Dates not confirmed.",
-    "ko": "12월 소리를 다루는 국제교류전이 예정되어 있습니다. 일정은 확인되지 않았습니다."
+   "title": {
+    "en": "Sound Was Always Alive",
+    "ko": "사운드는 언제나 살아있었다"
+   },
+   "artists": {
+    "en": "International exchange show with Korean, Polish and German artists",
+    "ko": "한국·폴란드·독일 작가 참여 국제교류전"
+   },
+   "start": "2026-12-10",
+   "end": "2027-03-21",
+   "unofficialEn": true,
+   "flag": {
+    "en": "Title and dates come from SeMA's 2026 plan (marked tentative); opening not yet confirmed.",
+    "ko": "서울시립미술관 2026년 계획(가칭) 기준 제목과 일정입니다. 개막은 아직 확인되지 않았습니다."
    }
   },
   {
@@ -516,6 +526,29 @@
    },
    "start": "2026-03-03",
    "end": "2026-12-13",
+   "unofficialEn": true
+  },
+  {
+   "id": "dma-grass",
+   "region": "daejeon",
+   "type": "metro",
+   "venue": {
+    "en": "Daejeon Museum of Art",
+    "ko": "대전시립미술관"
+   },
+   "lat": 36.3764,
+   "lng": 127.388,
+   "url": "https://dmma.daejeon.go.kr",
+   "title": {
+    "en": "Time of Grass (open storage collection show)",
+    "ko": "풀의 시간"
+   },
+   "artists": {
+    "en": "Seong Min-woo",
+    "ko": "성민우"
+   },
+   "start": "2026-09-08",
+   "end": "2026-12-20",
    "unofficialEn": true
   },
   {
