@@ -63,8 +63,8 @@ def main():
     desc = ("Seoul art map of current exhibitions at galleries and museums in Hannam, Samcheong, Cheongdam and Seongsu. "
             "Updated weekly by JESPR, a global art PR agency.")
     title = "Seoul Art On View: Art Map of Galleries, Museums & Exhibitions"
-    BY_EN = 'Provided by <a href="https://jes-pr.com/" target="_blank" rel="noopener">JESPR (제스퍼)</a>, a global art PR agency'
-    BY_KO = '제공: <a href="https://jes-pr.com/" target="_blank" rel="noopener">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시'
+    BY_EN = 'Provided by <a href="https://jes-pr.com/?utm_source=seoulartonview&amp;utm_medium=referral&amp;utm_campaign=seoul_map&amp;utm_content=header" target="_blank" rel="noopener">JESPR (제스퍼)</a>, a global art PR agency'
+    BY_KO = '제공: <a href="https://jes-pr.com/?utm_source=seoulartonview&amp;utm_medium=referral&amp;utm_campaign=seoul_map&amp;utm_content=header" target="_blank" rel="noopener">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시'
     ABOUT_EN = ("Seoul Art On View is a free Seoul art map: a guide to current exhibitions at galleries, museums and nonprofit art spaces in Seoul, with some venues in Gyeonggi. "
                 "It covers the main gallery districts: Samcheong and Bukchon, Hannam and Itaewon, Dosan Park and Cheongdam, Seongsu, and Gangnam, along with museums such as MMCA, SeMA and Leeum. "
                 "Listings are checked every week. For national and city museums elsewhere in Korea, see the Korea Public Museum Map.")

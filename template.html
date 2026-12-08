@@ -205,6 +205,7 @@ footer p { margin: 0; max-width: 80ch; }
 </main>
 <footer>
   <p id="about"><!--ABOUT--></p>
+  <p id="pub"></p>
   <p id="foot1"></p>
   <p id="foot2"></p>
 </footer>
@@ -227,8 +228,9 @@ footer p { margin: 0; max-width: 80ch; }
       hint: "Tap a dot to see what's on at that venue. Tap an area to zoom.",
       mapsrc: "Boundaries: Statistics Korea via southkorea-maps",
       none: "No exhibitions match these filters.",
-      sr_ph: "Search exhibition, artist or venue", dir: "Directions", by: "Provided by <a href=\"https://jes-pr.com/\" target=\"_blank\" rel=\"noopener\">JESPR (제스퍼)</a>, a global art PR agency", mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", mk_note: "Saved and seen marks stay in this browser only.",
+      sr_ph: "Search exhibition, artist or venue", dir: "Directions", by: "Provided by <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=header\" target=\"_blank\" rel=\"noopener\">JESPR (제스퍼)</a>, a global art PR agency", mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", mk_note: "Saved and seen marks stay in this browser only.",
       about: "Seoul Art On View is a free Seoul art map: a guide to current exhibitions at galleries, museums and nonprofit art spaces in Seoul, with some venues in Gyeonggi. It covers the main gallery districts: Samcheong and Bukchon, Hannam and Itaewon, Dosan Park and Cheongdam, Seongsu, and Gangnam, along with museums such as MMCA, SeMA and Leeum. Listings are checked every week. For national and city museums elsewhere in Korea, see the Korea Public Museum Map.",
+      pub: "Seoul Art On View is published by JESPR (제스퍼), a global art PR agency. For press and partnership inquiries or to share exhibition information, visit <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=footer\" target=\"_blank\" rel=\"noopener\">jes-pr.com</a>.",
       foot1: "Compiled from venue websites and published listings. Dates and titles can change; confirm with the venue before visiting or publishing.",
       foot2: "Items marked “To verify” have conflicting dates or titles across sources.",
       website: "Website",
@@ -250,8 +252,9 @@ footer p { margin: 0; max-width: 80ch; }
       hint: "점을 누르면 해당 공간의 전시를, 권역을 누르면 지도가 확대됩니다.",
       mapsrc: "경계: 통계청(southkorea-maps)",
       none: "조건에 맞는 전시가 없습니다.",
-      sr_ph: "전시, 작가, 공간 검색", dir: "길찾기", by: "제공: <a href=\"https://jes-pr.com/\" target=\"_blank\" rel=\"noopener\">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시", mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤어요", b_seen_done: "봤음", mk_note: "찜과 봤음 표시는 이 브라우저에만 저장됩니다.",
+      sr_ph: "전시, 작가, 공간 검색", dir: "길찾기", by: "제공: <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=header\" target=\"_blank\" rel=\"noopener\">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시", mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤어요", b_seen_done: "봤음", mk_note: "찜과 봤음 표시는 이 브라우저에만 저장됩니다.",
       about: "서울 전시 지도(Seoul Art On View)는 서울 갤러리, 미술관, 비영리 전시 공간의 현재 전시를 정리한 무료 안내 지도입니다. 경기도 일부 공간도 포함합니다. 삼청·북촌, 한남·이태원, 도산공원·청담, 성수, 강남 등 주요 갤러리 지역과 국립현대미술관, 서울시립미술관, 리움 같은 미술관을 다룹니다. 매주 업데이트합니다. 서울 밖 전국 국공립미술관은 전국 국공립미술관 맵에서 볼 수 있습니다.",
+      pub: "서울 전시 지도는 글로벌 아트 홍보 에이전시 제스퍼(JESPR)가 만듭니다. 보도·협업 문의와 전시 정보 제보는 <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=footer\" target=\"_blank\" rel=\"noopener\">jes-pr.com</a>에서 받습니다.",
       foot1: "각 공간 공식 사이트와 공개된 전시 정보를 바탕으로 정리했습니다. 일정과 제목은 바뀔 수 있으니 방문이나 보도 전 해당 공간에 확인하시기 바랍니다.",
       foot2: "‘확인 필요’ 표시는 출처마다 일정이나 제목이 다른 항목입니다.",
       website: "웹사이트",
@@ -596,6 +599,7 @@ footer p { margin: 0; max-width: 80ch; }
     document.getElementById("stamp").textContent = t.updated + " " + fmt(D(DATA.updated), L);
     document.getElementById("hint").textContent = t.hint;
     document.getElementById("mapsrc").textContent = t.mapsrc;
+    document.getElementById("pub").innerHTML = t.pub;
     document.getElementById("foot1").textContent = t.foot1;
     document.getElementById("by").innerHTML = t.by;
     document.getElementById("about").textContent = t.about;
