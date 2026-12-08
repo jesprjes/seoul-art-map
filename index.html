@@ -80,9 +80,10 @@ html[lang="ko"] .brand h1 { font-family: "IBM Plex Sans KR", sans-serif; font-we
 .brand p { margin: 8px 0 0; color: var(--muted); max-width: 62ch; }
 .meta { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
 .stamp { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
-.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--card); }
-.lang a { text-decoration: none; padding: 5px 14px; border-radius: 999px; font-size: 13px; font-weight: 500; color: var(--muted); }
-.lang a[aria-current="true"] { background: var(--ink); color: var(--paper); }
+.titlerow { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; }
+.lang { display: inline-flex; border: 1px solid var(--ink); border-radius: 999px; padding: 2px; background: #fff; flex: none; }
+.lang a { text-decoration: none; padding: 5px 14px; border-radius: 999px; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+.lang a[aria-current="true"] { background: var(--ink); color: #fff; }
 
 .summary { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 14px 24px; border-bottom: 1px solid var(--line); font-size: 14px; }
 .summary b { font-variant-numeric: tabular-nums; font-weight: 600; }
@@ -192,16 +193,18 @@ footer p { margin: 0; max-width: 80ch; }
 <body>
 <header class="top">
   <div class="brand">
-    <h1 id="h-title">Seoul Art On View</h1>
+    <div class="titlerow">
+      <h1 id="h-title">Seoul Art On View</h1>
+      <nav class="lang" aria-label="Language">
+        <a href="#en" id="l-en">EN</a>
+        <a href="#ko" id="l-ko">국문</a>
+      </nav>
+    </div>
     <p id="h-sub">Seoul art map: what's on now at galleries, museums and nonprofit spaces in Seoul and Gyeonggi, by neighborhood. Updated weekly.</p>
     <p id="by" class="by">Provided by <a href="https://jes-pr.com/" target="_blank" rel="noopener">JESPR (제스퍼)</a>, a global art PR agency</p>
   </div>
   <div class="meta">
     <button type="button" class="wishbtn" id="wishbtn" aria-pressed="false"></button> <span class="stamp" id="stamp"></span>
-    <nav class="lang" aria-label="Language">
-      <a href="#en" id="l-en">EN</a>
-      <a href="#ko" id="l-ko">국문</a>
-    </nav>
   </div>
 </header>
 <div class="summary" id="summary" aria-live="polite"></div>
