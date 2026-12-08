@@ -59,6 +59,8 @@ html[lang="ko"] .brand h1 { font-family: "IBM Plex Sans KR", sans-serif; font-we
 .meta { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
 .stamp { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .titlerow { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; }
+.ig { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border: 1px solid var(--ink); border-radius: 999px; background: #fff; color: var(--ink); flex: none; }
+.ig:hover { background: var(--ink); color: #fff; }
 .lang { display: inline-flex; border: 1px solid var(--ink); border-radius: 999px; padding: 2px; background: #fff; flex: none; }
 .lang a { text-decoration: none; padding: 5px 14px; border-radius: 999px; font-size: 13.5px; font-weight: 600; color: var(--ink); }
 .lang a[aria-current="true"] { background: var(--ink); color: #fff; }
@@ -183,6 +185,7 @@ footer p { margin: 0; max-width: 80ch; }
   </div>
   <div class="meta">
     <button type="button" class="wishbtn" id="wishbtn" aria-pressed="false"></button> <span class="stamp" id="stamp"></span>
+    <a class="ig" href="https://www.instagram.com/seoulartonview/" target="_blank" rel="noopener" aria-label="Instagram @seoulartonview"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a>
   </div>
 </header>
 <div class="summary" id="summary" aria-live="polite"></div>

@@ -11,7 +11,7 @@ Usage: python3 build.py   (run from the repository root)
 import datetime, html, json, os
 
 SITE = "https://seoulart.jes-pr.com/"
-INSTAGRAM = ""  # set to the full profile URL once the account exists, e.g. https://www.instagram.com/seoulartonview/
+INSTAGRAM = "https://www.instagram.com/seoulartonview/"  # set to the full profile URL once the account exists, e.g. https://www.instagram.com/seoulartonview/
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
 

@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="ko" href="https://seoulart.jes-pr.com/ko/">
 <link rel="alternate" hreflang="x-default" href="https://seoulart.jes-pr.com/">
 <meta name="last-modified" content="2026-12-01">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://seoulart.jes-pr.com/ko/#website", "name": "서울 전시 지도", "alternateName": ["Seoul Art On View", "서울 아트 맵", "Seoul Art Map", "서울 갤러리 지도", "서울 미술관 전시 지도"], "description": "서울 아트 맵: 한남, 삼청, 청담, 성수 등 서울 갤러리와 미술관의 현재 전시를 권역별 지도로 정리했습니다. 매주 업데이트합니다. 제공: JESPR(제스퍼), 글로벌 아트 홍보 에이전시.", "url": "https://seoulart.jes-pr.com/ko/", "inLanguage": "ko", "publisher": {"@id": "https://jes-pr.com/#org"}}, {"@type": "Organization", "@id": "https://jes-pr.com/#org", "name": "JESPR", "alternateName": "제스퍼", "url": "https://jes-pr.com/", "description": "Global art PR agency based in Seoul."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://seoulart.jes-pr.com/ko/#website", "name": "서울 전시 지도", "alternateName": ["Seoul Art On View", "서울 아트 맵", "Seoul Art Map", "서울 갤러리 지도", "서울 미술관 전시 지도"], "description": "서울 아트 맵: 한남, 삼청, 청담, 성수 등 서울 갤러리와 미술관의 현재 전시를 권역별 지도로 정리했습니다. 매주 업데이트합니다. 제공: JESPR(제스퍼), 글로벌 아트 홍보 에이전시.", "url": "https://seoulart.jes-pr.com/ko/", "inLanguage": "ko", "publisher": {"@id": "https://jes-pr.com/#org"}}, {"@type": "Organization", "@id": "https://jes-pr.com/#org", "name": "JESPR", "alternateName": "제스퍼", "url": "https://jes-pr.com/", "description": "Global art PR agency based in Seoul.", "sameAs": ["https://www.instagram.com/seoulartonview/"]}]}</script>
 <script>window.DEFAULT_LANG="ko";window.DATA_BASE="../";</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -80,6 +80,8 @@ html[lang="ko"] .brand h1 { font-family: "IBM Plex Sans KR", sans-serif; font-we
 .meta { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
 .stamp { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .titlerow { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; }
+.ig { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border: 1px solid var(--ink); border-radius: 999px; background: #fff; color: var(--ink); flex: none; }
+.ig:hover { background: var(--ink); color: #fff; }
 .lang { display: inline-flex; border: 1px solid var(--ink); border-radius: 999px; padding: 2px; background: #fff; flex: none; }
 .lang a { text-decoration: none; padding: 5px 14px; border-radius: 999px; font-size: 13.5px; font-weight: 600; color: var(--ink); }
 .lang a[aria-current="true"] { background: var(--ink); color: #fff; }
@@ -204,6 +206,7 @@ footer p { margin: 0; max-width: 80ch; }
   </div>
   <div class="meta">
     <button type="button" class="wishbtn" id="wishbtn" aria-pressed="false"></button> <span class="stamp" id="stamp"></span>
+    <a class="ig" href="https://www.instagram.com/seoulartonview/" target="_blank" rel="noopener" aria-label="Instagram @seoulartonview"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a>
   </div>
 </header>
 <div class="summary" id="summary" aria-live="polite"></div>
