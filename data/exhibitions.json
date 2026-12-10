@@ -591,7 +591,11 @@
         "ko": "웨인 티보"
       },
       "start": "2026-09-19",
-      "end": "2027-02-21"
+      "end": "2027-02-21",
+      "blurb": {
+        "en": "Retrospective of 105 works spanning seven decades, from cakes and deli counters to portraits, cityscapes and beach scenes.",
+        "ko": "70년에 걸친 작업을 105점으로 돌아보는 국내 첫 회고전입니다. 케이크와 델리 진열대부터 초상, 도시 풍경, 해변 그림까지 선보입니다."
+      }
     },
     {
       "id": "semaarchive-ohyun",
@@ -613,7 +617,11 @@
         "ko": "오윤"
       },
       "start": "2026-08-27",
-      "end": "2027-02-14"
+      "end": "2027-02-14",
+      "blurb": {
+        "en": "31 artworks and over 300 archival items, including original print blocks, marking 40 years since the death of a 1980s Minjung Art printmaker.",
+        "ko": "작고 40주기를 맞아 작품 31점과 판화 원판, 드로잉, 노트 등 아카이브 자료 300여 점을 선보입니다. 유족이 2024년 기증한 자료를 바탕으로 합니다."
+      }
     },
     {
       "id": "whanki-highlights",
@@ -661,6 +669,10 @@
       "flag": {
         "en": "Korean title not confirmed.",
         "ko": "국문 제목 미확인"
+      },
+      "blurb": {
+        "en": "Paulownia box inscriptions recording how works were acquired and appraised, shown with 51 items of Joseon painting, calligraphy and modern art.",
+        "ko": "오동나무 상자에 먹으로 쓴 상서(箱書)로 소장품의 입수와 감정, 보존 내력을 살펴봅니다. 상서와 김홍도, 김정희 등의 작품 51건을 선보입니다."
       }
     },
     {
@@ -684,7 +696,11 @@
       },
       "start": "2026-08-21",
       "end": "2027-01-03",
-      "unofficialEn": true
+      "unofficialEn": true,
+      "blurb": {
+        "en": "42 paintings by two artists from different eras, shown across three floors around the themes of emptying out and layered time and material.",
+        "ko": "서로 다른 시대와 문화권의 두 작가 회화 42점을 3개 층에 걸쳐 선보입니다. 비움의 과정과 시간, 물질이 겹쳐 쌓이는 깊이를 다룹니다."
+      }
     },
     {
       "id": "leeum-koo",
@@ -706,7 +722,11 @@
         "ko": "구정아"
       },
       "start": "2026-09-05",
-      "end": "2026-12-27"
+      "end": "2026-12-27",
+      "blurb": {
+        "en": "Largest solo show in Korea so far, with 1990s works and new commissions using gravity, light, scent and sound across galleries, lobby and outer walls.",
+        "ko": "국내 최대 규모의 개인전으로, 1990년대 작업과 신작을 선보입니다. 중력, 빛, 향, 소리처럼 정해진 형태가 없는 요소를 전시장과 로비, 건물 외벽에 펼칩니다."
+      }
     },
     {
       "id": "lehmann-kimyunshin",
@@ -728,7 +748,11 @@
         "ko": "김윤신"
       },
       "start": "2026-11-05",
-      "end": "2026-12-24"
+      "end": "2026-12-24",
+      "blurb": {
+        "en": "Historical and new paintings, wood sculptures and painting-sculptures on material, gesture and nature, shown across two floors.",
+        "ko": "회화와 목조 조각, 회화와 조각을 결합한 작업 등 과거작과 신작을 두 개 층에 선보입니다. 재료와 몸짓, 자연의 관계를 다루며 귀국 후 이 갤러리에서 여는 첫 개인전입니다."
+      }
     },
     {
       "id": "pace-evelyn",
@@ -750,7 +774,11 @@
         "ko": "팸 에블린"
       },
       "start": "2026-11-12",
-      "end": "2027-01-09"
+      "end": "2027-01-09",
+      "blurb": {
+        "en": "Nine oil paintings and recent works on paper on London city life, drawing on glass reflections, graffiti and light on concrete.",
+        "ko": "런던의 도시 생활을 주제로 한 유화 9점과 최근 종이 작업을 선보이는 한국 첫 개인전입니다. 유리 건물의 반사와 그래피티, 콘크리트 위 석양빛에서 추상을 끌어냅니다."
+      }
     },
     {
       "id": "gladstone-paik",
@@ -772,7 +800,11 @@
         "ko": "백승아"
       },
       "start": "2026-11-12",
-      "end": "2027-01-09"
+      "end": "2027-01-09",
+      "blurb": {
+        "en": "Twelve large multi-panel paintings from the ongoing Self Configuration series, shown at the gallery's Hannam-dong space.",
+        "ko": "연작 <Self Configuration>에서 나온 대형 멀티 패널 회화 12점을 한남동 갤러리에서 선보입니다."
+      }
     },
     {
       "id": "schipper-gander",
@@ -794,7 +826,11 @@
         "ko": "라이언 갠더"
       },
       "start": "2026-11-21",
-      "end": "2027-01-16"
+      "end": "2027-01-16",
+      "blurb": {
+        "en": "Sculpture, installation and animatronic works, including a mechanical squirrel and toad and a ticket dispenser that prints sentences from novels.",
+        "ko": "조각, 설치, 애니매트로닉스 작업을 선보입니다. 벽 콘센트에서 내다보는 기계 다람쥐, 소설의 첫 문장과 마지막 문장을 인쇄하는 티켓 발급기 등이 나옵니다."
+      }
     },
     {
       "id": "apma-lewitt",
@@ -816,7 +852,11 @@
         "ko": "솔 르윗"
       },
       "start": "2026-09-01",
-      "end": "2027-02-28"
+      "end": "2027-02-28",
+      "blurb": {
+        "en": "45 works including 13 wall drawings, from early structures to color compositions; the artist's first large-scale survey in Korea.",
+        "ko": "벽 드로잉 13점을 포함해 45점으로 초기 구조 작업부터 색채 중심의 후기 작업까지 살펴봅니다. 작가의 국내 첫 대규모 조망전입니다."
+      }
     },
     {
       "id": "nmk-zurich",
@@ -842,6 +882,10 @@
       "flag": {
         "en": "End date is April 18 or April 28, 2027, depending on the source.",
         "ko": "종료일이 출처에 따라 2027년 4월 18일 또는 4월 28일"
+      },
+      "blurb": {
+        "en": "85 works by 49 artists from Kunsthaus Zürich, grouped by how art responded to upheavals such as the French Revolution and the discovery of X-rays.",
+        "ko": "스위스 쿤스트하우스 취리히 소장품 85점을 국내에서 처음 선보입니다. 프랑스 혁명과 X선 발견 같은 격변기에 예술이 보인 반응을 주제별로 구성했습니다."
       }
     },
     {
@@ -864,7 +908,11 @@
         "ko": "메흐디 가디안루"
       },
       "start": "2026-11-05",
-      "end": "2026-12-24"
+      "end": "2026-12-24",
+      "blurb": {
+        "en": "Paintings and a sculpture of playground slides, boxes and stairs in pink and yellow, on free will and waiting; first solo show in Korea.",
+        "ko": "놀이터 미끄럼틀과 상자, 계단을 분홍과 노랑으로 그린 회화와 조각을 선보이는 한국 첫 개인전입니다. 자유의지와 기다림을 주제로 합니다."
+      }
     },
     {
       "id": "whitecube-gates",
@@ -876,7 +924,7 @@
       },
       "lat": 37.5235,
       "lng": 127.0362,
-      "url": "https://www.whitecube.com",
+      "url": "https://www.whitecube.com/gallery-exhibitions/theaster-gates-seoul-2026",
       "title": {
         "en": "African Still Life",
         "ko": "African Still Life"
@@ -886,7 +934,11 @@
         "ko": "시어스터 게이츠"
       },
       "start": "2026-11-04",
-      "end": "2026-12-18"
+      "end": "2026-12-18",
+      "blurb": {
+        "en": "Sculpture, ceramics and a listening room built on an archive of over 14,000 recordings; first solo show in Korea, framed as still life and self-portrait.",
+        "ko": "조각과 도자 작업, 1만 4천여 장의 녹음 자료를 바탕으로 한 감상실을 선보이는 한국 첫 개인전입니다. 정물을 일종의 자화상으로 풀어냅니다."
+      }
     },
     {
       "id": "horim-sigan",
