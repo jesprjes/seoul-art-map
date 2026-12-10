@@ -983,7 +983,11 @@
       },
       "start": "2026-11-24",
       "end": "2027-03-28",
-      "unofficialEn": true
+      "unofficialEn": true,
+      "blurb": {
+        "en": "65 works in six sections from 1908 to the 1970s, including paintings, sculpture, ceramics and stained glass; 61 are new to Korea.",
+        "ko": "1908년부터 1970년대까지 6개 부문으로 구성한 65점을 선보입니다. 회화, 조각, 도자, 스테인드글라스 작업을 포함하며 61점은 국내에서 처음 공개됩니다."
+      }
     },
     {
       "id": "pompidou-garden",
@@ -1006,7 +1010,11 @@
       },
       "start": null,
       "end": "2027-03-07",
-      "unofficialEn": true
+      "unofficialEn": true,
+      "blurb": {
+        "en": "Outdoor sculptures in the Oudolf Garden: colored metal casts, eroding soap angels and plant-body forms that change with sun, wind and rain.",
+        "ko": "오우돌프 가든에서 색을 입힌 금속 조각, 비바람에 서서히 변하는 비누 천사, 식물과 인체가 섞인 조각을 선보입니다. 작품과 정원이 시간에 따라 함께 변하는 모습을 다룹니다."
+      }
     },
     {
       "id": "alt1-morandi",
@@ -1028,7 +1036,11 @@
         "ko": "조르조 모란디"
       },
       "start": "2026-11-21",
-      "end": "2027-03-01"
+      "end": "2027-03-01",
+      "blurb": {
+        "en": "About 80 oils, etchings, drawings and watercolors, with studio objects and etching plates, arranged in eight thematic sections.",
+        "ko": "유화, 에칭, 드로잉, 수채화 등 80여 점과 작업실 소품, 동판을 여덟 개 주제로 나누어 선보입니다. 우피치 미술관에서 빌려온 1924년 자화상이 국내에서 처음 공개됩니다."
+      }
     },
     {
       "id": "spacek-kaws",
@@ -1051,7 +1063,11 @@
       },
       "start": "2026-07-23",
       "end": "2026-12-27",
-      "unofficialEn": true
+      "unofficialEn": true,
+      "blurb": {
+        "en": "More than 20 acrylic paintings and black bronze sculptures with the characters CHUM, Companion and Accomplice, on friendship, conflict and posture.",
+        "ko": "아크릴 회화와 검은 청동 조각 20여 점을 선보입니다. CHUM, Companion, Accomplice 캐릭터로 친구와 이웃의 관계, 갈등, 몸짓에 담긴 감정을 다룹니다."
+      }
     },
     {
       "id": "mmcag-okeeffe",
@@ -1074,7 +1090,11 @@
       },
       "start": "2026-11-12",
       "end": "2027-03-21",
-      "unofficialEn": true
+      "unofficialEn": true,
+      "blurb": {
+        "en": "117 works, mainly from the Art Institute of Chicago, pairing American modernist paintings with photographs by Stieglitz, Strand and Weston.",
+        "ko": "시카고 미술관의 스티글리츠 컬렉션을 중심으로 회화와 사진 117점을 선보입니다. 재현과 추상의 경계, 도시와 자연에 대한 미국 모더니즘의 반응을 살펴봅니다."
+      }
     },
     {
       "id": "kl-lam",
@@ -1118,7 +1138,11 @@
         "ko": "23인(팀)"
       },
       "start": null,
-      "end": "2026-12-27"
+      "end": "2026-12-27",
+      "blurb": {
+        "en": "23 artists and collectives, co-curated with Palais de Tokyo, in a room where every radio is tuned to a different station; the first edition at Hoam.",
+        "ko": "팔레 드 도쿄와 공동 기획하며 작가와 팀 23곳이 참여합니다. 서로 다른 주파수가 겹치는 공간을 주제로 하며, 호암미술관에서 처음 열리는 아트 스펙트럼입니다."
+      }
     },
     {
       "id": "njp-translocal",
@@ -1140,7 +1164,11 @@
         "ko": "크리스틴 선 김, 제인 진 카이젠, 비비안 카쿠리, 비아히츠 외"
       },
       "start": "2026-11-05",
-      "end": "2027-03-28"
+      "end": "2027-03-28",
+      "blurb": {
+        "en": "Works by four artists, with Pinacoteca de São Paulo, revisit Paik's 1984 satellite projects through moon, sound, language and deaf experience.",
+        "ko": "백남준의 1984년 위성 프로젝트를 되짚는 전시로, 상파울루 피나코테카와 공동 개최합니다. 달, 소리, 언어, 청각장애 경험을 통해 지역 간 연결과 단절을 다룹니다."
+      }
     },
     {
       "id": "suma-leeyoungil",
@@ -1167,6 +1195,10 @@
       "flag": {
         "en": "Title confirmed by the museum; dates from its January plan and not yet confirmed.",
         "ko": "제목은 미술관 확인, 기간은 1월 발표 계획 기준으로 미확인"
+      },
+      "blurb": {
+        "en": "Unreleased works from the artist's Suwon years, representative colored paintings, and about 40 archival items such as catalogs and photographs.",
+        "ko": "수원 시기의 미공개 작품과 대표작, 도록과 신문 기사, 사진 등 아카이브 자료 40여 점을 선보입니다. 근대 채색화 작가로 다시 살펴봅니다."
       }
     },
     {
@@ -1189,7 +1221,11 @@
         "ko": "아시아 8개 지역 14인(팀)"
       },
       "start": "2026-10-29",
-      "end": "2027-02-14"
+      "end": "2027-02-14",
+      "blurb": {
+        "en": "14 artists and collectives from eight Asian countries on politics, ecology, labor, gender and disaster, marking the museum's 20th anniversary.",
+        "ko": "아시아 8개국 작가와 팀 14곳이 참여하는 개관 20주년 기념전입니다. 서구 근대성과 자본, 국가 권력이 남긴 흔적을 정치, 생태, 노동, 젠더, 재난의 관점에서 다룹니다."
+      }
     },
     {
       "id": "hyundai-leemyoungho",
@@ -1211,7 +1247,11 @@
         "ko": "이명호"
       },
       "start": "2026-10-29",
-      "end": "2026-12-20"
+      "end": "2026-12-20",
+      "blurb": {
+        "en": "About 30 recent photographs and canvas works, including images of Kiribati and a pagoda tree at the site of a vanished Deoksugung hall.",
+        "ko": "최근 작업 30여 점을 선보입니다. 해수면 상승 위기에 놓인 키리바시와 덕수궁 선원전 터에 남은 회화나무를 담은 연작이 포함됩니다."
+      }
     },
     {
       "id": "hyundai-parkminjoon",
@@ -1256,7 +1296,11 @@
       },
       "start": "2026-11-05",
       "end": "2026-12-05",
-      "unofficialEn": true
+      "unofficialEn": true,
+      "blurb": {
+        "en": "21 paintings of figures in colored forests, drawn from childhood memories of the artist's hometown Cheorwon and built by layering and scraping lines.",
+        "ko": "작가의 고향 철원에 대한 어린 시절 기억에서 출발한 회화 21점을 선보입니다. 선을 겹치고 긁어내기를 반복해 색을 쌓아 올린 숲 속 인물들을 그렸습니다."
+      }
     },
     {
       "id": "daelim-dcf",
@@ -1279,7 +1323,11 @@
       },
       "start": "2026-10-30",
       "end": "2027-05-30",
-      "unofficialEn": true
+      "unofficialEn": true,
+      "blurb": {
+        "en": "About 70 domestic and international works from the mid-20th century to today, shown publicly for the first time and arranged without regard to era or genre.",
+        "ko": "20세기 중반부터 현재까지 국내외 작가 작품 70여 점을 처음 공개합니다. 시대와 장르를 가리지 않고 배치해 작품 사이의 새로운 연결을 찾아보게 합니다."
+      }
     },
     {
       "id": "oci-ie",
