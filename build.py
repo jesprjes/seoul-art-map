@@ -54,8 +54,10 @@ def main():
             if x.get("url"):
                 venue = '<a href="%s" rel="noopener">%s</a>' % (e(x["url"]), venue)
             artists = x.get("artists", {}).get("en")
-            parts.append("<li><strong>%s</strong>%s<br>%s · %s</li>" % (
-                title, (" · " + e(artists)) if artists and artists != t else "", venue, e(dates)))
+            bl = x.get("blurb", {}).get("en")
+            parts.append("<li><strong>%s</strong>%s<br>%s · %s%s</li>" % (
+                title, (" · " + e(artists)) if artists and artists != t else "", venue, e(dates),
+                ("<br>" + e(bl)) if bl else ""))
         parts.append("</ul></div>")
     static_list = "\n".join(parts)
 

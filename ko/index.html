@@ -150,6 +150,7 @@ html[lang="ko"] .region .area { text-transform: none; letter-spacing: 0; }
 .card h3 i { font-style: italic; }
 .card h3 .tr { font-size: 12px; font-weight: 400; color: var(--muted); font-style: normal; margin-left: 6px; white-space: nowrap; }
 .card .artists { color: var(--muted); font-size: 14px; }
+.card .blurb { color: #3a3f4a; font-size: 13.5px; line-height: 1.45; margin: 5px 0 2px; }
 .card .dates { font-size: 13px; font-variant-numeric: tabular-nums; }
 .card .type { color: var(--muted); }
 .flag { margin-top: 4px; font-size: 13px; background: var(--warn-soft); color: var(--warn); padding: 6px 10px; border-radius: 4px; }
@@ -593,6 +594,7 @@ footer p { margin: 0; max-width: 80ch; }
           (e._st === "between" ? "<h3>" + esc(t.betweenTitle) + "</h3>" + (e.note ? '<div class="note">' + esc(e.note[L]) + "</div>" : "") :
           "<h3>" + titleHTML(e) + "</h3>" +
           '<div class="artists">' + esc(e.artists[L]) + "</div>" +
+          (e.blurb && e.blurb[L] ? '<div class="blurb">' + esc(e.blurb[L]) + "</div>" : "") +
           '<div class="dates">' + esc(range(e, L)) + "</div>") +
           (e.appointment ? '<div class="appt"><b>' + t.appt + "</b> " + esc(e.appointment[L]) + "</div>" : "") +
           (e.flag ? '<div class="flag"><b>' + t.verify + "</b> " + esc(e.flag[L]) + "</div>" : "") +
