@@ -960,7 +960,11 @@
         "ko": "소장품전"
       },
       "start": null,
-      "end": "2026-12-12"
+      "end": "2026-12-12",
+      "blurb": {
+        "en": "About 90 collection items, including armillary spheres, sundials, calendars, and screens, shown in three sections on cyclical time, sky observation, and years.",
+        "ko": "자연과 우주, 인간의 삶을 이해하는 틀로서 시간을 다룬 소장품전입니다. 혼천의와 해시계, 달력, 병풍 등 약 90점을 순환, 관상, 세월 세 부분으로 나누어 선보입니다."
+      }
     },
     {
       "id": "pompidou-chagall",
@@ -1449,7 +1453,11 @@
         "ko": "Dahoon Nam"
       },
       "start": "2026-10-31",
-      "end": "2026-12-12"
+      "end": "2026-12-12",
+      "blurb": {
+        "en": "Replicas of works by Calder, Hirst, and Giacometti made from Pokemon cards, car parts, soup cans, and other mass-produced materials, questioning what is real.",
+        "ko": "칼더, 허스트, 자코메티의 작품을 포켓몬 카드와 자동차 부품, 수프 캔 등 대량생산된 재료로 다시 만든 작업을 선보입니다. 불완전한 복제를 통해 무엇이 진짜인지 묻습니다."
+      }
     },
     {
       "id": "arko-leap",
@@ -1706,7 +1714,11 @@
         "ko": "안나 레아 후흐트"
       },
       "start": "2026-11-18",
-      "end": "2027-01-07"
+      "end": "2027-01-07",
+      "blurb": {
+        "en": "Thirteen works, seven watercolors and six ceramic sculptures, recast everyday objects, figures and spaces as scenes between the real and the unreal.",
+        "ko": "수채화 7점과 도자 조각 6점, 총 13점을 선보입니다. 일상의 사물과 인물, 공간을 현실과 비현실 사이의 장면으로 풀어냅니다."
+      }
     },
     {
       "id": "ganahannam-lost",
@@ -2139,6 +2151,10 @@
       "flag": {
         "en": "English spelling of the artist's name not confirmed by the museum.",
         "ko": "작가 영문 표기 미확인"
+      },
+      "blurb": {
+        "en": "New photographs pairing side-profile portraits with nighttime cityscapes, in which daytime portraits are installed in night scenes and photographed again.",
+        "ko": "옆모습 인물 사진과 도시의 밤 풍경을 결합한 신작 사진을 선보입니다. 낮에 찍은 인물 사진을 밤의 도시에 설치해 다시 촬영한 작업입니다."
       }
     },
     {
@@ -2236,7 +2252,11 @@
         "ko": "수자 라인하르트"
       },
       "start": "2026-12-04",
-      "end": "2027-01-16"
+      "end": "2027-01-16",
+      "blurb": {
+        "en": "About 20 landscape paintings, drawings, and paper collages of lakes, trees, houses, and hills in smooth oil surfaces and warm pastel tones.",
+        "ko": "호수, 나무, 집, 언덕 등을 단순한 형태와 따뜻한 파스텔 톤으로 그린 풍경화와 드로잉, 종이 콜라주 약 20점을 선보입니다."
+      }
     },
     {
       "id": "bukseoul-sound",
@@ -2315,7 +2335,11 @@
         "en": "Kang Jun-seok",
         "ko": "강준석"
       },
-      "end": "2026-12-26"
+      "end": "2026-12-26",
+      "blurb": {
+        "en": "Eighteen paintings imagining a journey from forest and garden to water, which stands for purification, renewal, and coexistence of people and nature.",
+        "ko": "숲과 정원에서 물로 이어지는 여정을 상상한 회화 18점을 선보입니다. 물을 정화와 회복의 매개로 삼아 사람과 자연의 공존을 그립니다."
+      }
     },
     {
       "id": "artspace3-park",
@@ -2382,7 +2406,11 @@
         "ko": "본선 진출 작가 20인"
       },
       "start": "2026-12-16",
-      "end": "2027-02-20"
+      "end": "2027-02-20",
+      "blurb": {
+        "en": "New works by 20 finalists, selected from 702 applicants, in painting, sculpture, installation, video, sound, and other media.",
+        "ko": "지원자 702명 중 선정된 최종 후보 20명의 신작을 선보입니다. 회화, 조각, 설치, 영상, 사운드 등 다양한 매체의 작품이 나옵니다."
+      }
     },
     {
       "id": "shinsegae-leesangwon",
@@ -2508,6 +2536,10 @@
       "flag": {
         "en": "Korean title from a press report; the gallery's site gives the title in English only. Its Daegu space shows The Origins over the same dates.",
         "ko": "국문 제목은 언론 보도 기준(갤러리 사이트는 영문만 표기). 같은 기간 대구 공간에서는 <더 오리진> 전시."
+      },
+      "blurb": {
+        "en": "A stainless steel and lighting installation of rectangular metal structures with light leaking through the gaps, exploring presence and absence.",
+        "ko": "스테인리스 스틸과 조명으로 만든 설치 작업을 선보입니다. 직사각형 금속 구조물 틈새로 새어 나오는 빛으로 존재와 부재를 이야기합니다."
       }
     },
     {
@@ -2662,6 +2694,10 @@
       "flag": {
         "en": "The gallery gives the title in English only; Korean spelling of the artist's name is ours.",
         "ko": "갤러리가 영문 제목만 게시. 작가명 국문 표기는 임의 표기"
+      },
+      "blurb": {
+        "en": "Monochrome eyewater paintings of figures shedding a single tear, a large-scale painting, and painted stools made for the artist's cat.",
+        "ko": "한 방울의 눈물을 흘리는 인물을 그린 단색 배경의 아이워터 연작과 대형 회화, 작가의 고양이를 위해 만든 그림 스툴을 선보입니다."
       }
     },
     {
@@ -3008,7 +3044,11 @@
         "ko": "표기식"
       },
       "start": "2026-09-23",
-      "end": "2027-03-01"
+      "end": "2027-03-01",
+      "blurb": {
+        "en": "More than 460 photographs and videos, mainly of Han River light, arranged as a single day from dawn to night.",
+        "ko": "한강 윤슬과 노을을 비롯한 사진과 영상 460여 점을 새벽부터 밤까지 하루의 흐름으로 구성했습니다."
+      }
     },
     {
       "id": "gs-yongsan-walls",
@@ -3031,7 +3071,11 @@
         "ko": "브래드 월스"
       },
       "start": "2026-09-11",
-      "end": "2027-03-01"
+      "end": "2027-03-01",
+      "blurb": {
+        "en": "More than 130 large-scale works across six zones show everyday movements such as ballet, artistic swimming and tennis photographed from directly overhead.",
+        "ko": "발레, 아티스틱 스위밍, 테니스 같은 일상의 움직임을 머리 위에서 촬영한 대형 작품 130점 이상을 여섯 개 구역에 선보입니다. 인체가 도형이 되고 사람 사이의 공간이 리듬이 되는 장면을 담았습니다."
+      }
     },
     {
       "id": "gs-hannam-venue",
