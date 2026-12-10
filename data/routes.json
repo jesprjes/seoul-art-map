@@ -72,6 +72,294 @@
      "lat": 37.5385,
      "lng": 127.0095
     }
+   ],
+   "region": "hannam"
+  },
+  {
+   "id": "samcheong-gallery",
+   "region": "samcheong",
+   "short": {
+    "en": "Samcheong gallery route",
+    "ko": "삼청 갤러리 루트"
+   },
+   "title": {
+    "en": "Gallery route: Samcheong",
+    "ko": "갤러리 루트: 삼청"
+   },
+   "km": 0.9,
+   "desc": {
+    "en": "Gallery Hyundai to Museum Hanmi, one afternoon.",
+    "ko": "갤러리현대에서 뮤지엄한미까지, 오후 한나절."
+   },
+   "stops": [
+    {
+     "venue": {
+      "en": "Gallery Hyundai",
+      "ko": "갤러리현대"
+     },
+     "lat": 37.5778,
+     "lng": 126.981
+    },
+    {
+     "venue": {
+      "en": "MMCA Seoul",
+      "ko": "국립현대미술관 서울"
+     },
+     "lat": 37.5788,
+     "lng": 126.98
+    },
+    {
+     "venue": {
+      "en": "Kukje Gallery, Hanok",
+      "ko": "국제갤러리 한옥"
+     },
+     "lat": 37.5806,
+     "lng": 126.9806
+    },
+    {
+     "venue": {
+      "en": "Hakgojae Gallery",
+      "ko": "학고재"
+     },
+     "lat": 37.58,
+     "lng": 126.9811
+    },
+    {
+     "venue": {
+      "en": "PKM Gallery · PKM+",
+      "ko": "PKM 갤러리·PKM+"
+     },
+     "lat": 37.5823,
+     "lng": 126.9814
+    },
+    {
+     "venue": {
+      "en": "Museum Hanmi Samcheong",
+      "ko": "뮤지엄한미 삼청"
+     },
+     "lat": 37.5845,
+     "lng": 126.981
+    }
+   ]
+  },
+  {
+   "id": "cheongdam-gallery",
+   "region": "cheongdam",
+   "short": {
+    "en": "Cheongdam gallery route",
+    "ko": "청담 갤러리 루트"
+   },
+   "title": {
+    "en": "Gallery route: Cheongdam",
+    "ko": "갤러리 루트: 청담"
+   },
+   "km": 1.2,
+   "desc": {
+    "en": "White Cube to Lazy Mike, one afternoon.",
+    "ko": "화이트 큐브에서 레이지마이크까지, 오후 한나절."
+   },
+   "stops": [
+    {
+     "venue": {
+      "en": "White Cube Seoul",
+      "ko": "화이트 큐브 서울"
+     },
+     "lat": 37.5235,
+     "lng": 127.0362
+    },
+    {
+     "venue": {
+      "en": "Perrotin Seoul",
+      "ko": "페로탕 서울"
+     },
+     "lat": 37.5237,
+     "lng": 127.0365
+    },
+    {
+     "venue": {
+      "en": "Kimreeaa Gallery, Cheongdam",
+      "ko": "김리아갤러리(청담)"
+     },
+     "lat": 37.5265,
+     "lng": 127.0445
+    },
+    {
+     "venue": {
+      "en": "Shinsegae Gallery Cheongdam, Boon the Shop Cheongdam",
+      "ko": "신세계갤러리 청담(분더샵 청담)"
+     },
+     "lat": 37.5253,
+     "lng": 127.0449
+    },
+    {
+     "venue": {
+      "en": "SONGEUN",
+      "ko": "송은"
+     },
+     "lat": 37.5246,
+     "lng": 127.0452
+    },
+    {
+     "venue": {
+      "en": "Lazy Mike, Cheongdam",
+      "ko": "Lazy Mike, 청담"
+     },
+     "lat": 37.5245,
+     "lng": 127.0475
+    }
+   ]
+  },
+  {
+   "id": "seongbuk-museum",
+   "region": "seongbuk",
+   "short": {
+    "en": "Seongbuk route",
+    "ko": "성북 루트"
+   },
+   "title": {
+    "en": "Route: Seongbuk",
+    "ko": "루트: 성북"
+   },
+   "km": 1.1,
+   "desc": {
+    "en": "Four stops around Seongbuk-dong.",
+    "ko": "성북동 일대 4곳."
+   },
+   "stops": [
+    {
+     "venue": {
+      "en": "BB&M, Seongbuk-dong",
+      "ko": "BB&M(성북동)"
+     },
+     "lat": 37.593,
+     "lng": 126.993
+    },
+    {
+     "venue": {
+      "en": "Kansong Art Museum",
+      "ko": "간송미술관"
+     },
+     "lat": 37.594,
+     "lng": 126.995
+    },
+    {
+     "venue": {
+      "en": "Seongbuk Museum of Art",
+      "ko": "성북구립미술관"
+     },
+     "lat": 37.592,
+     "lng": 126.997
+    },
+    {
+     "venue": {
+      "en": "Wooson Gallery Seoul",
+      "ko": "우손갤러리 서울"
+     },
+     "lat": 37.5915,
+     "lng": 127.0035
+    }
+   ]
+  },
+  {
+   "id": "euljiro-space",
+   "region": "euljiro",
+   "short": {
+    "en": "Euljiro route",
+    "ko": "을지로 루트"
+   },
+   "title": {
+    "en": "Route: Euljiro",
+    "ko": "루트: 을지로"
+   },
+   "km": 1.2,
+   "desc": {
+    "en": "Three alternative spaces in Euljiro.",
+    "ko": "을지로의 대안공간 3곳."
+   },
+   "stops": [
+    {
+     "venue": {
+      "en": "Categorie, 3F, 113 Samgak-dong, Jung-gu",
+      "ko": "까떼고리(중구 삼각동 113, 3층)"
+     },
+     "lat": 37.5682,
+     "lng": 126.9858
+    },
+    {
+     "venue": {
+      "en": "PS CENTER, Euljiro (3F, 18 Changgyeonggung-ro 5da-gil)",
+      "ko": "PS CENTER(을지예술센터, 창경궁로5다길 18, 3층)"
+     },
+     "lat": 37.5672,
+     "lng": 126.9965
+    },
+    {
+     "venue": {
+      "en": "Alternative Space LOOP (3F, 172-1 Cheonggyecheon-ro)",
+      "ko": "대안공간 루프(청계천로 172-1, 3층)"
+     },
+     "lat": 37.5682,
+     "lng": 126.9988
+    }
+   ]
+  },
+  {
+   "id": "sinsa-gallery",
+   "region": "gangnam",
+   "short": {
+    "en": "Sinsa route",
+    "ko": "신사 루트"
+   },
+   "title": {
+    "en": "Route: Sinsa",
+    "ko": "루트: 신사"
+   },
+   "km": 2.0,
+   "desc": {
+    "en": "Five stops around Sinsa and Nonhyeon.",
+    "ko": "신사·논현 일대 5곳."
+   },
+   "stops": [
+    {
+     "venue": {
+      "en": "Coreana Museum of Art (827 Eonju-ro, Gangnam-gu)",
+      "ko": "코리아나미술관(강남구 언주로 827)"
+     },
+     "lat": 37.5218,
+     "lng": 127.0235
+    },
+    {
+     "venue": {
+      "en": "Gallery JJ, Sinsa",
+      "ko": "갤러리JJ(신사)"
+     },
+     "lat": 37.5262,
+     "lng": 127.0265
+    },
+    {
+     "venue": {
+      "en": "BHAK, 35 Dosan-daero 25-gil, Sinsa",
+      "ko": "갤러리박 BHAK(도산대로25길 35)"
+     },
+     "lat": 37.5232,
+     "lng": 127.0292
+    },
+    {
+     "venue": {
+      "en": "Gallery Royal, Royal&Co House B1, Nonhyeon",
+      "ko": "갤러리로얄(로얄앤코하우스 B1, 논현로 709)"
+     },
+     "lat": 37.5197,
+     "lng": 127.0315
+    },
+    {
+     "venue": {
+      "en": "Horim Museum, Sinsa",
+      "ko": "호림박물관 신사분관"
+     },
+     "lat": 37.5245,
+     "lng": 127.0335
+    }
    ]
   }
  ]
