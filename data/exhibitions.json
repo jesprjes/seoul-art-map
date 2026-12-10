@@ -1373,7 +1373,11 @@
       },
       "start": "2026-10-23",
       "end": "2027-02-28",
-      "unofficialEn": true
+      "unofficialEn": true,
+      "blurb": {
+        "en": "About 200 vintage prints, original collages and new prints, tracing a fashion photographer's turn to film, literature and old architecture.",
+        "ko": "빈티지 프린트와 오리지널 콜라주, 새로 제작한 프린트 등 200점가량을 선보입니다. 패션 사진에서 영화, 문학, 오래된 건축과 도시로 옮겨간 작업을 따라갑니다."
+      }
     },
     {
       "id": "kcy-oh",
@@ -1419,7 +1423,11 @@
       },
       "start": "2026-10-20",
       "end": "2026-12-20",
-      "unofficialEn": true
+      "unofficialEn": true,
+      "blurb": {
+        "en": "Ink works, thread drawings and new rubbings tied to the artists' shared Seongbuk-dong hanok, on home as a place where life and work coexist.",
+        "ko": "두 작가가 함께한 성북동 한옥을 중심으로 먹 작업과 실 드로잉, 새로 제작한 탁본 작업을 선보입니다. 삶과 창작이 함께하는 공간으로서 집을 다룹니다."
+      }
     },
     {
       "id": "bbm-dahoonnam",
@@ -1646,7 +1654,11 @@
         "ko": "단체전"
       },
       "start": "2026-10-16",
-      "end": "2027-02-28"
+      "end": "2027-02-28",
+      "blurb": {
+        "en": "More than 60 artists in 42 stories across eight zones, covering 120 years from the 1903 migration to Hawaii to today, for the museum's 50th anniversary.",
+        "ko": "개관 50주년을 맞아 60여 명의 작가를 42개의 이야기로 엮어 선보입니다. 1903년 하와이 이민부터 현재까지 120여 년의 이주, 전쟁, 산업화, 민주화를 다룹니다."
+      }
     },
     {
       "id": "ropac-cragg",
@@ -1668,7 +1680,11 @@
         "ko": "토니 크랙"
       },
       "start": "2026-11-26",
-      "end": "2027-02-13"
+      "end": "2027-02-13",
+      "blurb": {
+        "en": "16 sculptures in bronze, wood and steel from the past decade, on the internal structures behind forms and on sculpture as a way to find new forms.",
+        "ko": "지난 10년간 제작한 청동, 나무, 강철 조각 16점을 선보입니다. 사물의 겉모습 뒤에 있는 내부 구조와, 조각을 통한 새로운 형태의 발견을 다룹니다."
+      }
     },
     {
       "id": "mrw-hucht",
@@ -1782,7 +1798,11 @@
         "ko": "소장품전"
       },
       "start": "2026-10-16",
-      "end": "2026-12-06"
+      "end": "2026-12-06",
+      "blurb": {
+        "en": "70 works by 60 artists from the 1970s to the 2000s, arranged by decade with archival materials, on the link between art history and exhibition history.",
+        "ko": "1970년대부터 2000년대까지 작가 60명의 작품 70점을 연대별로 선보이고 아카이브 자료를 함께 전시합니다. 미술사와 전시사의 관계를 다룹니다."
+      }
     },
     {
       "id": "seaa-portrait",
@@ -1805,7 +1825,11 @@
       },
       "start": "2026-09-15",
       "end": "2027-01-09",
-      "unofficialEn": true
+      "unofficialEn": true,
+      "blurb": {
+        "en": "20 paintings by 14 artists in three rooms on dreams, abstraction and landscape, from Chagall and de Kooning to Hockney and Nicolas Party.",
+        "ko": "14명의 작가가 그린 회화 20점을 꿈, 추상, 풍경이라는 세 전시실로 나누어 선보입니다. 샤갈, 데 쿠닝부터 호크니, 니콜라스 파티까지 아우릅니다."
+      }
     },
     {
       "id": "xlarge-hong",
@@ -1880,6 +1904,10 @@
       "flag": {
         "en": "The museum's site gives the title in English only; Korean title not confirmed.",
         "ko": "미술관 홈페이지에 영문 제목만 게재됨. 국문 제목 미확인."
+      },
+      "blurb": {
+        "en": "About 250 works, over 70 new to Korea, in six sections laid out like a letter, with six media installations that animate paintings with music and movement.",
+        "ko": "250점가량을 편지의 쪽수처럼 6개 구역으로 나누어 선보이며 70여 점은 국내 첫 공개입니다. 그림에 음악과 움직임을 더한 미디어 설치 6점도 마련했습니다."
       }
     },
     {
@@ -1902,7 +1930,11 @@
         "ko": "제임스 터렐, 이반 나바로, 김아영, 필립 파레노 외"
       },
       "start": "2026-07-10",
-      "end": "2027-10-31"
+      "end": "2027-10-31",
+      "blurb": {
+        "en": "Light-based works by nine artists across the lobby, circular galleries and sculpture park, marking the 40th anniversary of the Gwacheon building.",
+        "ko": "과천관 개관 40주년을 맞아 로비와 원형 전시실, 야외 조각공원에서 아홉 작가의 빛을 다룬 작업을 선보입니다. 미술관 전체를 하나의 전시 공간으로 엮었습니다."
+      }
     },
     {
       "id": "mmcadsg-paris",
@@ -2003,6 +2035,10 @@
       "flag": {
         "en": "Dates from a third-party listing; confirm with the museum.",
         "ko": "기간은 외부 전시 목록 기준, 박물관 확인 필요"
+      },
+      "blurb": {
+        "en": "About 190 items, including royal belongings, portraits, clothing, jewelry and furniture, shown with modern fashion and film costumes; co-organized with the V&A.",
+        "ko": "왕실 소장품과 초상화, 의복, 보석, 가구 등 190여 건을 현대 패션과 영화 의상과 함께 선보입니다. 영국 빅토리아 앤드 앨버트 박물관과 공동 기획했습니다."
       }
     },
     {
@@ -2121,7 +2157,11 @@
         "ko": "권병준"
       },
       "start": "2026-06-11",
-      "end": "2027-05-16"
+      "end": "2027-05-16",
+      "blurb": {
+        "en": "Media art show for children and all ages with six pieces, mostly new works, on a space that embraces children and on coexistence of technology and humans.",
+        "ko": "어린이를 안아주는 공간을 주제로 한 신작 중심의 미디어 작품 6점을 선보입니다. 기술과 인간, 다양한 존재의 공존을 어린이의 눈높이에서 다룹니다."
+      }
     },
     {
       "id": "drawingroom-mimul",
@@ -2219,6 +2259,10 @@
       "flag": {
         "en": "International exchange show with about 20 artists and teams; the full list is not yet published. A Seoul city preview from January gave the title as provisional.",
         "ko": "약 20명(팀) 참여 국제교류전. 전체 참여 작가 명단 미공개. 1월 서울시 소개 기사는 제목을 가제로 표기"
+      },
+      "blurb": {
+        "en": "About 110 works by 19 artists and teams in drawing, sound, video, installation and performance, tracing sound art from radio avant-garde to performance.",
+        "ko": "드로잉, 사운드, 영상, 설치, 퍼포먼스 등 110여 점을 19개 작가와 팀의 작업으로 선보입니다. 라디오 기반 실험 사운드에서 사운드 퍼포먼스까지 소리의 역사를 다룹니다."
       }
     },
     {
