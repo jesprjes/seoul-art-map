@@ -166,6 +166,14 @@ footer p { margin: 0; max-width: 80ch; }
 .card .go { margin-top: 8px; font-size: 13px; }
 .card .go a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
 .card .go a:hover { color: var(--ink); border-color: var(--ink); }
+.rn { display: inline-block; min-width: 20px; height: 20px; line-height: 20px; text-align: center; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: 12px; font-weight: 600; margin-right: 6px; }
+.routeinfo { grid-column: 1 / -1; margin: 0 0 12px; font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; }
+.routeinfo a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+.routeinfo a:hover { border-color: var(--ink); }
+.map .rline { fill: none; stroke: var(--ink); stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.syncbtn { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; }
+.syncbtn:hover { border-color: var(--ink); }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--ink); color: var(--paper); padding: 10px 16px; border-radius: 999px; font-size: 14px; z-index: 50; max-width: calc(100vw - 32px); }
 .brand .by { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
 .brand .by a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
 .brand .by a:hover { border-color: var(--ink); }
@@ -185,7 +193,7 @@ footer p { margin: 0; max-width: 80ch; }
     <p id="by" class="by"><!--BY--></p>
   </div>
   <div class="meta">
-    <button type="button" class="wishbtn" id="wishbtn" aria-pressed="false"></button> <span class="stamp" id="stamp"></span>
+    <button type="button" class="wishbtn" id="wishbtn" aria-pressed="false"></button> <button type="button" class="syncbtn" id="syncbtn"></button> <span class="stamp" id="stamp"></span>
     <a class="ig" href="https://www.instagram.com/seoulartonview/" target="_blank" rel="noopener" aria-label="Instagram @seoulartonview"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a>
   </div>
 </header>
@@ -193,6 +201,7 @@ footer p { margin: 0; max-width: 80ch; }
 <div class="filters">
   <div class="row" id="f-search"><input type="search" id="q" class="qbox" autocomplete="off" aria-label="Search"></div>
   <div class="row" id="f-region"><span class="lbl" id="lbl-region">Area</span></div>
+  <div class="row" id="f-route" hidden><span class="lbl" id="lbl-route">Routes</span></div>
   <div class="row" id="f-status"><span class="lbl" id="lbl-status">Status</span></div>
   <div class="row" id="f-mark"><span class="lbl" id="lbl-mark">My list</span></div>
   <div class="row" id="f-type"><span class="lbl" id="lbl-type">Venue</span></div>
@@ -229,7 +238,7 @@ footer p { margin: 0; max-width: 80ch; }
       hint: "Tap a dot to see what's on at that venue. Tap an area to zoom.",
       mapsrc: "Boundaries: Statistics Korea via southkorea-maps",
       none: "No exhibitions match these filters.",
-      sr_ph: "Search exhibition, artist or venue", dir: "Directions", by: "Provided by <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=header\" target=\"_blank\" rel=\"noopener\">JESPR (제스퍼)</a>, a global art PR agency", mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", mk_note: "Saved and seen marks stay in this browser only.",
+      sr_ph: "Search exhibition, artist or venue", dir: "Directions", by: "Provided by <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=header\" target=\"_blank\" rel=\"noopener\">JESPR (제스퍼)</a>, a global art PR agency", mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", mk_note: "Saved and seen marks stay in this browser. To use them on another device, tap Copy list link and open it there.", rt_lbl: "Routes", rt_word: "Route", rt_stops: function (n, km) { return n + " stops, about " + km + " km"; }, rt_walk: "Walking directions \u2197", sync: "Copy list link", sync_ok: "Link copied. Open it on another device to bring your list over.", sync_in: function (a, b) { return "Added " + a + " saved and " + b + " seen from the link."; }, sync_none: "Nothing saved yet to copy.",
       about: "Seoul Art On View is a free Seoul art map: a guide to current exhibitions at galleries, museums and nonprofit art spaces in Seoul, with some venues in Gyeonggi. It covers the main gallery districts: Samcheong and Bukchon, Hannam and Itaewon, Dosan Park and Cheongdam, Seongsu, and Gangnam, along with museums such as MMCA, SeMA and Leeum. Listings are checked every week. For national and city museums elsewhere in Korea, see the Korea Public Museum Map.",
       pub: "Seoul Art On View is published by JESPR (제스퍼), a global art PR agency. For press and partnership inquiries or to share exhibition information, visit <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=footer\" target=\"_blank\" rel=\"noopener\">jes-pr.com</a>.",
       foot1: "Compiled from venue websites and published listings. Dates and titles can change; confirm with the venue before visiting or publishing.",
@@ -253,7 +262,7 @@ footer p { margin: 0; max-width: 80ch; }
       hint: "점을 누르면 해당 공간의 전시를, 권역을 누르면 지도가 확대됩니다.",
       mapsrc: "경계: 통계청(southkorea-maps)",
       none: "조건에 맞는 전시가 없습니다.",
-      sr_ph: "전시, 작가, 공간 검색", dir: "길찾기", by: "제공: <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=header\" target=\"_blank\" rel=\"noopener\">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시", mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤어요", b_seen_done: "봤음", mk_note: "찜과 봤음 표시는 이 브라우저에만 저장됩니다.",
+      sr_ph: "전시, 작가, 공간 검색", dir: "길찾기", by: "제공: <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=header\" target=\"_blank\" rel=\"noopener\">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시", mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤어요", b_seen_done: "봤음", mk_note: "찜과 봤음 표시는 이 브라우저에 저장됩니다. 다른 기기에서 쓰려면 '내 목록 링크 복사'를 누르고 그 링크를 열어 주세요.", rt_lbl: "루트", rt_word: "루트", rt_stops: function (n, km) { return n + "곳, 약 " + km + "km"; }, rt_walk: "도보 길찾기 \u2197", sync: "내 목록 링크 복사", sync_ok: "링크를 복사했습니다. 다른 기기에서 열면 목록이 옮겨집니다.", sync_in: function (a, b) { return "링크에서 찜 " + a + "개, 봤음 " + b + "개를 가져왔습니다."; }, sync_none: "복사할 찜이나 봤음 표시가 아직 없습니다.",
       about: "서울 전시 지도(Seoul Art On View)는 서울 갤러리, 미술관, 비영리 전시 공간의 현재 전시를 정리한 무료 안내 지도입니다. 경기도 일부 공간도 포함합니다. 삼청·북촌, 한남·이태원, 도산공원·청담, 성수, 강남 등 주요 갤러리 지역과 국립현대미술관, 서울시립미술관, 리움 같은 미술관을 다룹니다. 매주 업데이트합니다. 서울 밖 전국 국공립미술관은 전국 국공립미술관 맵에서 볼 수 있습니다.",
       pub: "서울 전시 지도는 글로벌 아트 홍보 에이전시 제스퍼(JESPR)가 만듭니다. 보도·협업 문의와 전시 정보 제보는 <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=footer\" target=\"_blank\" rel=\"noopener\">jes-pr.com</a>에서 받습니다.",
       foot1: "각 공간 공식 사이트와 공개된 전시 정보를 바탕으로 정리했습니다. 일정과 제목은 바뀔 수 있으니 방문이나 보도 전 해당 공간에 확인하시기 바랍니다.",
@@ -264,7 +273,7 @@ footer p { margin: 0; max-width: 80ch; }
     }
   };
   var MON = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
-  var state = { lang: "en", region: "all", status: "all", type: "all", mark: "all", venue: null, q: "" };
+  var state = { lang: "en", region: "all", status: "all", type: "all", mark: "all", venue: null, q: "", route: null };
   var MK = "seoulartmap-marks-v1", marks = {};
   try { marks = JSON.parse(localStorage.getItem(MK) || "{}") || {}; } catch (err) { marks = {}; }
   function saveMarks() { try { localStorage.setItem(MK, JSON.stringify(marks)); } catch (err) {} }
@@ -276,7 +285,7 @@ footer p { margin: 0; max-width: 80ch; }
     if (state.mark === "seen") return !!m.s;
     return !m.s;
   }
-  var DATA, MAP, svg, gDots, VB = { x: 0, y: 0, w: 1000, h: 1000 }, anim = null;
+  var DATA, MAP, ROUTES = [], svg, gDots, VB = { x: 0, y: 0, w: 1000, h: 1000 }, anim = null;
 
   function today() {
     var s = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
@@ -312,7 +321,35 @@ footer p { margin: 0; max-width: 80ch; }
     var t = today();
     return DATA.exhibitions.map(function (e) { e._st = statusOf(e, t); return e; }).filter(function (e) { return e._st !== "ended"; }).filter(matchQ);
   }
+  function stopKey(s) { return s.lat.toFixed(4) + "," + s.lng.toFixed(4); }
+  function routeById(id) { for (var i = 0; i < ROUTES.length; i++) if (ROUTES[i].id === id) return ROUTES[i]; return null; }
+  function routeIdx(e, r) {
+    r = r || routeById(state.route); if (!r || e.lat == null) return -1;
+    var k = keyOf(e);
+    for (var i = 0; i < r.stops.length; i++) if (stopKey(r.stops[i]) === k) return i;
+    return -1;
+  }
+  function routeBounds(r) {
+    var pts = r.stops.map(function (s) { return proj(s.lng, s.lat); });
+    var x0 = Math.min.apply(null, pts.map(function (p) { return p[0]; })), x1 = Math.max.apply(null, pts.map(function (p) { return p[0]; }));
+    var y0 = Math.min.apply(null, pts.map(function (p) { return p[1]; })), y1 = Math.max.apply(null, pts.map(function (p) { return p[1]; }));
+    var w = Math.max(x1 - x0, 12), h = Math.max(y1 - y0, 12), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+    var host = document.getElementById("map").getBoundingClientRect();
+    var ar = host.width / Math.max(host.height, 1) || 1;
+    w *= 1.4; h *= 1.4;
+    if (w / h > ar) h = w / ar; else w = h * ar;
+    return { x: cx - w / 2, y: cy - h / 2, w: w, h: h };
+  }
+  function setRoute(id) {
+    state.route = state.route === id ? null : id;
+    state.venue = null;
+    if (state.route) { state.region = "all"; state.status = "all"; state.type = "all"; state.mark = "all"; state.q = ""; var qi = document.getElementById("q"); if (qi) qi.value = ""; }
+    render();
+    zoomTo(state.route ? routeBounds(routeById(state.route)) : boundsFor("all"), true);
+    if (state.route) { var l = document.getElementById("list"); if (l && l.scrollIntoView && window.innerWidth < 900) l.scrollIntoView({ behavior: "smooth", block: "start" }); }
+  }
   function matchRegion(e) {
+    if (state.route) return routeIdx(e) >= 0;
     if (state.region === "all") return true;
     if (state.region === "seoul" || state.region === "gyeonggi") return regionById(e.region).area === state.region;
     return e.region === state.region;
@@ -354,6 +391,13 @@ footer p { margin: 0; max-width: 80ch; }
     document.getElementById("lbl-status").textContent = t.status;
     document.getElementById("lbl-type").textContent = t.type;
     document.getElementById("lbl-mark").textContent = t.mk_label;
+    (function () {
+      var fr2 = document.getElementById("f-route"); if (!fr2) return;
+      while (fr2.children.length > 1) fr2.removeChild(fr2.lastChild);
+      fr2.hidden = !ROUTES.length;
+      document.getElementById("lbl-route").textContent = t.rt_lbl;
+      ROUTES.forEach(function (r) { fr2.appendChild(chip(r.short[L], r.stops.length, state.route === r.id, function () { setRoute(r.id); })); });
+    })();
     var base = list.filter(function (e) { return matchStatus(e) && matchType(e) && matchMark(e); });
     function cnt(fn) { return base.filter(fn).length; }
     fr.appendChild(chip(t.all, base.length, state.region === "all", function () { setRegion("all"); }));
@@ -383,7 +427,7 @@ footer p { margin: 0; max-width: 80ch; }
     });
   }
 
-  function setRegion(id) { state.region = id; state.venue = null; render(); zoomTo(boundsFor(id), true); }
+  function setRegion(id) { state.route = null; state.region = id; state.venue = null; render(); zoomTo(boundsFor(id), true); }
 
   function renderSummary(all, shown) {
     var t = T[state.lang], L = state.lang;
@@ -430,16 +474,24 @@ footer p { margin: 0; max-width: 80ch; }
     el.innerHTML = "";
     if (!shown.length) { el.innerHTML = '<p class="empty">' + t.none + "</p>"; return; }
     var order = { closing: 0, new: 1, on: 2, soon: 3, between: 4 };
-    DATA.regions.forEach(function (r) {
-      var items = shown.filter(function (e) { return e.region === r.id; });
+    var RT = state.route ? routeById(state.route) : null;
+    var groups = RT ? [{ id: "route", area: "route", en: RT.title.en, ko: RT.title.ko }] : DATA.regions;
+    groups.forEach(function (r) {
+      var items = RT ? shown.slice() : shown.filter(function (e) { return e.region === r.id; });
       if (!items.length) return;
       items.sort(function (a, b) {
+        if (RT) { var d = routeIdx(a, RT) - routeIdx(b, RT); if (d) return d; }
         if (a._st === "between" || b._st === "between") { if (a._st !== b._st) return order[a._st] - order[b._st]; return a.venue.en < b.venue.en ? -1 : 1; }
         if (a._st === "soon" || b._st === "soon") { if (a._st !== b._st) return order[a._st] - order[b._st]; if (a._st === "soon") return D(a.start) - D(b.start); }
         return D(a.end) - D(b.end);
       });
       var sec = document.createElement("section"); sec.className = "region"; sec.id = "r-" + r.id;
-      sec.innerHTML = '<div class="area">' + (r.area === "seoul" ? t.seoul : t.gyeonggi) + "</div><h2>" + esc(r[L]) + " <small>" + items.length + "</small></h2>";
+      sec.innerHTML = '<div class="area">' + (r.area === "route" ? t.rt_word : r.area === "seoul" ? t.seoul : t.gyeonggi) + "</div><h2>" + esc(r[L]) + " <small>" + items.length + "</small></h2>";
+      if (RT) {
+        var wp = RT.stops.map(function (s) { return s.lat + "," + s.lng; });
+        var wu = "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=" + wp[0] + "&destination=" + wp[wp.length - 1] + (wp.length > 2 ? "&waypoints=" + encodeURIComponent(wp.slice(1, -1).join("|")) : "");
+        sec.innerHTML += '<div class="routeinfo"><span>' + esc(RT.desc[L]) + " " + esc(t.rt_stops(RT.stops.length, RT.km)) + '.</span><a href="' + esc(wu) + '" target="_blank" rel="noopener">' + esc(t.rt_walk) + "</a></div>";
+      }
       var cards = document.createElement("div"); cards.className = "cards";
       items.forEach(function (e) {
         var a = document.createElement("article");
@@ -447,9 +499,10 @@ footer p { margin: 0; max-width: 80ch; }
         a.className = "card" + sc + (markOf(e).s ? " seen" : "") + (state.venue && keyOf(e) === state.venue ? " hl" : "");
         a.id = "e-" + e.id;
         var venue = esc(e.venue[L]);
+        var ri = RT ? routeIdx(e, RT) : -1;
         if (e.url) venue = '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + venue + "</a>";
         a.innerHTML =
-          '<div class="top"><span class="venue">' + venue + ' <span class="type">· ' + t[e.type] + '</span></span><span class="pill s-' + e._st + '">' + esc(pillText(e)) + "</span></div>" +
+          '<div class="top"><span class="venue">' + (ri >= 0 ? '<span class="rn">' + (ri + 1) + "</span>" : "") + venue + ' <span class="type">· ' + t[e.type] + '</span></span><span class="pill s-' + e._st + '">' + esc(pillText(e)) + "</span></div>" +
           (e._st === "between" ? "<h3>" + esc(t.betweenTitle) + "</h3>" + (e.note ? '<div class="note">' + esc(e.note[L]) + "</div>" : "") :
           "<h3>" + titleHTML(e) + "</h3>" +
           '<div class="artists">' + esc(e.artists[L]) + "</div>" +
@@ -554,13 +607,19 @@ footer p { margin: 0; max-width: 80ch; }
       tx.setAttribute("font-size", (isSeoul ? 10 : 11.5) * upp);
       tx.textContent = state.lang === "ko" ? tx._ko : tx._en;
     });
+    var RT = state.route ? routeById(state.route) : null;
+    if (RT) {
+      var pd = RT.stops.map(function (s, i) { var q = proj(s.lng, s.lat); return (i ? "L" : "M") + q[0] + " " + q[1]; }).join(" ");
+      gDots.appendChild(mk("path", { d: pd, "class": "rline", "stroke-width": 2 * upp, "stroke-dasharray": (6 * upp) + " " + (5 * upp) }));
+    }
     var groups = {};
     shownCache.forEach(function (e) { if (e.lat == null) return; var k = keyOf(e); (groups[k] = groups[k] || { e: e, items: [] }).items.push(e); });
     var all = {};
     DATA.exhibitions.forEach(function (e) { all[keyOf(e)] = e; });
     Object.keys(groups).forEach(function (k) {
       var g = groups[k], p = proj(g.e.lng, g.e.lat), n = g.items.length;
-      var r = (n > 1 ? 9 : 6.5) * upp;
+      var ri = RT ? routeIdx(g.e, RT) : -1;
+      var r = (ri >= 0 ? 9.5 : n > 1 ? 9 : 6.5) * upp;
       var c = mk("circle", { cx: p[0], cy: p[1], r: r, "class": "dot" + (g.items.every(function (x) { return x._st === "between"; }) ? " between" : "") + (state.venue === k ? " sel" : "") + (state.venue && state.venue !== k ? " dim" : ""), "stroke-width": 1.5 * upp, tabindex: "0", role: "button" });
       var name = g.e.venue[state.lang].split(/,| /)[0] === "" ? g.e.venue[state.lang] : g.e.venue[state.lang].replace(/,.*$/, "");
       c.setAttribute("aria-label", name + " (" + n + ")");
@@ -569,7 +628,7 @@ footer p { margin: 0; max-width: 80ch; }
       c.addEventListener("mouseenter", function () { showTip(name + " · " + n, p); });
       c.addEventListener("mouseleave", hideTip);
       gDots.appendChild(c);
-      if (n > 1) { var tx = mk("text", { x: p[0], y: p[1], "class": "dcount", "font-size": 10 * upp }); tx.textContent = n; gDots.appendChild(tx); }
+      if (ri >= 0 || n > 1) { var tx = mk("text", { x: p[0], y: p[1], "class": "dcount", "font-size": (ri >= 0 ? 11 : 10) * upp }); tx.textContent = ri >= 0 ? ri + 1 : n; gDots.appendChild(tx); }
     });
   }
   function showTip(text, p) {
@@ -608,6 +667,17 @@ footer p { margin: 0; max-width: 80ch; }
     document.getElementById("foot2").textContent = t.foot2 + " " + t.mk_note;
     var qi0 = document.getElementById("q"); if (qi0) qi0.placeholder = t.sr_ph;
     var all = active();
+    var sb = document.getElementById("syncbtn");
+    if (sb) {
+      sb.textContent = t.sync;
+      sb.onclick = function () {
+        var u = shareUrl();
+        if (!u) { toast(t.sync_none); return; }
+        function done() { toast(t.sync_ok); }
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(done, function () { window.prompt(t.sync, u); });
+        else window.prompt(t.sync, u);
+      };
+    }
     var wb = document.getElementById("wishbtn");
     if (wb) {
       var wn = all.filter(function (e) { return !!markOf(e).w; }).length;
@@ -627,6 +697,28 @@ footer p { margin: 0; max-width: 80ch; }
     drawDots();
   }
 
+  function toast(msg) {
+    var d = document.createElement("div"); d.className = "toast"; d.setAttribute("role", "status"); d.textContent = msg;
+    document.body.appendChild(d); setTimeout(function () { if (d.parentNode) d.parentNode.removeChild(d); }, 4000);
+  }
+  function shareUrl() {
+    var w = [], s = [];
+    Object.keys(marks).forEach(function (id) { if (marks[id].w) w.push(id); if (marks[id].s) s.push(id); });
+    if (!w.length && !s.length) return null;
+    var q = []; if (w.length) q.push("w=" + w.map(encodeURIComponent).join(",")); if (s.length) q.push("s=" + s.map(encodeURIComponent).join(","));
+    return location.origin + location.pathname + "?" + q.join("&") + "#" + state.lang;
+  }
+  function importFromUrl() {
+    var ps; try { ps = new URLSearchParams(location.search); } catch (err) { return; }
+    var w = (ps.get("w") || "").split(",").filter(Boolean), s = (ps.get("s") || "").split(",").filter(Boolean);
+    if (!w.length && !s.length) return;
+    var ok = /^[A-Za-z0-9_\-]{1,80}$/, nw = 0, ns = 0;
+    w.forEach(function (id) { if (ok.test(id)) { var m = marks[id] || {}; if (!m.w) nw++; m.w = 1; marks[id] = m; } });
+    s.forEach(function (id) { if (ok.test(id)) { var m = marks[id] || {}; if (!m.s) ns++; m.s = 1; marks[id] = m; } });
+    saveMarks();
+    try { history.replaceState(null, "", location.pathname + location.hash); } catch (err) {}
+    toast(T[state.lang].sync_in(nw, ns));
+  }
   function readHash() {
     var h = (location.hash || "").replace("#", "");
     if (h === "ko" || h === "en") return h;
@@ -639,10 +731,12 @@ footer p { margin: 0; max-width: 80ch; }
 
   Promise.all([
     fetch((window.DATA_BASE || "") + "data/exhibitions.json").then(function (r) { return r.json(); }),
-    fetch((window.DATA_BASE || "") + "data/map.json").then(function (r) { return r.json(); })
+    fetch((window.DATA_BASE || "") + "data/map.json").then(function (r) { return r.json(); }),
+    fetch((window.DATA_BASE || "") + "data/routes.json").then(function (r) { return r.json(); }).catch(function () { return { routes: [] }; })
   ]).then(function (res) {
-    DATA = res[0]; MAP = res[1];
+    DATA = res[0]; MAP = res[1]; ROUTES = (res[2] && res[2].routes) || [];
     state.lang = readHash();
+    importFromUrl();
     buildMap();
     render();
     zoomTo(boundsFor("all"), false);

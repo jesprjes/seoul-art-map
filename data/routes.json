@@ -1,0 +1,78 @@
+{
+ "routes": [
+  {
+   "id": "hannam-gallery",
+   "short": {
+    "en": "Hannam gallery route",
+    "ko": "한남 갤러리 루트"
+   },
+   "title": {
+    "en": "Gallery route: Hannam",
+    "ko": "갤러리 루트: 한남"
+   },
+   "km": 1.5,
+   "desc": {
+    "en": "Gladstone to Fort Hill, one afternoon.",
+    "ko": "글래드스톤에서 포트힐까지, 오후 한나절."
+   },
+   "stops": [
+    {
+     "venue": {
+      "en": "Gladstone Seoul",
+      "ko": "글래드스톤 서울"
+     },
+     "lat": 37.5385,
+     "lng": 126.9975
+    },
+    {
+     "venue": {
+      "en": "Leeum Museum of Art",
+      "ko": "리움미술관"
+     },
+     "lat": 37.5381,
+     "lng": 126.999
+    },
+    {
+     "venue": {
+      "en": "Lehmann Maupin Seoul",
+      "ko": "리만머핀 서울"
+     },
+     "lat": 37.5347,
+     "lng": 127.0005
+    },
+    {
+     "venue": {
+      "en": "Pace Seoul",
+      "ko": "페이스 서울"
+     },
+     "lat": 37.5372,
+     "lng": 127.003
+    },
+    {
+     "venue": {
+      "en": "Meyer Riegger Wolff",
+      "ko": "마이어리거울프"
+     },
+     "lat": 37.537,
+     "lng": 127.004
+    },
+    {
+     "venue": {
+      "en": "Esther Schipper Seoul",
+      "ko": "에스더쉬퍼 서울"
+     },
+     "lat": 37.5375,
+     "lng": 127.005
+    },
+    {
+     "venue": {
+      "en": "Thaddaeus Ropac Seoul Fort Hill",
+      "ko": "타데우스 로팍 서울 포트힐"
+     },
+     "lat": 37.5385,
+     "lng": 127.0095
+    }
+   ]
+  }
+ ]
+}
