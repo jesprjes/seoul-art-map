@@ -2061,7 +2061,11 @@
         "ko": "8개국 28팀 참여(레이첼 매클린, 료이치 쿠로카와, 이진 등)"
       },
       "start": "2026-11-26",
-      "end": "2026-12-09"
+      "end": "2026-12-09",
+      "blurb": {
+        "en": "Works by artists from Canada, Britain and elsewhere using AI-generated content, deepfake film, robotics and interactive sound, on fact, fiction and simulation.",
+        "ko": "캐나다, 영국 등 여러 나라 작가들이 AI 생성 콘텐츠, 딥페이크 영화, 로봇, 인터랙티브 사운드로 사실과 허구, 시뮬레이션의 경계를 다룹니다."
+      }
     },
     {
       "id": "lazymike-alonetogether",
