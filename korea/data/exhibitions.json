@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-15",
  "regions": [
   {
    "id": "seoul",
@@ -96,33 +96,6 @@
    },
    "start": "2026-08-28",
    "end": "2027-02-09"
-  },
-  {
-   "id": "mmca-seoul-aoy",
-   "region": "seoul",
-   "type": "national",
-   "venue": {
-    "en": "National Museum of Modern and Contemporary Art (MMCA), Seoul",
-    "ko": "국립현대미술관 서울"
-   },
-   "lat": 37.5788,
-   "lng": 126.9807,
-   "url": "https://www.mmca.go.kr",
-   "title": {
-    "en": "Korea Artist Prize 2026",
-    "ko": "올해의 작가상 2026"
-   },
-   "artists": {
-    "en": "Four finalists",
-    "ko": "최종 후보 작가 4인"
-   },
-   "start": "2026-07-24",
-   "end": "2026-12-06",
-   "unofficialEn": true,
-   "flag": {
-    "en": "Official English title and finalist names not checked.",
-    "ko": "공식 영문명과 작가 명단은 확인하지 못했습니다."
-   }
   },
   {
    "id": "mmca-seoul-read",
@@ -278,20 +251,16 @@
    "lng": 126.974,
    "url": "https://sema.seoul.go.kr",
    "title": {
-    "en": "Lynn Hershman Leeson",
-    "ko": "린 허쉬만 리슨"
+    "en": "Seulgi Lee: In Many Ways",
+    "ko": "요모조모 이슬기"
    },
    "artists": {
-    "en": "Lynn Hershman Leeson",
-    "ko": "린 허쉬만 리슨"
+    "en": "Seulgi Lee",
+    "ko": "이슬기"
    },
-   "start": "2026-10-01",
-   "end": "2027-02-07",
-   "unofficialEn": true,
-   "flag": {
-    "en": "Dates and title come from the 2026 plan (marked tentative); confirm with SeMA.",
-    "ko": "2026년 계획 발표 기준(가칭)입니다. 서울시립미술관에 확인하세요."
-   }
+   "start": "2026-11-26",
+   "end": "2027-02-28",
+   "unofficialEn": true
   },
   {
    "id": "sema-bukseoul",
@@ -318,6 +287,56 @@
    "flag": {
     "en": "Title and dates come from SeMA's 2026 plan (marked tentative); opening not yet confirmed.",
     "ko": "서울시립미술관 2026년 계획(가칭) 기준 제목과 일정입니다. 개막은 아직 확인되지 않았습니다."
+   }
+  },
+  {
+   "id": "sema-bukseoul-heart",
+   "region": "seoul",
+   "type": "metro",
+   "venue": {
+    "en": "Seoul Museum of Art (SeMA), Buk-Seoul",
+    "ko": "서울시립미술관 북서울미술관"
+   },
+   "lat": 37.6422,
+   "lng": 127.0642,
+   "url": "https://sema.seoul.go.kr",
+   "title": {
+    "en": "You in My Heart",
+    "ko": "내 마음속에 너는"
+   },
+   "artists": {
+    "en": "Kwon Byungjun (children's exhibition)",
+    "ko": "권병준 (어린이 전시)"
+   },
+   "start": "2026-06-11",
+   "end": "2027-05-16",
+   "unofficialEn": true
+  },
+  {
+   "id": "sema-bukseoul-universal",
+   "region": "seoul",
+   "type": "metro",
+   "venue": {
+    "en": "Seoul Museum of Art (SeMA), Buk-Seoul",
+    "ko": "서울시립미술관 북서울미술관"
+   },
+   "lat": 37.6422,
+   "lng": 127.0642,
+   "url": "https://sema.seoul.go.kr",
+   "title": {
+    "en": "Universal You",
+    "ko": "보편타당한 당신"
+   },
+   "artists": {
+    "en": "Sim Ida-eun",
+    "ko": "심이다은"
+   },
+   "start": "2026-06-25",
+   "end": "2027-04-11",
+   "unofficialEn": true,
+   "flag": {
+    "en": "Start year inferred from a city news article that says only 'last June'.",
+    "ko": "서울시 기사에 '지난 6월'로만 나와 시작 연도는 추정입니다."
    }
   },
   {
@@ -348,11 +367,17 @@
    "lat": 37.653,
    "lng": 127.047,
    "url": "https://sema.seoul.go.kr",
-   "between": true,
-   "note": {
-    "en": "A show is planned for December. Dates not confirmed.",
-    "ko": "12월 전시가 예정되어 있습니다. 일정은 확인되지 않았습니다."
+   "title": {
+    "en": "Waves of Diffusion",
+    "ko": "확산의 물결"
    },
+   "artists": {
+    "en": "Six photographers from the collection, about 158 works",
+    "ko": "정희섭, 문선호, 이경모, 홍순태, 장진필, 이은주 (작품 158점 내외)"
+   },
+   "start": "2026-11-25",
+   "end": "2027-03-21",
+   "unofficialEn": true,
    "flag": {
     "en": "Pin location approximate.",
     "ko": "핀 위치는 대략적입니다."
@@ -734,8 +759,8 @@
    "url": "https://www.gyeongnam.go.kr/gmoa",
    "between": true,
    "flag": {
-    "en": "A Song Jeong-in show was listed but its dates were not checked. Pin location not set.",
-    "ko": "송정인 기획전이 확인되나 일정은 확인하지 못했습니다. 핀 위치는 지정하지 않았습니다."
+    "en": "Last listed shows (Song Jeong-in, Jung Yeondu) ended Nov. 1. Pin location not set.",
+    "ko": "마지막 확인된 전시(송정인, 정연두)는 11월 1일 종료. 핀 위치는 지정하지 않았습니다."
    }
   },
   {
