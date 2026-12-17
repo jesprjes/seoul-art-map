@@ -184,7 +184,7 @@ def main():
     ])
     kout = tpl.replace('<html lang="en">', '<html lang="ko">', 1).replace("<!--SEO_HEAD-->", khead).replace("<!--STATIC_LIST-->", "\n".join(kparts)).replace("<!--ABOUT-->", e(ABOUT_KO)).replace("<!--BY-->", BY_KO)
     kout = kout.replace('<h1 id="h-title">Seoul Art On View</h1>', '<h1 id="h-title">서울 전시 지도</h1>', 1)
-    kout = re.sub(r'(<p id="h-sub">).*?(</p>)', r'\g<1>서울 아트 맵: 서울·경기 갤러리, 미술관, 비영리 공간의 전시를 권역별로 정리했습니다. 매주 업데이트합니다.\g<2>', kout, count=1)
+    kout = re.sub(r'(<p id="h-sub">).*?(</p>)', r'\g<1>서울·경기 갤러리, 미술관, 비영리 공간의 전시를 권역별로 정리했습니다. 매주 업데이트합니다.\g<2>', kout, count=1)
     os.makedirs(os.path.join(ROOT, "ko"), exist_ok=True)
     open(os.path.join(ROOT, "ko/index.html"), "w", encoding="utf-8").write(kout)
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(
