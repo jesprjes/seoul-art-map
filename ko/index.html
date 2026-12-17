@@ -38,30 +38,45 @@
   --muted: #646a76;
   --line: #d8dbe1;
   --land: #e7e9ee;
+  --dot: #0d0d0f; --dotline: #f4ff1a;
   --land-seoul: #ffffff;
-  --accent: #2b3fd6;
-  --accent-soft: #e3e6fb;
-  --warn: #a2560b;
-  --warn-soft: #fbefdd;
-  --new: #0f7a52;
-  --new-soft: #dcf2e8;
-  --closing: #b0302a;
-  --closing-soft: #f8e1df;
+  --accent: #0d0d0f;
+  --accent-soft: #fbffb0;
+  --warn: #0d0d0f;
+  --warn-soft: #fbffb0;
+  --new: #0d0d0f;
+  --new-soft: #f4ff1a;
+  --closing: #f4ff1a;
+  --closing-soft: #0d0d0f;
   --card: #ffffff;
-  --display: "Instrument Serif", "Times New Roman", serif;
-  --body: "IBM Plex Sans", "IBM Plex Sans KR", system-ui, sans-serif;
+  --display: "Helvetica Neue", Helvetica, Arial, "Nanum Gothic", "Apple SD Gothic Neo", sans-serif;
+  --body: "Helvetica Neue", Helvetica, Arial, "Nanum Gothic", "Apple SD Gothic Neo", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #121419; --ink: #eceef2; --muted: #9aa0ac; --line: #2c3039;
+    --land: #1b1e25; --land-seoul: #242833; --accent: #f4ff1a; --accent-soft: #2b2d0c; --dot: #f4ff1a; --dotline: #121419;
+    --warn: #f4ff1a; --warn-soft: #2b2d0c; --new: #0d0d0f; --new-soft: #f4ff1a;
+    --closing: #f4ff1a; --closing-soft: #2b2d0c; --card: #181b21; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #121419; --ink: #eceef2; --muted: #9aa0ac; --line: #2c3039;
+  --land: #1b1e25; --land-seoul: #242833; --accent: #f4ff1a; --accent-soft: #2b2d0c; --dot: #f4ff1a; --dotline: #121419;
+  --warn: #f4ff1a; --warn-soft: #2b2d0c; --new: #0d0d0f; --new-soft: #f4ff1a;
+  --closing: #f4ff1a; --closing-soft: #2b2d0c; --card: #181b21; color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
 body { background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.5; }
-html[lang="ko"] body { word-break: keep-all; }
+html[lang="ko"] body { font-family: "Nanum Gothic", "Apple SD Gothic Neo", sans-serif; word-break: keep-all; }
 a { color: inherit; }
 button { font: inherit; color: inherit; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 header.top { padding: 28px 24px 18px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: end; justify-content: space-between; }
 .brand h1 { font-family: var(--display); font-weight: 400; font-size: clamp(30px, 4.4vw, 46px); line-height: 1.02; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
-html[lang="ko"] .brand h1 { font-family: "IBM Plex Sans KR", sans-serif; font-weight: 600; font-size: clamp(26px, 3.6vw, 36px); letter-spacing: -0.02em; }
+html[lang="ko"] .brand h1 { font-family: "Nanum Gothic", "Apple SD Gothic Neo", sans-serif; font-weight: 600; font-size: clamp(26px, 3.6vw, 36px); letter-spacing: -0.02em; }
 .brand p { margin: 8px 0 0; color: var(--muted); max-width: 62ch; }
 .meta { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
 .stamp { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
@@ -99,7 +114,7 @@ main { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); a
 .map .muni { fill: var(--land); stroke: var(--line); }
 .map .muni.seoul { fill: var(--land-seoul); }
 .map .mlabel { fill: var(--muted); font-family: var(--body); pointer-events: none; }
-.map .dot { fill: var(--accent); stroke: var(--card); cursor: pointer; }
+.map .dot { fill: var(--dot); stroke: var(--dotline); stroke-width: 2; cursor: pointer; }
 .map .dot.dim { opacity: 0.18; }
 .map .dot.sel { fill: var(--ink); }
 .map .dcount.idle { fill: var(--ink); }
@@ -109,7 +124,7 @@ main { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); a
 
 .list { padding: 8px 24px 48px; display: grid; gap: 28px; }
 .region h2 { font-family: var(--display); font-weight: 400; font-size: 26px; margin: 18px 0 2px; display: flex; align-items: baseline; gap: 10px; }
-html[lang="ko"] .region h2 { font-family: "IBM Plex Sans KR", sans-serif; font-weight: 600; font-size: 20px; }
+html[lang="ko"] .region h2 { font-family: "Nanum Gothic", "Apple SD Gothic Neo", sans-serif; font-weight: 600; font-size: 20px; }
 .region h2 small { font-family: var(--body); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .region .area { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
 html[lang="ko"] .region .area { text-transform: none; letter-spacing: 0; }
@@ -203,52 +218,9 @@ footer p { margin: 0; max-width: 80ch; }
 .brand .by { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
 .brand .by a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
 .brand .by a:hover { border-color: var(--ink); }
-
-/* Neon minimal skin (Dec. 2026): white page, hairline rules, small grotesk type, neon yellow #f4ff1a as the single accent. No blue, green, red or brown. */
-:root { --neon: #f4ff1a; --ink: #0d0d0f; --paper: #fff; --muted: #77777d; --line: #cfcfcb; --land: #f1f1ef; --land-seoul: #fff;
-  --accent: #0d0d0f; --accent-soft: #fbffb0; --warn: #0d0d0f; --warn-soft: #fbffb0; --new: #0d0d0f; --new-soft: #f4ff1a;
-  --closing: #f4ff1a; --closing-soft: #0d0d0f;
-  --display: "Helvetica Neue", Helvetica, Arial, "Nanum Gothic", "Apple SD Gothic Neo", sans-serif; --body: "Helvetica Neue", Helvetica, Arial, "Nanum Gothic", "Apple SD Gothic Neo", sans-serif; color-scheme: light; }
-body, html[lang="ko"] body { font-family: "Helvetica Neue", Helvetica, Arial, "Nanum Gothic", "Apple SD Gothic Neo", sans-serif; font-size: 13.5px; letter-spacing: -.005em; }
-header.top { background: var(--neon); border-bottom: 1px solid var(--ink); padding: 14px 24px 22px; min-height: 0; }
-.brand h1, html[lang="ko"] .brand h1 { font-family: "Helvetica Neue", Helvetica, Arial, "Nanum Gothic", "Apple SD Gothic Neo", sans-serif; font-weight: 500; text-transform: uppercase; line-height: .95; letter-spacing: -.045em; font-size: clamp(38px, 8.6vw, 104px); color: var(--ink); margin-top: 34px; }
-html[lang="ko"] .brand h1 { font-family: "Nanum Gothic", "Apple SD Gothic Neo", sans-serif; font-weight: 800; font-size: clamp(32px, 7vw, 80px); letter-spacing: -.035em; line-height: 1.05; }
-.brand p, .stamp, .brand p a { color: var(--ink); font-size: 12.5px; }
-.ig { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
-.chip { border-radius: 0; background: transparent; border: 0; border-bottom: 1px solid transparent; padding: 3px 2px; font-size: 12.5px; margin-right: 8px; }
-.chip:hover { border-bottom-color: var(--ink); background: transparent; }
-.chip[aria-pressed="true"] { background: var(--neon); color: var(--ink); border-bottom-color: var(--ink); padding: 3px 6px; }
-.chip .n { color: var(--muted); }
-.chip[aria-pressed="true"] .n { color: var(--ink); opacity: .6; }
-.map .dot { fill: var(--ink); stroke: var(--neon); stroke-width: 3; }
-.region h2, html[lang="ko"] .region h2 { font-family: "Helvetica Neue", Helvetica, Arial, "Nanum Gothic", "Apple SD Gothic Neo", sans-serif; font-weight: 500; text-transform: uppercase; letter-spacing: -.02em; font-size: 22px; display: block; margin-top: 14px; background: none; }
-.region h2 .hl { background: none; padding: 0; }
-.region { border-top: 6px solid var(--neon); padding-top: 4px; }
-.region .card:first-of-type { border-top: 0; }
-.region h2 small { margin-left: 6px; }
-html[lang="ko"] .region h2 { font-family: "Nanum Gothic", "Apple SD Gothic Neo", sans-serif; font-weight: 800; font-size: 19px; }
-.card { border: 0; border-top: 1px solid var(--ink); border-radius: 0; box-shadow: none; background: transparent; padding-left: 0; padding-right: 0; }
-.card.s-closing, .card.s-soon, .card.s-new, .card.s-on, .card.s-between { border-left: 0; }
-.card h3 { font-family: "Helvetica Neue", Helvetica, Arial, "Nanum Gothic", "Apple SD Gothic Neo", sans-serif; font-weight: 500; letter-spacing: -.02em; font-size: 19px; }
-.card .venue { font-weight: 500; font-size: 12px; letter-spacing: 0; color: var(--ink); }
-.card .venue a { border-bottom-color: var(--ink); }
-.card .dates { font-weight: 400; color: var(--ink); }
-.card .artists, .card .blurb { color: var(--muted); }
-.pill { border-radius: 0; font-weight: 500; }
-.pill.s-closing { background: var(--ink); color: var(--neon); }
-.pill.s-new { background: var(--neon); color: var(--ink); }
-.pill.s-soon { background: transparent; color: var(--ink); border: 1px dashed var(--ink); }
-.pill.s-on, .pill.s-between { border-radius: 0; }
-.flag, .appt { background: var(--accent-soft); color: var(--ink); border-left: 2px solid var(--ink); border-radius: 0; }
-.mk, .mk[aria-pressed="false"] { border-radius: 0; border: 1px solid var(--ink); background: transparent; }
-.mk[aria-pressed="true"] { background: var(--neon); color: var(--ink); border-color: var(--ink); }
-.card.hl { outline: 2px solid var(--ink); outline-offset: 4px; }
-.mapwrap, .list, main, .layout { min-width: 0; max-width: 100%; }
-.map { max-width: 100%; }
-.card .top { min-width: 0; }
 @media (max-width: 860px) { main { grid-template-columns: minmax(0, 1fr); } }
 .list { grid-template-columns: minmax(0, 1fr); }
-.region, .cards { min-width: 0; }
+.mapwrap, .region, .cards { min-width: 0; max-width: 100%; }
 .card > * { min-width: 0; overflow-wrap: anywhere; }
 </style>
 </head>
@@ -715,7 +687,7 @@ html[lang="ko"] .region h2 { font-family: "Nanum Gothic", "Apple SD Gothic Neo",
         return D(a.end) - D(b.end);
       });
       var sec = document.createElement("section"); sec.className = "region"; sec.id = "r-" + r.id;
-      sec.innerHTML = '<div class="area">' + (r.area === "route" ? t.rt_word : r.area === "seoul" ? t.seoul : t.gyeonggi) + "</div><h2><span class=\"hl\">" + esc(r[L]) + "</span> <small>" + items.length + "</small></h2>";
+      sec.innerHTML = '<div class="area">' + (r.area === "route" ? t.rt_word : r.area === "seoul" ? t.seoul : t.gyeonggi) + "</div><h2>" + esc(r[L]) + " <small>" + items.length + "</small></h2>";
       var cards = document.createElement("div"); cards.className = "cards";
       items.forEach(function (e) {
         var a = document.createElement("article");
