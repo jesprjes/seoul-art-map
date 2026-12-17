@@ -122,32 +122,6 @@
       "end": "2027-02-09"
     },
     {
-      "id": "mmca-reading",
-      "region": "samcheong",
-      "type": "museum",
-      "venue": {
-        "en": "MMCA Seoul, Galleries 6 and 7 and Gallery Madang",
-        "ko": "국립현대미술관 서울 6·7전시실, 전시마당"
-      },
-      "lat": 37.5788,
-      "lng": 126.98,
-      "url": "https://www.mmca.go.kr",
-      "title": {
-        "en": "Ways of Reading: From Paper to Pixel",
-        "ko": "읽기의 기술: 종이에서 픽셀로"
-      },
-      "artists": {
-        "en": "Group exhibition",
-        "ko": "단체전"
-      },
-      "start": "2026-11-27",
-      "end": "2027-04-11",
-      "flag": {
-        "en": "Opening-week press reports give Nov. 27, 2026–Apr. 11, 2027; earlier listings gave Nov. 20, 2026–Apr. 4, 2027. Not yet confirmed on the museum's site.",
-        "ko": "개막 주간 보도는 2026.11.27–2027.4.11, 이전 안내처는 2026.11.20–2027.4.4. 미술관 사이트에서 아직 미확인"
-      }
-    },
-    {
       "id": "kukje-holzer",
       "region": "samcheong",
       "type": "gallery",
@@ -677,32 +651,6 @@
       "end": "2027-02-28"
     },
     {
-      "id": "nmk-zurich",
-      "region": "hannam",
-      "type": "museum",
-      "venue": {
-        "en": "National Museum of Korea, Special Exhibition Gallery 1",
-        "ko": "국립중앙박물관 특별전시실 1"
-      },
-      "lat": 37.5239,
-      "lng": 126.9803,
-      "url": "https://www.museum.go.kr",
-      "title": {
-        "en": "Modern Art in Times of Change: Masterpieces from Kunsthaus Zürich",
-        "ko": "모던 아트의 탄생: 스위스 쿤스트하우스 취리히 소장품 특별전"
-      },
-      "artists": {
-        "en": "Monet, Matisse, Picasso, Chagall, Brancusi, Giacometti and others",
-        "ko": "모네, 마티스, 피카소, 샤갈, 브랑쿠시, 자코메티 외"
-      },
-      "start": "2026-11-27",
-      "end": "2027-04-18",
-      "flag": {
-        "en": "End date is April 18 or April 28, 2027, depending on the source.",
-        "ko": "종료일이 출처에 따라 2027년 4월 18일 또는 4월 28일"
-      }
-    },
-    {
       "id": "perrotin-ghadyanloo",
       "region": "cheongdam",
       "type": "gallery",
@@ -949,33 +897,6 @@
       "end": "2027-03-28"
     },
     {
-      "id": "suma-leeyoungil",
-      "region": "southgg",
-      "type": "museum",
-      "venue": {
-        "en": "Suwon Museum of Art",
-        "ko": "수원시립미술관"
-      },
-      "lat": 37.2817,
-      "lng": 127.0175,
-      "url": "https://suma.suwon.go.kr",
-      "title": {
-        "en": "Lee Young-il",
-        "ko": "이영일"
-      },
-      "artists": {
-        "en": "Lee Young-il",
-        "ko": "이영일"
-      },
-      "start": "2026-11-24",
-      "end": "2027-03-07",
-      "unofficialEn": true,
-      "flag": {
-        "en": "Title confirmed by the museum; dates from its January plan and not yet confirmed.",
-        "ko": "제목은 미술관 확인, 기간은 1월 발표 계획 기준으로 미확인"
-      }
-    },
-    {
       "id": "gmoma-indexasia",
       "region": "southgg",
       "type": "museum",
@@ -1179,32 +1100,6 @@
       "end": "2026-12-12"
     },
     {
-      "id": "arko-leap",
-      "region": "north",
-      "type": "nonprofit",
-      "venue": {
-        "en": "Arko Art Center",
-        "ko": "아르코미술관"
-      },
-      "lat": 37.581,
-      "lng": 127.003,
-      "url": null,
-      "title": {
-        "en": "2026 ARKO LEAP",
-        "ko": "2026 ARKO LEAP"
-      },
-      "artists": {
-        "en": "Group exhibition",
-        "ko": "단체전"
-      },
-      "start": "2026-12-18",
-      "end": "2027-02-14",
-      "flag": {
-        "en": "Dates from the center's 2026 program announcement and a third-party listing; the center's site gives only the four-venue program period (Nov. 5, 2026–Feb. 14, 2027). Participating artists not yet confirmed.",
-        "ko": "기간은 아르코미술관 2026년 전시계획 발표와 외부 전시 목록 기준. 미술관 사이트에는 4개 기관 통합 기간(2026. 11. 5.–2027. 2. 14.)만 게시. 참여 작가 미확인"
-      }
-    },
-    {
       "id": "smp-mechanical",
       "region": "north",
       "type": "museum",
@@ -1406,32 +1301,6 @@
       "end": "2027-01-07"
     },
     {
-      "id": "azulejo-overimmersion",
-      "region": "west",
-      "type": "gallery",
-      "venue": {
-        "en": "Azulejo Gallery, Sinchon",
-        "ko": "아줄레주 갤러리, 신촌"
-      },
-      "lat": 37.5553,
-      "lng": 126.93,
-      "url": "http://azulejogallery.com",
-      "title": {
-        "en": "Over-immersion",
-        "ko": "과몰입 주의: Over-immersion"
-      },
-      "artists": {
-        "en": "Lee Saetbyeol, Jung Jiyoon",
-        "ko": "이샛별, 정지윤"
-      },
-      "start": "2026-11-19",
-      "end": "2026-12-15",
-      "flag": {
-        "en": "Dates from a press report whose publication year is unclear; confirm with the gallery.",
-        "ko": "보도자료 게재 연도가 불분명함, 갤러리에 기간 확인 필요"
-      }
-    },
-    {
       "id": "nabi-karma",
       "region": "samcheong",
       "type": "nonprofit",
@@ -1545,11 +1414,7 @@
         "ko": "미셸 들라크루아"
       },
       "start": "2026-12-04",
-      "end": "2027-03-07",
-      "flag": {
-        "en": "The museum's site gives the title in English only; Korean title not confirmed.",
-        "ko": "미술관 홈페이지에 영문 제목만 게재됨. 국문 제목 미확인."
-      }
+      "end": "2027-03-07"
     },
     {
       "id": "mmcag-light",
@@ -1572,33 +1437,6 @@
       },
       "start": "2026-07-10",
       "end": "2027-10-31"
-    },
-    {
-      "id": "mmcadsg-paris",
-      "region": "central",
-      "type": "museum",
-      "venue": {
-        "en": "MMCA Deoksugung",
-        "ko": "국립현대미술관 덕수궁"
-      },
-      "lat": 37.5658,
-      "lng": 126.9752,
-      "url": "https://www.mmca.go.kr",
-      "title": {
-        "en": "Strangers in Paris",
-        "ko": "파리의 이방인"
-      },
-      "unofficialEn": true,
-      "artists": {
-        "en": "Group exhibition",
-        "ko": "단체전"
-      },
-      "start": "2026-12-17",
-      "end": "2027-05-09",
-      "flag": {
-        "en": "Participating artists not yet announced; the museum's 2026 plan describes a show on Korean artists in France, 1950s–1970s.",
-        "ko": "참여 작가 미발표. 미술관 2026년 계획상 1950–1970년대 프랑스에서 활동한 한국 작가 전시"
-      }
     },
     {
       "id": "chapterii-kim",
@@ -1642,37 +1480,7 @@
         "ko": "Lee Jieun, Kim Gideon"
       },
       "start": "2026-11-26",
-      "end": "2026-12-23",
-      "flag": {
-        "en": "Title from a gallery guide; Korean title and Korean artist names not yet confirmed by the gallery.",
-        "ko": "전시 제목은 갤러리 안내 사이트 기준. 한글 제목과 작가 한글명은 갤러리 미확인"
-      }
-    },
-    {
-      "id": "nmk-marieantoinette",
-      "region": "hannam",
-      "type": "museum",
-      "venue": {
-        "en": "National Museum of Korea, Special Exhibition Gallery 2",
-        "ko": "국립중앙박물관 특별전시실 2"
-      },
-      "lat": 37.5239,
-      "lng": 126.9803,
-      "url": "https://www.museum.go.kr",
-      "title": {
-        "en": "Marie Antoinette Style",
-        "ko": "마리 앙투아네트 스타일"
-      },
-      "artists": {
-        "en": "Group exhibition",
-        "ko": "단체전"
-      },
-      "start": "2026-12-18",
-      "end": "2027-03-31",
-      "flag": {
-        "en": "Dates from a third-party listing; confirm with the museum.",
-        "ko": "기간은 외부 전시 목록 기준, 박물관 확인 필요"
-      }
+      "end": "2026-12-23"
     },
     {
       "id": "unfoldx-2026",
@@ -1738,11 +1546,7 @@
         "ko": "김태동"
       },
       "start": "2026-11-20",
-      "end": "2027-02-14",
-      "flag": {
-        "en": "English spelling of the artist's name not confirmed by the museum.",
-        "ko": "작가 영문 표기 미확인"
-      }
+      "end": "2027-02-14"
     },
     {
       "id": "bukseoul-kwon",
@@ -1787,11 +1591,7 @@
       },
       "start": "2026-11-06",
       "end": "2026-12-12",
-      "unofficialEn": true,
-      "flag": {
-        "en": "The gallery gives no English title or English artist names; spellings here are ours.",
-        "ko": "갤러리 영문 제목·작가 영문 표기 없음. 영문은 자체 번역"
-      }
+      "unofficialEn": true
     },
     {
       "id": "jj-reinhardt",
@@ -1814,60 +1614,6 @@
       },
       "start": "2026-12-04",
       "end": "2027-01-16"
-    },
-    {
-      "id": "bukseoul-sound",
-      "region": "north",
-      "type": "museum",
-      "venue": {
-        "en": "Buk-Seoul Museum of Art (SeMA)",
-        "ko": "서울시립 북서울미술관"
-      },
-      "lat": 37.6406,
-      "lng": 127.0667,
-      "url": "https://sema.seoul.go.kr",
-      "title": {
-        "en": "Sound Is Always Alive",
-        "ko": "사운드는 언제나 살아있다"
-      },
-      "unofficialEn": true,
-      "artists": {
-        "en": "Krzysztof Wodiczko, LIGNA, Zorka Wollny, Christine Sun Kim and others",
-        "ko": "크시슈토프 보디츠코, 리그나, 조르카 볼니, 김 크리스틴 선 외"
-      },
-      "start": "2026-12-10",
-      "end": "2027-03-21",
-      "flag": {
-        "en": "International exchange show with about 20 artists and teams; the full list is not yet published. A Seoul city preview from January gave the title as provisional.",
-        "ko": "약 20명(팀) 참여 국제교류전. 전체 참여 작가 명단 미공개. 1월 서울시 소개 기사는 제목을 가제로 표기"
-      }
-    },
-    {
-      "id": "sema-songsuryeon",
-      "region": "central",
-      "type": "museum",
-      "venue": {
-        "en": "Seoul Museum of Art (SeMA), Seosomun",
-        "ko": "서울시립미술관 서소문본관"
-      },
-      "lat": 37.564,
-      "lng": 126.9737,
-      "url": "https://sema.seoul.go.kr",
-      "title": {
-        "en": "Contemplation: Abstraction (Song Su-ryeon Collection Donation)",
-        "ko": "송수련컬렉션 기증기획전 관조―추상"
-      },
-      "unofficialEn": true,
-      "artists": {
-        "en": "Works donated from the Song Su-ryeon Collection",
-        "ko": "송수련컬렉션 기증 작품"
-      },
-      "start": "2026-12-17",
-      "end": "2027-03-21",
-      "flag": {
-        "en": "Title and dates from a third-party listing; not yet on the museum's site. Participating artists not announced.",
-        "ko": "제목과 기간은 외부 전시 안내 사이트 기준이며 미술관 홈페이지 미게재. 참여 작가 미발표"
-      }
     },
     {
       "id": "artside-kang",
@@ -1954,11 +1700,7 @@
         "ko": "이상원"
       },
       "start": "2026-11-11",
-      "end": "2027-01-26",
-      "flag": {
-        "en": "English spelling of the artist's name is ours; the gallery lists the name in Korean only.",
-        "ko": "작가명 영문 표기는 자체 표기(갤러리는 국문만 표기)."
-      }
+      "end": "2027-01-26"
     },
     {
       "id": "spaceisu-loadingzone",
@@ -1983,58 +1725,6 @@
       "end": "2027-01-29"
     },
     {
-      "id": "pscenter-anyway",
-      "region": "euljiro",
-      "type": "nonprofit",
-      "venue": {
-        "en": "PS CENTER, Euljiro (3F, 18 Changgyeonggung-ro 5da-gil)",
-        "ko": "PS CENTER(을지예술센터, 창경궁로5다길 18, 3층)"
-      },
-      "lat": 37.5672,
-      "lng": 126.9965,
-      "url": null,
-      "title": {
-        "en": "Anyway,",
-        "ko": "Anyway,"
-      },
-      "artists": {
-        "en": "Ian Ha, Jonas Mosbacher",
-        "ko": "이안 하, 요나스 모스바허"
-      },
-      "start": "2026-11-13",
-      "end": "2026-12-11",
-      "flag": {
-        "en": "Details from a magazine feature and a listing site; the space's own site could not be checked. Open Tuesday–Saturday.",
-        "ko": "잡지 기사와 전시 정보 사이트 기준이며, 공간 공식 사이트는 확인하지 못했습니다. 화–토 운영."
-      }
-    },
-    {
-      "id": "shinsegaecheongdam-jullien",
-      "region": "cheongdam",
-      "type": "gallery",
-      "venue": {
-        "en": "Shinsegae Gallery Cheongdam, Boon the Shop Cheongdam",
-        "ko": "신세계갤러리 청담(분더샵 청담)"
-      },
-      "lat": 37.5253,
-      "lng": 127.0449,
-      "url": "https://deptmapp.shinsegae.com/culture/gallery/exhibition/list.do",
-      "title": {
-        "en": "LUGO",
-        "ko": "LUGO"
-      },
-      "artists": {
-        "en": "Jean Jullien",
-        "ko": "장 줄리앙"
-      },
-      "start": "2026-12-03",
-      "end": "2027-01-05",
-      "flag": {
-        "en": "Dates from press reports of Dec. 1, 2026; an earlier announcement gave a Dec. 2 opening. Not yet listed on the gallery's site.",
-        "ko": "기간은 2026년 12월 1일자 보도 기준이며, 앞서 12월 2일 개막으로 알려진 바 있음. 갤러리 사이트에는 아직 미게재."
-      }
-    },
-    {
       "id": "wooson-parkseungmo",
       "region": "seongbuk",
       "type": "gallery",
@@ -2054,11 +1744,7 @@
         "ko": "박승모"
       },
       "start": "2026-11-27",
-      "end": "2027-01-30",
-      "flag": {
-        "en": "Korean title from a press report; the gallery's site gives the title in English only. Its Daegu space shows The Origins over the same dates.",
-        "ko": "국문 제목은 언론 보도 기준(갤러리 사이트는 영문만 표기). 같은 기간 대구 공간에서는 <더 오리진> 전시."
-      }
+      "end": "2027-01-30"
     },
     {
       "id": "smp-diffusion",
@@ -2080,11 +1766,7 @@
         "ko": "정희섭, 문선호, 이경모, 홍순태, 장진필, 이은주"
       },
       "start": "2026-11-25",
-      "end": "2027-03-21",
-      "flag": {
-        "en": "English title from a listing site and English spellings of the artists' names are ours; not yet confirmed by the museum.",
-        "ko": "영문 제목은 전시 정보 사이트 기준, 작가명 영문 표기는 자체 표기로 미술관 확인 전."
-      }
+      "end": "2027-03-21"
     },
     {
       "id": "duarte-kimhyunjin",
@@ -2106,11 +1788,7 @@
         "ko": "김현진"
       },
       "start": "2026-11-15",
-      "end": "2027-01-16",
-      "flag": {
-        "en": "Korean spelling of the artist's name is ours; the gallery lists it in English.",
-        "ko": "작가명 국문 표기는 영문 표기 기준 추정"
-      }
+      "end": "2027-01-16"
     },
     {
       "id": "whitestone-hashizume",
@@ -2132,11 +1810,7 @@
         "ko": "하시즈메 유야"
       },
       "start": "2026-12-06",
-      "end": "2027-01-24",
-      "flag": {
-        "en": "The gallery gives the title in English only; Korean spelling of the artist's name is ours.",
-        "ko": "갤러리가 영문 제목만 게시. 작가명 국문 표기는 임의 표기"
-      }
+      "end": "2027-01-24"
     },
     {
       "id": "loop-venue",
@@ -2399,10 +2073,6 @@
       "note": {
         "en": "Temporarily closed since June 1, 2026 for renovation; reopening date not yet announced.",
         "ko": "리뉴얼 재개관을 위해 2026년 6월 1일부터 임시 휴관, 재개관일 미정"
-      },
-      "flag": {
-        "en": "Map position is approximate; street address not yet confirmed.",
-        "ko": "지도 위치는 대략적이며 상세 주소 확인 필요"
       }
     },
     {
@@ -2519,10 +2189,6 @@
       "lng": 127.0078,
       "url": "https://groundseesaw.co.kr",
       "between": true,
-      "flag": {
-        "en": "Last show: Seongryul, Summer-Like Us (from Apr. 30, 2026). Sources give different end dates (Sept. 27 and Nov. 22); the next show is not confirmed.",
-        "ko": "직전 전시: 성률 기획전 <여름을 닮은 우리>(2026.4.30–). 종료일이 자료마다 다름(9.27, 11.22). 다음 전시 미확인"
-      },
       "note": {
         "en": "Daily 10 a.m.–7 p.m. (last admission 6 p.m.).",
         "ko": "매일 10:00–19:00(입장 마감 18:00)"
@@ -2560,10 +2226,6 @@
       "note": {
         "en": "Last show: Sansu/Pungyeong (Landscapes), a collection exhibition (Sept. 10 – Nov. 27, 2026). Regular hours Tue–Fri 11 a.m.–6:30 p.m., Sat noon–6:30 p.m.; closed Sun and Mon. Admission is ticketed.",
         "ko": "직전 전시: 소장품 기획전 <산수/풍경>(2026.9.10–11.27). 운영 시간 화–금 11:00–18:30, 토 12:00–18:30, 일·월 휴관. 유료 관람."
-      },
-      "flag": {
-        "en": "Pin is approximate. Next exhibition not yet announced; check the museum's site.",
-        "ko": "위치 표시는 대략적입니다. 다음 전시는 아직 확인되지 않았으니 미술관 사이트에서 확인하세요."
       }
     },
     {
