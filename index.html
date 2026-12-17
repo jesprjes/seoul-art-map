@@ -254,6 +254,12 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
   .summary button.sum { flex: 1 1 50%; }
 }
 @media (prefers-reduced-motion: reduce) { .summary button.sum[data-st="on"] span::before { animation: none; } }
+
+/* lang toggle to the right edge of the title row */
+.brand { flex: 1 1 100%; }
+.titlerow { flex-wrap: nowrap; justify-content: space-between; }
+.brand h1 { flex: 0 1 auto; min-width: 0; }
+.lang { flex: none; margin-top: 6px; }
 </style>
 </head>
 <body>
