@@ -50,6 +50,12 @@
       "area": "provinces"
     },
     {
+      "id": "gyeongbuk",
+      "en": "Gyeongbuk",
+      "ko": "경북",
+      "area": "provinces"
+    },
+    {
       "id": "jeonbuk",
       "en": "Jeonbuk",
       "ko": "전북",
@@ -604,6 +610,98 @@
       "lng": 126.264,
       "url": "https://www.jeju.go.kr/kimtschangyeul",
       "between": true
+    },
+    {
+      "id": "poma-refigure",
+      "region": "gyeongbuk",
+      "type": "metro",
+      "venue": {
+        "en": "Pohang Museum of Steel Art (POMA)",
+        "ko": "포항시립미술관"
+      },
+      "lat": 36.0618,
+      "lng": 129.3846,
+      "url": "https://poma.pohang.go.kr/poma",
+      "title": {
+        "en": "RE: Figure: Changing Forms, Expanding Sculpture",
+        "ko": "RE: Figure 변화하는 형상, 확장되는 조각"
+      },
+      "artists": {
+        "en": "Kim Seonhyeok, So Hyeonu, Song Jinsu, Yu Bongsang, Lee Yongjae",
+        "ko": "김선혁, 소현우, 송진수, 유봉상, 이용재"
+      },
+      "start": "2026-09-22",
+      "end": "2027-01-03",
+      "unofficialEn": true
+    },
+    {
+      "id": "solgeo-kwon",
+      "region": "gyeongbuk",
+      "type": "metro",
+      "venue": {
+        "en": "Gyeongju Solgeo Art Museum",
+        "ko": "경주솔거미술관"
+      },
+      "lat": 35.8375,
+      "lng": 129.2903,
+      "url": "https://www.gjsam.or.kr/ko/",
+      "title": {
+        "en": "Kwon Jeongsun: 2026 Contemporary Art Exhibition",
+        "ko": "권정순: 2026 동시대 미술기획전"
+      },
+      "artists": {
+        "en": "Kwon Jeongsun",
+        "ko": "권정순"
+      },
+      "start": "2026-10-03",
+      "end": "2027-03-07",
+      "unofficialEn": true
+    },
+    {
+      "id": "solgeo-simjana",
+      "region": "gyeongbuk",
+      "type": "metro",
+      "venue": {
+        "en": "Gyeongju Solgeo Art Museum",
+        "ko": "경주솔거미술관"
+      },
+      "lat": 35.8375,
+      "lng": 129.2903,
+      "url": "https://www.gjsam.or.kr/ko/",
+      "title": {
+        "en": "Sim Jana: Suddenly (2026 Gyeongbuk Buddhist Art Exhibition)",
+        "ko": "심자나: 문득 (2026 경북불교미술 기획전)"
+      },
+      "artists": {
+        "en": "Sim Jana",
+        "ko": "심자나"
+      },
+      "start": "2026-10-30",
+      "end": "2027-02-14",
+      "unofficialEn": true
+    },
+    {
+      "id": "leeungno-collection",
+      "region": "daejeon",
+      "type": "metro",
+      "venue": {
+        "en": "Daejeon Museum of Art, Lee Ungno Museum",
+        "ko": "대전 이응노미술관"
+      },
+      "lat": 36.3736,
+      "lng": 127.3877,
+      "url": "https://www.leeungnomuseum.or.kr",
+      "title": {
+        "en": "2026 Collection: Lee Ungno, an Artist of His Time",
+        "ko": "2026 소장품 상설전 <시대와 함께한 예술가, 이응노>"
+      },
+      "artists": {
+        "en": "Lee Ungno",
+        "ko": "이응노"
+      },
+      "start": "2026-01-16",
+      "end": "2026-12-25",
+      "unofficialEn": true
     }
   ]
 }
