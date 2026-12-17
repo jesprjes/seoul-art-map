@@ -44,6 +44,12 @@
       "area": "metro"
     },
     {
+      "id": "gangwon",
+      "en": "Gangwon",
+      "ko": "강원",
+      "area": "provinces"
+    },
+    {
       "id": "chungbuk",
       "en": "Chungbuk",
       "ko": "충북",
@@ -724,6 +730,28 @@
       },
       "start": "2026-11-27",
       "end": "2027-04-18",
+      "unofficialEn": true
+    },
+    {
+      "id": "parksookeun-matiere",
+      "region": "gangwon",
+      "type": "metro",
+      "venue": {
+        "en": "Yanggu Park Sookeun Museum of Art",
+        "ko": "양구군립 박수근미술관"
+      },
+      "lat": 38.1085,
+      "lng": 127.9895,
+      "title": {
+        "en": "Matière! Contemporary Artists with Park Soo-keun",
+        "ko": "마티에르! 박수근과 함께한 동시대작가展"
+      },
+      "artists": {
+        "en": "Special exhibition",
+        "ko": "특별기획전시"
+      },
+      "start": "2026-07-17",
+      "end": "2027-03-07",
       "unofficialEn": true
     }
   ]

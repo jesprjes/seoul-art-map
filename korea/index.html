@@ -6,10 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZGV0BP21YQ"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-ZGV0BP21YQ");</script>
-<meta name="description" content="Current exhibitions at Korea&#39;s national, city and provincial art museums, including MMCA, SeMA, Busan, Daegu, Gwangju and Jeju. Updated weekly. Compiled by JESPR.">
+<meta name="description" content="Current exhibitions at Korea&#39;s national, city, county and provincial art museums, including MMCA, SeMA, Busan, Daegu, Gwangju and Jeju. Updated weekly. Compiled by JESPR.">
 <meta name="keywords" content="Korea museums, Korea art museums, MMCA, SeMA, national museum exhibitions Korea, 국립미술관 전시, 시립미술관 전시">
 <meta property="og:title" content="Korea Public Museum Map: Current Exhibitions at National and City Art Museums">
-<meta property="og:description" content="Current exhibitions at Korea&#39;s national, city and provincial art museums, including MMCA, SeMA, Busan, Daegu, Gwangju and Jeju. Updated weekly. Compiled by JESPR.">
+<meta property="og:description" content="Current exhibitions at Korea&#39;s national, city, county and provincial art museums, including MMCA, SeMA, Busan, Daegu, Gwangju and Jeju. Updated weekly. Compiled by JESPR.">
 <link rel="canonical" href="https://seoulart.jes-pr.com/korea/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://seoulart.jes-pr.com/korea/">
@@ -247,7 +247,7 @@ html[lang="ko"] .brand h1 { font-size: clamp(30px, 7vw, 76px); }
         <a href="#ko" id="l-ko">국문</a>
       </nav>
     </div>
-    <p id="h-sub">What's on now at national, city and provincial art museums across Korea. Updated weekly.</p>
+    <p id="h-sub">What's on now at national, city, county and provincial art museums across Korea. Updated weekly.</p>
     <p id="by" class="by">Provided by <a href="https://jes-pr.com/?utm_source=seoulartonview&amp;utm_medium=referral&amp;utm_campaign=korea_map&amp;utm_content=header" target="_blank" rel="noopener">JESPR (제스퍼)</a>, a global art PR agency</p>
   </div>
   <div class="meta">
@@ -280,12 +280,12 @@ html[lang="ko"] .brand h1 { font-size: clamp(30px, 7vw, 76px); }
   var T = {
     en: {
       title: "Korea Public Museum Map",
-      sub: "What's on now at national, city and provincial art museums across Korea. Updated weekly.",
+      sub: "What's on now at national, city, county and provincial art museums across Korea. Updated weekly.",
       updated: "Updated",
       area: "Region", status: "Status", type: "Operator",
       all: "All", a_capital: "Seoul & Gyeonggi", a_metro: "Metropolitan cities", a_provinces: "Provinces",
       st_all: "All", st_on: "On view", st_new: "Just opened", st_soon: "Opening soon", st_closing: "Closing soon",
-      ty_all: "All", national: "National", metro: "City", provincial: "Provincial",
+      ty_all: "All", national: "National", metro: "City/County", provincial: "Provincial",
       through: "Through", opens: "Opens",
       verify: "To verify:", tr: "unofficial translation", appt: "By appointment:",
       st_between: "Between shows", betweenTitle: "No current exhibition listed. Check the venue before visiting.",
@@ -303,12 +303,12 @@ html[lang="ko"] .brand h1 { font-size: clamp(30px, 7vw, 76px); }
     },
     ko: {
       title: "전국 국공립 미술관 지도",
-      sub: "전국 국립·시립·도립 미술관의 현재 전시를 지역별로 정리했습니다. 매주 업데이트합니다.",
+      sub: "전국 국립·시립·군립·도립 미술관의 현재 전시를 지역별로 정리했습니다. 매주 업데이트합니다.",
       updated: "업데이트",
       area: "지역", status: "상태", type: "설립 주체",
       all: "전체", a_capital: "서울·경기", a_metro: "광역시", a_provinces: "도",
       st_all: "전체", st_on: "전시 중", st_new: "새로 개막", st_soon: "개막 예정", st_closing: "곧 종료",
-      ty_all: "전체", national: "국립", metro: "시립", provincial: "도립",
+      ty_all: "전체", national: "국립", metro: "시·군립", provincial: "도립",
       through: "", opens: "개막",
       verify: "확인 필요:", tr: "", appt: "예약제:",
       st_between: "전시 준비 중", betweenTitle: "현재 공개된 전시가 없습니다. 방문 전 공간에 확인하세요.",
@@ -642,7 +642,7 @@ html[lang="ko"] .brand h1 { font-size: clamp(30px, 7vw, 76px); }
   function render() {
     var L = state.lang, t = T[L];
     document.documentElement.lang = L;
-    document.title = L === "ko" ? "전국 국공립 미술관 지도: 국립·시립·도립 미술관 현재 전시" : "Korea Public Museum Map: Current Exhibitions at National and City Art Museums";
+    document.title = L === "ko" ? "전국 국공립 미술관 지도: 국립·시립·군립·도립 미술관 현재 전시" : "Korea Public Museum Map: Current Exhibitions at National and City Art Museums";
     document.getElementById("h-title").textContent = t.title;
     document.getElementById("h-sub").textContent = t.sub;
     document.getElementById("l-en").setAttribute("aria-current", L === "en" ? "true" : "false");
