@@ -72,7 +72,7 @@ def main():
                 "Listings are checked every week. For national and city museums elsewhere in Korea, see the Korea Public Museum Map.")
     ABOUT_KO = ("서울 전시 지도(Seoul Art On View)는 서울 갤러리, 미술관, 비영리 전시 공간의 현재 전시를 정리한 무료 안내 지도입니다. 경기도 일부 공간도 포함합니다. "
                 "삼청·북촌, 한남·이태원, 도산공원·청담, 성수, 강남 등 주요 갤러리 지역과 국립현대미술관, 서울시립미술관, 리움 같은 미술관을 다룹니다. "
-                "매주 업데이트합니다. 서울 밖 전국 국공립미술관은 전국 국공립미술관 맵에서 볼 수 있습니다.")
+                "매주 업데이트합니다. 서울 밖 전국 국공립 미술관은 전국 국공립 미술관 지도에서 볼 수 있습니다.")
 
     events = []
     for x in shows:
@@ -150,8 +150,8 @@ def main():
             dates = ("%s–%s" % (kdate(x["start"]), kdate(x["end"]))) if x.get("start") else "%s까지" % kdate(x["end"])
             kparts.append("<li>%s%s<br>%s · %s</li>" % (title, (" · " + e(ka)) if ka and ka != kt else "", venue, dates))
         kparts.append("</ul></div>")
-    ktitle = "서울 전시 지도: 서울 갤러리·미술관 전시 일정 | 서울 아트 맵 Seoul Art On View"
-    kdesc = ("서울 아트 맵: 한남, 삼청, 청담, 성수 등 서울 갤러리와 미술관의 현재 전시를 권역별 지도로 정리했습니다. 매주 업데이트합니다. 제공: JESPR(제스퍼), 글로벌 아트 홍보 에이전시.")
+    ktitle = "서울 전시 지도: 서울 갤러리·미술관 전시 일정 | Seoul Art On View"
+    kdesc = ("서울 전시 지도: 한남, 삼청, 청담, 성수 등 서울 갤러리와 미술관의 현재 전시를 권역별 지도로 정리했습니다. 매주 업데이트합니다. 제공: JESPR(제스퍼), 글로벌 아트 홍보 에이전시.")
     kurl = SITE + "ko/"
     kld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebSite", "@id": kurl + "#website", "name": "서울 전시 지도",
