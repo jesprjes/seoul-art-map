@@ -2278,6 +2278,28 @@
         "en": "Last show: Tony Just, Lines Touching (Nov. 17 to Dec. 12, 2026). Tue to Fri noon to 6 p.m., Sat 11 a.m. to 5 p.m.",
         "ko": "직전 전시: 토니 저스트, Lines Touching (2026.11.17~12.12). 화~금 낮 12시~오후 6시, 토 오전 11시~오후 5시."
       }
+    },
+    {
+      "id": "nmk-zurich",
+      "region": "hannam",
+      "type": "museum",
+      "venue": {
+        "en": "National Museum of Korea, Special Exhibition Gallery 1",
+        "ko": "국립중앙박물관 특별전시실 1"
+      },
+      "lat": 37.5239,
+      "lng": 126.9803,
+      "url": "https://www.museum.go.kr",
+      "title": {
+        "en": "Modern Art in Times of Change: Masterpieces from Kunsthaus Zürich",
+        "ko": "모던 아트의 탄생: 스위스 쿤스트하우스 취리히 소장품 특별전"
+      },
+      "artists": {
+        "en": "Monet, Matisse, Picasso, Chagall, Brancusi, Giacometti and others",
+        "ko": "모네, 마티스, 피카소, 샤갈, 브랑쿠시, 자코메티 외"
+      },
+      "start": "2026-11-27",
+      "end": "2027-04-18"
     }
   ]
 }

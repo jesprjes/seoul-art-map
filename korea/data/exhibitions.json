@@ -702,6 +702,29 @@
       "start": "2026-01-16",
       "end": "2026-12-25",
       "unofficialEn": true
+    },
+    {
+      "id": "nmk-zurich",
+      "region": "seoul",
+      "type": "national",
+      "venue": {
+        "en": "National Museum of Korea",
+        "ko": "국립중앙박물관"
+      },
+      "lat": 37.524,
+      "lng": 126.9803,
+      "url": "https://www.museum.go.kr",
+      "title": {
+        "en": "The Birth of Modern Art: Masterworks from the Kunsthaus Zürich",
+        "ko": "모던 아트의 탄생: 스위스 쿤스트하우스 취리히 소장품 특별전"
+      },
+      "artists": {
+        "en": "85 works, Impressionism to Surrealism (Kunsthaus Zürich collection)",
+        "ko": "인상주의에서 초현실주의까지 85점 (쿤스트하우스 취리히 소장)"
+      },
+      "start": "2026-11-27",
+      "end": "2027-04-18",
+      "unofficialEn": true
     }
   ]
 }
