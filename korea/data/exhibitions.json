@@ -753,6 +753,29 @@
       "start": "2026-07-17",
       "end": "2027-03-07",
       "unofficialEn": true
+    },
+    {
+      "id": "moonshin-origin",
+      "region": "gyeongnam",
+      "type": "metro",
+      "venue": {
+        "en": "Changwon Masan Moonshin Art Museum",
+        "ko": "창원시립마산문신미술관"
+      },
+      "lat": 35.1996,
+      "lng": 128.5698,
+      "url": "https://www.changwon.go.kr/moonshin",
+      "title": {
+        "en": "The Origin: Plaster Models, the First Form",
+        "ko": "<The Origin> 석고 원형, 최초의 형태"
+      },
+      "artists": {
+        "en": "Moon Shin",
+        "ko": "문신"
+      },
+      "start": "2026-02-24",
+      "end": "2027-08-29",
+      "unofficialEn": true
     }
   ]
 }
