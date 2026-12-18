@@ -324,6 +324,21 @@ html[lang="ko"] .opt-h { text-transform: none; letter-spacing: 0; }
 .map.routing .dcount[data-ri] { fill: #1c1c1e; }
 .map.routing .legl { fill: var(--rcore); stroke: var(--rhalo); }
 .map.routing .rmove { fill: #fff; stroke: var(--rcore); filter: url(#gshadow); }
+
+/* liquid glass: whole map */
+.map { border-radius: 22px; border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 rgba(255,255,255,0.95), inset 0 -1px 0 rgba(13,13,15,0.04), 0 1px 2px rgba(13,13,15,0.05), 0 10px 30px rgba(13,13,15,0.07); background: linear-gradient(180deg, #fbfbfc 0%, var(--paper) 100%); }
+.map .muni { fill: rgba(222,225,232,0.6); stroke: rgba(13,13,15,0.06); }
+.map .muni.seoul { fill: rgba(255,255,255,0.92); }
+.map .dot { fill: url(#bead); }
+.map .dot.between { fill: url(#bead-clear); }
+.map .dot.sel { fill: url(#bead); stroke: #fff; }
+.tip { background: rgba(255,255,255,0.72); color: var(--ink); -webkit-backdrop-filter: blur(18px) saturate(180%); backdrop-filter: blur(18px) saturate(180%); border: 1px solid rgba(255,255,255,0.9); border-radius: 999px; padding: 5px 11px; box-shadow: 0 4px 14px rgba(13,13,15,0.10); }
+.scale span { background: rgba(255,255,255,0.6); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-radius: 6px; padding: 1px 5px; }
+.dd-btn { background: rgba(255,255,255,0.62); -webkit-backdrop-filter: blur(16px) saturate(180%); backdrop-filter: blur(16px) saturate(180%); border-color: rgba(13,13,15,0.08); box-shadow: inset 0 1px 0 rgba(255,255,255,0.95), 0 1px 3px rgba(13,13,15,0.06); }
+.dd.on .dd-btn { background: rgba(244,255,26,0.45); }
+.dd-panel { background: rgba(255,255,255,0.72); -webkit-backdrop-filter: blur(28px) saturate(180%); backdrop-filter: blur(28px) saturate(180%); border: 1px solid rgba(255,255,255,0.9); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .map { border-color: rgba(255,255,255,0.08); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 10px 30px rgba(0,0,0,0.35); background: var(--paper); } :root:not([data-theme="light"]) .map .muni { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.08); } :root:not([data-theme="light"]) .map .muni.seoul { fill: rgba(255,255,255,0.09); } :root:not([data-theme="light"]) .tip, :root:not([data-theme="light"]) .dd-btn, :root:not([data-theme="light"]) .dd-panel { background: rgba(40,42,48,0.62); color: var(--ink); border-color: rgba(255,255,255,0.1); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08); } }
+:root[data-theme="dark"] .map { border-color: rgba(255,255,255,0.08); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 10px 30px rgba(0,0,0,0.35); background: var(--paper); } :root[data-theme="dark"] .map .muni { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.08); } :root[data-theme="dark"] .map .muni.seoul { fill: rgba(255,255,255,0.09); } :root[data-theme="dark"] .tip, :root[data-theme="dark"] .dd-btn, :root[data-theme="dark"] .dd-panel { background: rgba(40,42,48,0.62); color: var(--ink); border-color: rgba(255,255,255,0.1); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08); }
 </style>
 </head>
 <body>
@@ -923,6 +938,8 @@ html[lang="ko"] .opt-h { text-transform: none; letter-spacing: 0; }
     svg.appendChild(gLand); svg.appendChild(gLab); svg.appendChild(gDots);
     var defs = mk("defs", {});
     defs.innerHTML = '<radialGradient id="glass" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#fff" stop-opacity="0.98"/><stop offset="0.55" stop-color="#fff" stop-opacity="0.82"/><stop offset="1" stop-color="#fff" stop-opacity="0.62"/></radialGradient>' +
+      '<radialGradient id="bead" cx="0.36" cy="0.28" r="0.85"><stop offset="0" stop-color="#6e6e73"/><stop offset="0.45" stop-color="#2c2c2e"/><stop offset="1" stop-color="#0d0d0f"/></radialGradient>' +
+      '<radialGradient id="bead-clear" cx="0.36" cy="0.28" r="0.85"><stop offset="0" stop-color="#fff" stop-opacity="0.95"/><stop offset="1" stop-color="#fff" stop-opacity="0.55"/></radialGradient>' +
       '<filter id="gshadow" x="-0.6" y="-0.6" width="2.2" height="2.2" primitiveUnits="objectBoundingBox"><feDropShadow dx="0" dy="0.06" stdDeviation="0.09" flood-color="#000" flood-opacity="0.16"/></filter>';
     svg.insertBefore(defs, svg.firstChild);
     host.insertBefore(svg, host.firstChild);
