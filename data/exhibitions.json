@@ -2312,7 +2312,11 @@
       "lat": 37.538,
       "lng": 126.997,
       "url": "https://www.ppscorp.kr/pps",
-      "between": true
+      "between": true,
+      "appointment": {
+        "en": "Private exhibition space open only on set dates for brand events and curated shows. Check the open dates before visiting.",
+        "ko": "프라이빗 전시공간. 지정된 날짜에만 열리며 오픈일자 확인 후 입장 가능."
+      }
     }
   ]
 }
