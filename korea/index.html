@@ -232,9 +232,31 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
 .brand h1 { flex: 0 1 auto; min-width: 0; }
 .lang { flex: none; margin-top: 6px; }
 
-/* long title: smaller size so it sets on two lines */
-.brand h1 { font-size: clamp(34px, 8.4vw, 96px); max-width: none; }
-html[lang="ko"] .brand h1 { font-size: clamp(30px, 7vw, 76px); }
+/* title size matches Seoul Art On View */
+@media (max-width: 860px) {
+  .brand h1 { font-size: clamp(34px, 9vw, 52px); }
+  html[lang="ko"] .brand h1 { font-size: clamp(30px, 7.5vw, 44px); }
+}
+
+/* header link to the other map */
+.maplink { display: inline-flex; align-items: center; gap: 6px; border: 1px solid #f4ff1a; background: #f4ff1a; color: #0d0d0f; border-radius: 999px; padding: 5px 12px; font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.maplink:hover { border-color: #0d0d0f; }
+
+/* desktop header: compact two-column top so the map shows on the first screen */
+@media (min-width: 861px) {
+  header.top { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 40px; row-gap: 0; align-items: start; padding: 22px 24px 18px; }
+  header.top .brand, header.top .titlerow { display: contents; }
+  .brand h1 { grid-column: 1; grid-row: 1 / span 3; font-size: clamp(30px, 3vw, 42px); line-height: 1; letter-spacing: -0.045em; max-width: none; white-space: nowrap; align-self: start; }
+  html[lang="ko"] .brand h1 { font-size: clamp(26px, 2.6vw, 36px); letter-spacing: -0.04em; line-height: 1.1; }
+  .brand p#h-sub { grid-column: 2; grid-row: 1; margin-top: 4px; font-size: 15px; line-height: 1.5; max-width: 40em; }
+  .brand .by { grid-column: 2; grid-row: 2; margin-top: 4px; }
+  header.top .meta { grid-column: 2; grid-row: 3; margin-top: 12px; }
+  .lang { grid-column: 3; grid-row: 1; margin-top: 0; justify-self: end; }
+  .stamp { order: 0; width: auto; }
+  .summary button.sum { padding: 10px 12px 10px 0; }
+  .summary button.sum b { font-size: clamp(28px, 2.8vw, 40px); }
+  .summary button.sum span { margin-top: 5px; }
+}
 </style>
 </head>
 <body>
@@ -251,7 +273,7 @@ html[lang="ko"] .brand h1 { font-size: clamp(30px, 7vw, 76px); }
     <p id="by" class="by">Provided by <a href="https://jes-pr.com/?utm_source=seoulartonview&amp;utm_medium=referral&amp;utm_campaign=korea_map&amp;utm_content=header" target="_blank" rel="noopener">JESPR (제스퍼)</a>, a global art PR agency</p>
   </div>
   <div class="meta">
-    <button type="button" class="wishbtn" id="wishbtn" aria-pressed="false"></button> <span class="stamp" id="stamp"></span>
+    <button type="button" class="wishbtn" id="wishbtn" aria-pressed="false"></button> <a class="maplink" id="maplink" href="../"></a> <span class="stamp" id="stamp"></span>
   </div>
 </header>
 <div class="summary" id="summary" aria-live="polite"></div>
@@ -427,8 +449,7 @@ html[lang="ko"] .brand h1 { font-size: clamp(30px, 7vw, 76px); }
       var n = cnt(function (e) { return e.region === r.id; });
       fr.appendChild(chip(r[L], n, state.region === r.id, function () { setRegion(r.id); }));
     });
-    fr.appendChild(sep());
-    var lk = document.createElement("a"); lk.className = "chip"; lk.href = "https://seoulart.jes-pr.com/#" + L; lk.style.cssText = "text-decoration:none;display:inline-flex;align-items:center;gap:6px;background:#f4ff1a;color:#0d0d0f;border-color:#f4ff1a;font-weight:600"; lk.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>' + esc((L === "ko" ? "서울 전시 지도" : "Seoul Art On View")) + " \u2192"; fr.appendChild(lk);
+    // Seoul map link now sits in the header (#maplink)
     var b2 = list.filter(function (e) { return matchRegion(e) && matchType(e) && matchMark(e); });
     [["all", t.st_all], ["on", t.st_on], ["new", t.st_new], ["closing", t.st_closing], ["soon", t.st_soon]].forEach(function (p) {
       var n = p[0] === "all" ? b2.length : b2.filter(function (e) { var s = state.status; state.status = p[0]; var m = matchStatus(e); state.status = s; return m; }).length;
@@ -656,6 +677,8 @@ html[lang="ko"] .brand h1 { font-size: clamp(30px, 7vw, 76px); }
     document.getElementById("foot2").textContent = t.foot2 + " " + t.mk_note;
     var qi0 = document.getElementById("q"); if (qi0) qi0.placeholder = t.sr_ph;
     var all = active();
+    var ml = document.getElementById("maplink");
+    if (ml) { ml.href = "../#" + L; ml.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>' + esc(L === "ko" ? "서울 전시 지도" : "Seoul Art On View") + " \u2192"; }
     var wb = document.getElementById("wishbtn");
     if (wb) {
       var wn = all.filter(function (e) { return !!markOf(e).w; }).length;

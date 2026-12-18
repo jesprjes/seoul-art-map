@@ -339,6 +339,10 @@ html[lang="ko"] .opt-h { text-transform: none; letter-spacing: 0; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .map { border-color: rgba(255,255,255,0.08); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 10px 30px rgba(0,0,0,0.35); background: var(--paper); } :root:not([data-theme="light"]) .map .muni { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.08); } :root:not([data-theme="light"]) .map .muni.seoul { fill: rgba(255,255,255,0.09); } :root:not([data-theme="light"]) .tip, :root:not([data-theme="light"]) .dd-btn, :root:not([data-theme="light"]) .dd-panel { background: rgba(40,42,48,0.62); color: var(--ink); border-color: rgba(255,255,255,0.1); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08); } }
 :root[data-theme="dark"] .map { border-color: rgba(255,255,255,0.08); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 10px 30px rgba(0,0,0,0.35); background: var(--paper); } :root[data-theme="dark"] .map .muni { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.08); } :root[data-theme="dark"] .map .muni.seoul { fill: rgba(255,255,255,0.09); } :root[data-theme="dark"] .tip, :root[data-theme="dark"] .dd-btn, :root[data-theme="dark"] .dd-panel { background: rgba(40,42,48,0.62); color: var(--ink); border-color: rgba(255,255,255,0.1); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08); }
 
+/* header link to the other map */
+.maplink { display: inline-flex; align-items: center; gap: 6px; border: 1px solid #f4ff1a; background: #f4ff1a; color: #0d0d0f; border-radius: 999px; padding: 5px 12px; font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.maplink:hover { border-color: #0d0d0f; }
+
 /* desktop header: compact two-column top so the map shows on the first screen */
 @media (min-width: 861px) {
   header.top { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 40px; row-gap: 0; align-items: start; padding: 22px 24px 18px; }
@@ -370,7 +374,7 @@ html[lang="ko"] .opt-h { text-transform: none; letter-spacing: 0; }
     <p id="by" class="by">제공: <a href="https://jes-pr.com/?utm_source=seoulartonview&amp;utm_medium=referral&amp;utm_campaign=seoul_map&amp;utm_content=header" target="_blank" rel="noopener">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시</p>
   </div>
   <div class="meta">
-    <button type="button" class="wishbtn" id="wishbtn" aria-pressed="false"></button> <button type="button" class="syncbtn" id="syncbtn"></button> <span class="stamp" id="stamp"></span>
+    <button type="button" class="wishbtn" id="wishbtn" aria-pressed="false"></button> <button type="button" class="syncbtn" id="syncbtn"></button> <a class="maplink" id="maplink" href="korea/"></a> <span class="stamp" id="stamp"></span>
     <a class="ig" href="https://www.instagram.com/seoulartonview/" target="_blank" rel="noopener" aria-label="Instagram @seoulartonview"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a>
   </div>
 </header>
@@ -1129,6 +1133,8 @@ html[lang="ko"] .opt-h { text-transform: none; letter-spacing: 0; }
     document.getElementById("foot2").textContent = t.foot2 + " " + t.mk_note;
     var qi0 = document.getElementById("q"); if (qi0) qi0.placeholder = t.sr_ph;
     var all = active();
+    var ml = document.getElementById("maplink");
+    if (ml) { ml.href = (window.DATA_BASE || "") + "korea/#" + L; ml.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>' + esc(L === "ko" ? "전국 국공립 미술관 지도" : "Korea Public Museum Map") + " \u2192"; }
     var sb = document.getElementById("syncbtn");
     if (sb) {
       sb.textContent = t.sync;
