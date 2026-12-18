@@ -2263,7 +2263,7 @@
       }
     },
     {
-      "id": "categorie-laidlaw",
+      "id": "categorie-venue",
       "region": "euljiro",
       "type": "gallery",
       "venue": {
@@ -2273,16 +2273,11 @@
       "lat": 37.5682,
       "lng": 126.9858,
       "url": "https://www.categorie.org",
-      "title": {
-        "en": "Fireman's Lift",
-        "ko": "Fireman's Lift"
-      },
-      "artists": {
-        "en": "아서 레이들로",
-        "ko": "아서 레이들로"
-      },
-      "start": "2026-12-22",
-      "end": "2027-01-16"
+      "between": true,
+      "note": {
+        "en": "Last show: Tony Just, Lines Touching (Nov. 17 to Dec. 12, 2026). Tue to Fri noon to 6 p.m., Sat 11 a.m. to 5 p.m.",
+        "ko": "직전 전시: 토니 저스트, Lines Touching (2026.11.17~12.12). 화~금 낮 12시~오후 6시, 토 오전 11시~오후 5시."
+      }
     },
     {
       "id": "nmk-zurich",
