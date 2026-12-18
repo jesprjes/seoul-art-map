@@ -1,0 +1,530 @@
+{
+ "_about": "Weekly closed days per venue, keyed by the exact venue.en string in exhibitions.json. closed uses JavaScript getDay numbering (0 = Sunday, 1 = Monday ... 6 = Saturday). Only days stated on, or read from the listed opening days of, the venue's official site. Venues not listed here show no closed-today label.",
+ "venues": [
+  {
+   "venue": "ALT.1, The Hyundai Seoul",
+   "closed": [],
+   "source": "https://thehyundaiseoul.ehyundai.com/culture/alt1",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Alternative Space LOOP (3F, 172-1 Cheonggyecheon-ro)",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "http://www.altspaceloop.com/about",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Amado Art Space",
+   "closed": [
+    1
+   ],
+   "source": "https://amadoart.org/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Amorepacific Museum of Art (APMA)",
+   "closed": [
+    1
+   ],
+   "source": "https://apma.amorepacific.com/visit/guide.do",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Arario Gallery Seoul",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://www.arariogallery.com/contact/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Art Sonje Center, Space 1",
+   "closed": [
+    1
+   ],
+   "source": "https://artsonje.org/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Art Sonje Center, Space 2",
+   "closed": [
+    1
+   ],
+   "source": "https://artsonje.org/visit/visitticketing/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Art Sonje Center, garden and The Underground",
+   "closed": [
+    1
+   ],
+   "source": "https://artsonje.org/visit/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Artside Temporary (Artside Gallery), Tongui-dong",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://artside.org/contact",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Atelier Aki",
+   "closed": [
+    0
+   ],
+   "source": "https://www.atelieraki.com/m/sub/about/content1.php",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "BHAK, 35 Dosan-daero 25-gil, Sinsa",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://galeriebhak.com/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Buk-Seoul Museum of Art (SeMA)",
+   "closed": [
+    1
+   ],
+   "source": "https://sema.seoul.go.kr/kr/visit/bukseoul",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Centre Pompidou Hanwha, Gallery 1",
+   "closed": [],
+   "source": "https://www.centrepompidou-hanwha.kr/visit/info",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Centre Pompidou Hanwha, Oudolf Garden",
+   "closed": [],
+   "source": "https://www.centrepompidou-hanwha.kr/visit/info",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Chapter II, Yeonnam-dong",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://chapterii.org/contact/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Dongdaemun Design Plaza (DDP), Museum Hall 1",
+   "closed": [],
+   "source": "http://www.ddp.or.kr//?menuno=228",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Doosan Gallery, Doosan Art Center",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://www.doosanartcenter.com/en/customer/location",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Duarte Sequeira Seoul, 61-17 Hannam-daero 20-gil",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://duartesequeira.com/about/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Esther Schipper Seoul",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://www.estherschipper.com/gallery/#hours",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "FOUNDRY SEOUL, 223 Itaewon-ro",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://foundryseoul.net/visit/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Futura Seoul",
+   "closed": [
+    1
+   ],
+   "source": "https://futuraseoulen.imweb.me/42",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Gallery Baton",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://gallerybaton.com/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Gallery Hyundai",
+   "closed": [
+    1
+   ],
+   "source": "https://www.galleryhyundai.com/llms.txt",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Gallery JJ, Sinsa",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://www.galleryjj.org/contact",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Gallery SP, 30 Hoenamu-ro 44ga-gil",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://gallerysp.com/information",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Gladstone Seoul (Hannam)",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://gladstonegallery.com/en/about/#seoul",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Global Sae-A Art Space, S-Tower, Daechi",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://www.globalsaeaartspace.com/contact/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Groundseesaw Central (3F Grand Central, 14 Sejong-daero)",
+   "closed": [],
+   "source": "https://groundseesaw.co.kr/shopinfo/visit.html",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Groundseesaw East (2F East Pole, 402 Achasan-ro, Gwangjin-gu)",
+   "closed": [],
+   "source": "https://groundseesaw.co.kr/shopinfo/visit.html",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Groundseesaw Hannam (B1 Nine One Hannam, 91 Hannam-daero)",
+   "closed": [],
+   "source": "https://groundseesaw.co.kr/shopinfo/visit.html",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Gyeonggi Museum of Modern Art, Ansan",
+   "closed": [
+    1
+   ],
+   "source": "https://gmoma.ggcf.kr/pages/tour%20guide",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "HITE Collection",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://www.hitecollection.com/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Hoam Museum of Art, Yongin",
+   "closed": [
+    1
+   ],
+   "source": "https://www.leeumhoam.org/hoam/info/visit",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Kukje Gallery, Hanok",
+   "closed": [],
+   "source": "https://www.kukjegallery.com/about/seoul_gallery",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Kukje Gallery, K1 · K2",
+   "closed": [],
+   "source": "https://www.kukjegallery.com/about/seoul_gallery",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Lazy Mike, Cheongdam",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://www.lazymike.art/contact",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Leeum Museum of Art",
+   "closed": [
+    1
+   ],
+   "source": "https://www.leeumhoam.org/leeum/info/visit",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Lehmann Maupin Seoul",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://www.lehmannmaupin.com/locations/seoul",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Lotte Museum of Art, Lotte World Tower, Jamsil",
+   "closed": [],
+   "source": "https://www.lottemuseum.com/ko/visit/Information",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "MMCA Gwacheon",
+   "closed": [
+    1
+   ],
+   "source": "https://www.mmca.go.kr/visitingInfo/gwacheonInfo.do",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "MMCA Gwacheon, Gallery 2",
+   "closed": [
+    1
+   ],
+   "source": "https://www.mmca.go.kr/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "MMCA Seoul",
+   "closed": [],
+   "source": "https://www.mmca.go.kr/visitingInfo/seoulInfo.do",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Meyer Riegger Wolff, Hannam",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://meyer-riegger-wolff.com/visit-us",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Museum Hanmi Samcheong",
+   "closed": [
+    1
+   ],
+   "source": "https://museumhanmi.or.kr/guide",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Museum Hanmi Samcheong, Annex",
+   "closed": [
+    1
+   ],
+   "source": "https://museumhanmi.or.kr/guide",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Nam June Paik Art Center, Yongin",
+   "closed": [
+    1
+   ],
+   "source": "https://njp.ggcf.kr/pages/information",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "National Museum of Korea, Special Exhibition Gallery 1",
+   "closed": [],
+   "source": "https://www.museum.go.kr/MUSEUM/contents/M0101000000.do",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "PKM Gallery · PKM+",
+   "closed": [
+    1
+   ],
+   "source": "https://pkmgallery.com/about-us",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Pace Seoul",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://www.pacegallery.com/galleries/seoul/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Park Seo-Bo Museum",
+   "closed": [
+    1
+   ],
+   "source": "https://parkseobomuseum.org/about",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Ranee Seoul, UN Village",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://www.raneeseoul.com/about",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "SeMA Art Archives, Pyeongchang",
+   "closed": [
+    1
+   ],
+   "source": "https://sema.seoul.go.kr/kr/visit/art_archive",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "SeMA Seo-Seoul Museum of Art",
+   "closed": [
+    1
+   ],
+   "source": "https://sema.seoul.go.kr/kr/visit/seoseoul",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Sehwa Museum of Art",
+   "closed": [
+    1
+   ],
+   "source": "https://sehwamuseum.org/visit/visit-information-2/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Seoul Museum of Art (SeMA), Seosomun",
+   "closed": [
+    1
+   ],
+   "source": "https://sema.seoul.go.kr/kr/visit/seosomun",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Seoul Museum of Photography",
+   "closed": [
+    1
+   ],
+   "source": "https://sema.seoul.go.kr/kr/visit/photosema",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Space ISU, ISU Group building lobby, Banpo",
+   "closed": [],
+   "source": "https://www.isu.co.kr/kor/culture/spaceisu.jsp",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Space K Seoul",
+   "closed": [
+    1
+   ],
+   "source": "https://www.spacek.co.kr/visit/index.do",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Thaddaeus Ropac Seoul Fort Hill",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://ropac.net/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "The Page Gallery, Galleria Foret, 32-14 Seoulsup 2-gil",
+   "closed": [
+    1
+   ],
+   "source": "https://thepage-gallery.com/contact/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Total Museum of Contemporary Art",
+   "closed": [
+    1
+   ],
+   "source": "http://totalmuseum.org/about/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Whanki Museum",
+   "closed": [
+    1
+   ],
+   "source": "https://whankimuseum.org/museum/operation/visit/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Whitestone Gallery Seoul, 70 Sowol-ro",
+   "closed": [
+    1
+   ],
+   "source": "https://www.whitestone-gallery.com/blogs/locations/seoul",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "Wooson Gallery Seoul",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://www.woosongallery.com/contact/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "piknic",
+   "closed": [
+    1
+   ],
+   "source": "https://www.piknic.kr/home/",
+   "checked": "2026-12-18"
+  },
+  {
+   "venue": "sangheeut, 30 Sinheung-ro (Haebangchon)",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://sangheeut.net/About-sangheeut",
+   "checked": "2026-12-18"
+  }
+ ]
+}

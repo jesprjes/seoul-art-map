@@ -19,6 +19,7 @@
   --land: #e7e9ee;
   --dot: #0d0d0f; --dotline: #f4ff1a;
   --land-seoul: #ffffff;
+  --rg: rgba(244,255,26,0.22); --rgline: rgba(13,13,15,0.08); --rcore: #48484a; --rglow: rgba(255,255,255,0.75); --rhalo: rgba(255,255,255,0.85);
   --accent: #0d0d0f;
   --accent-soft: #fbffb0;
   --warn: #0d0d0f;
@@ -34,14 +35,14 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --paper: #121419; --ink: #eceef2; --muted: #9aa0ac; --line: #2c3039;
-    --land: #1b1e25; --land-seoul: #242833; --accent: #f4ff1a; --accent-soft: #2b2d0c; --dot: #f4ff1a; --dotline: #121419;
+    --land: #1b1e25; --land-seoul: #242833; --accent: #f4ff1a; --accent-soft: #2b2d0c; --dot: #f4ff1a; --dotline: #121419; --rg: var(--land); --rgline: var(--line); --rcore: #e5e5ea; --rglow: rgba(255,255,255,0.18); --rhalo: #1b1e25;
     --warn: #f4ff1a; --warn-soft: #2b2d0c; --new: #0d0d0f; --new-soft: #f4ff1a;
     --closing: #f4ff1a; --closing-soft: #2b2d0c; --card: #181b21; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --paper: #121419; --ink: #eceef2; --muted: #9aa0ac; --line: #2c3039;
-  --land: #1b1e25; --land-seoul: #242833; --accent: #f4ff1a; --accent-soft: #2b2d0c; --dot: #f4ff1a; --dotline: #121419;
+  --land: #1b1e25; --land-seoul: #242833; --accent: #f4ff1a; --accent-soft: #2b2d0c; --dot: #f4ff1a; --dotline: #121419; --rg: var(--land); --rgline: var(--line); --rcore: #e5e5ea; --rglow: rgba(255,255,255,0.18); --rhalo: #1b1e25;
   --warn: #f4ff1a; --warn-soft: #2b2d0c; --new: #0d0d0f; --new-soft: #f4ff1a;
   --closing: #f4ff1a; --closing-soft: #2b2d0c; --card: #181b21; color-scheme: dark;
 }
@@ -93,7 +94,7 @@ main { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); a
 .map .muni { fill: var(--land); stroke: var(--line); }
 .map .muni.seoul { fill: var(--land-seoul); }
 .map .mlabel { fill: var(--muted); font-family: var(--body); pointer-events: none; }
-.map .dot { fill: var(--dot); stroke: var(--dotline); stroke-width: 2; cursor: pointer; }
+.map .dot { fill: var(--dot); stroke: var(--dotline); cursor: pointer; }
 .map .dot.dim { opacity: 0.18; }
 .map .dot.sel { fill: var(--ink); }
 .map .dcount.idle { fill: var(--ink); }
@@ -238,6 +239,70 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
 .titlerow { flex-wrap: nowrap; justify-content: space-between; }
 .brand h1 { flex: 0 1 auto; min-width: 0; }
 .lang { flex: none; margin-top: 6px; }
+
+/* filters v2: collapsed into dropdowns so the map shows on the first screen */
+.filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; padding: 12px 24px; }
+.fsearch { flex: 1 1 260px; min-width: 0; max-width: 440px; }
+.fsearch .qbox { width: 100%; padding: 7px 14px; }
+.fbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.dd { position: relative; }
+.dd-btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 7px 13px; font-size: 13.5px; cursor: pointer; white-space: nowrap; max-width: 240px; }
+.dd-btn:hover { border-color: var(--ink); }
+.dd-btn[aria-expanded="true"] { border-color: var(--ink); }
+.dd-l { color: var(--muted); }
+.dd-v { overflow: hidden; text-overflow: ellipsis; font-weight: 600; }
+.dd-v:empty { display: none; }
+.dd-c { color: var(--muted); flex: none; transition: transform .2s ease; }
+.dd-btn[aria-expanded="true"] .dd-c { transform: rotate(180deg); }
+.dd.on .dd-btn { background: rgba(244,255,26,0.5); border-color: rgba(13,13,15,0.25); }
+.dd.on .dd-l { color: var(--ink); }
+.dd-panel { position: fixed; z-index: 40; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 6px; min-width: 240px; max-width: min(360px, calc(100vw - 24px)); max-height: min(70vh, 520px); overflow-y: auto; box-shadow: 0 12px 32px rgba(13,13,15,0.12); }
+.opt { display: flex; width: 100%; align-items: center; gap: 10px; border: 0; background: none; color: var(--ink); text-align: left; padding: 9px 10px; border-radius: 9px; font-size: 14px; cursor: pointer; text-decoration: none; }
+.opt:hover { background: var(--paper); }
+.opt .ck { width: 14px; flex: none; font-size: 13px; }
+.opt .nm { flex: 1; min-width: 0; }
+.opt .n { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 13px; }
+.opt[aria-checked="true"] { background: rgba(244,255,26,0.5); font-weight: 600; }
+.opt.link { color: var(--ink); font-weight: 600; }
+.opt-sep { height: 1px; background: var(--line); margin: 5px 8px; }
+.opt-h { font-size: 11.5px; color: var(--muted); padding: 8px 10px 4px; letter-spacing: 0.04em; text-transform: uppercase; }
+html[lang="ko"] .opt-h { text-transform: none; letter-spacing: 0; }
+.dd-back { position: fixed; inset: 0; z-index: 39; background: rgba(13,13,15,0.28); }
+.dd-back.clear { background: transparent; }
+@media (max-width: 600px) {
+  .filters { padding: 10px 16px; gap: 8px; }
+  .fsearch { flex: 1 1 100%; max-width: none; }
+  .fbar { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 0 16px; width: calc(100% + 32px); }
+  .fbar::-webkit-scrollbar { display: none; }
+  .dd-btn { padding: 7px 12px; font-size: 13px; max-width: 200px; }
+  .dd-panel { left: 0 !important; right: 0 !important; top: auto !important; bottom: 0; max-width: none; width: 100%; max-height: 72vh; border-radius: 18px 18px 0 0; padding: 8px 10px calc(14px + env(safe-area-inset-bottom)); box-shadow: 0 -8px 28px rgba(13,13,15,0.14); }
+  .dd-panel::before { content: ""; display: block; width: 36px; height: 4px; border-radius: 2px; background: var(--line); margin: 2px auto 8px; }
+  .opt { padding: 12px 10px; font-size: 15px; }
+  .summary { align-items: flex-start; }
+  .summary button.sum { flex: 1 1 25%; padding: 12px 8px 10px 0; }
+  .summary button.sum b { font-size: 26px; letter-spacing: -0.04em; }
+  .summary button.sum span { font-size: 10.5px; margin-top: 5px; }
+  html[lang="ko"] .summary button.sum span { font-size: 11px; }
+  .summary button.sum[data-st="on"] span::before { width: 6px; height: 6px; margin-right: 4px; }
+}
+/* closed today */
+.pills { display: inline-flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.pill.s-shut { background: rgba(244,255,26,0.55); color: var(--ink); border: 1px solid rgba(13,13,15,0.18); }
+/* route line: translucent yellow band under a fine ink line, drawn in stop order */
+.map .rband { fill: none; stroke: rgba(244,255,26,0.6); stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.map .rline { stroke-dasharray: none; }
+.map .rmove { fill: var(--ink); stroke: #f4ff1a; pointer-events: none; }
+
+/* route view: translucent highlight ground, glass stops */
+.map, .map .muni { transition: background-color .5s ease, fill .5s ease; }
+.map.routing { background: var(--rg); }
+.map.routing .muni, .map.routing .muni.seoul { fill: var(--rg); stroke: var(--rgline); }
+.map.routing .rband { stroke: var(--rglow); }
+.map.routing .rline { stroke: var(--rcore); }
+.map.routing .dot[data-ri] { fill: url(#glass); stroke: rgba(255,255,255,0.95); filter: url(#gshadow); }
+.map.routing .dcount[data-ri] { fill: #1c1c1e; }
+.map.routing .legl { fill: var(--rcore); stroke: var(--rhalo); }
+.map.routing .rmove { fill: #fff; stroke: var(--rcore); filter: url(#gshadow); }
 </style>
 </head>
 <body>
@@ -259,13 +324,17 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
   </div>
 </header>
 <div class="summary" id="summary" aria-live="polite"></div>
-<div class="filters">
-  <div class="row" id="f-search"><input type="search" id="q" class="qbox" autocomplete="off" aria-label="Search"></div>
-  <div class="row" id="f-region"><span class="lbl" id="lbl-region">Area</span></div>
-  <div class="row" id="f-status"><span class="lbl" id="lbl-status">Status</span></div>
-  <div class="row" id="f-mark"><span class="lbl" id="lbl-mark">My list</span></div>
-  <div class="row" id="f-type"><span class="lbl" id="lbl-type">Venue</span></div>
+<div class="filters" id="filters">
+  <div class="fsearch"><input type="search" id="q" class="qbox" autocomplete="off" aria-label="Search"></div>
+  <div class="fbar" id="fbar">
+    <div class="dd" data-dd="region"><button type="button" class="dd-btn" aria-expanded="false" aria-haspopup="true" aria-controls="f-region"><span class="dd-l" id="lbl-region">Area</span><span class="dd-v" id="v-region"></span><svg class="dd-c" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dd-panel" id="f-region" role="menu" hidden></div></div>
+    <div class="dd" data-dd="status"><button type="button" class="dd-btn" aria-expanded="false" aria-haspopup="true" aria-controls="f-status"><span class="dd-l" id="lbl-status">Status</span><span class="dd-v" id="v-status"></span><svg class="dd-c" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dd-panel" id="f-status" role="menu" hidden></div></div>
+    <div class="dd" data-dd="type"><button type="button" class="dd-btn" aria-expanded="false" aria-haspopup="true" aria-controls="f-type"><span class="dd-l" id="lbl-type">Venue</span><span class="dd-v" id="v-type"></span><svg class="dd-c" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dd-panel" id="f-type" role="menu" hidden></div></div>
+    <div class="dd" data-dd="route"><button type="button" class="dd-btn" aria-expanded="false" aria-haspopup="true" aria-controls="f-route"><span class="dd-l" id="lbl-route">Routes</span><span class="dd-v" id="v-route"></span><svg class="dd-c" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dd-panel" id="f-route" role="menu" hidden></div></div>
+    <div class="dd" data-dd="mark"><button type="button" class="dd-btn" aria-expanded="false" aria-haspopup="true" aria-controls="f-mark"><span class="dd-l" id="lbl-mark">My list</span><span class="dd-v" id="v-mark"></span><svg class="dd-c" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dd-panel" id="f-mark" role="menu" hidden></div></div>
+  </div>
 </div>
+<div class="dd-back" id="dd-back" hidden></div>
 <main>
   <section class="mapwrap" aria-label="Map">
     <div class="map" id="map"><div class="tip" id="tip"></div><div class="scale" id="scale"><span></span></div></div>
@@ -298,7 +367,7 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
       hint: "Tap a dot to see what's on at that venue. Tap an area to zoom.",
       mapsrc: "Boundaries: Statistics Korea via southkorea-maps",
       none: "No exhibitions match these filters.",
-      sr_ph: "Search exhibition, artist or venue", dir: "Directions", by: "Provided by <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=header\" target=\"_blank\" rel=\"noopener\">JESPR (제스퍼)</a>, a global art PR agency", mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", mk_note: "Saved and seen marks stay in this browser. To use them on another device, tap Move to another device.", rt_lbl: "Routes", rt_only: "Route stops only", rt_saved: "Saved only", rt_need: "Save two or more exhibitions to see your route.", rt_word: "Route", rt_stops: function (n, km) { return n + " stops, about " + km + " km in total (straight-line)"; }, rt_leg: function (m) { return "To the next stop: " + m + " m (straight-line)"; }, rt_walk: "Open in Google Maps \u2197", sync: "Move to another device", sync_title: "Move your saved list to another device", sync_s1: "Copy the link below.", sync_s2: "Send it to your other device (KakaoTalk to yourself, email, notes).", sync_s3: "Open the link there. Your saved and seen marks are added to that device.", sync_copy: "Copy link", sync_copied: "Copied", sync_close: "Close", sync_note: "Nothing is uploaded. The list travels inside the link. Marks you add later need a new link.", sync_ok: "Link copied. Open it on another device to bring your list over.", sync_in: function (a, b) { return "Added " + a + " saved and " + b + " seen from the link."; }, sync_none: "Nothing saved yet to copy.",
+      sr_ph: "Search exhibition, artist or venue", dir: "Directions", by: "Provided by <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=header\" target=\"_blank\" rel=\"noopener\">JESPR (제스퍼)</a>, a global art PR agency", mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", mk_note: "Saved and seen marks stay in this browser. To use them on another device, tap Move to another device.", rt_lbl: "Routes", rt_none: "No route", shut: "Closed today", rt_only: "Route stops only", rt_saved: "Saved only", rt_need: "Save two or more exhibitions to see your route.", rt_word: "Route", rt_stops: function (n, km) { return n + " stops, about " + km + " km in total (straight-line)"; }, rt_leg: function (m) { return "To the next stop: " + m + " m (straight-line)"; }, rt_walk: "Open in Google Maps \u2197", sync: "Move to another device", sync_title: "Move your saved list to another device", sync_s1: "Copy the link below.", sync_s2: "Send it to your other device (KakaoTalk to yourself, email, notes).", sync_s3: "Open the link there. Your saved and seen marks are added to that device.", sync_copy: "Copy link", sync_copied: "Copied", sync_close: "Close", sync_note: "Nothing is uploaded. The list travels inside the link. Marks you add later need a new link.", sync_ok: "Link copied. Open it on another device to bring your list over.", sync_in: function (a, b) { return "Added " + a + " saved and " + b + " seen from the link."; }, sync_none: "Nothing saved yet to copy.",
       about: "Seoul Art On View is a free Seoul art map: a guide to current exhibitions at galleries, museums and nonprofit art spaces in Seoul, with some venues in Gyeonggi. It covers the main gallery districts: Samcheong and Bukchon, Hannam and Itaewon, Dosan Park and Cheongdam, Seongsu, and Gangnam, along with museums such as MMCA, SeMA and Leeum. Listings are checked every week. For national and city museums elsewhere in Korea, see the Korea Public Museum Map.",
       pub: "Seoul Art On View is published by JESPR (제스퍼), a global art PR agency. For press and partnership inquiries or to share exhibition information, visit <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=footer\" target=\"_blank\" rel=\"noopener\">jes-pr.com</a>.",
       foot1: "Compiled from venue websites and published listings. Dates and titles can change; confirm with the venue before visiting or publishing.",
@@ -322,7 +391,7 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
       hint: "점을 누르면 해당 공간의 전시를, 권역을 누르면 지도가 확대됩니다.",
       mapsrc: "경계: 통계청(southkorea-maps)",
       none: "조건에 맞는 전시가 없습니다.",
-      sr_ph: "전시, 작가, 공간 검색", dir: "길찾기", by: "제공: <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=header\" target=\"_blank\" rel=\"noopener\">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시", mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤음", b_seen_done: "봤음", mk_note: "찜과 봤음 표시는 이 브라우저에 저장됩니다. 다른 기기에서 쓰려면 '다른 기기로 옮기기'를 누르세요.", rt_lbl: "루트", rt_only: "루트 공간만 보기", rt_saved: "찜한 곳만", rt_need: "전시를 2곳 이상 찜하면 내 루트가 만들어집니다.", rt_word: "루트", rt_stops: function (n, km) { return n + "곳, 직선거리 합계 약 " + km + "km"; }, rt_leg: function (m) { return "다음 공간까지 직선 " + m + "m"; }, rt_walk: "구글맵에서 열기 \u2197", sync: "다른 기기로 옮기기", sync_title: "찜 목록을 다른 기기로 옮기기", sync_s1: "아래 링크를 복사합니다.", sync_s2: "다른 기기로 보냅니다. 카카오톡 나에게 보내기, 이메일, 메모 모두 됩니다.", sync_s3: "그 기기에서 링크를 열면 찜과 봤음 표시가 합쳐집니다.", sync_copy: "링크 복사", sync_copied: "복사됨", sync_close: "닫기", sync_note: "서버에 저장되지 않고, 목록이 링크 안에 담깁니다. 나중에 추가한 찜은 새 링크로 다시 옮겨야 합니다.", sync_ok: "링크를 복사했습니다. 다른 기기에서 열면 목록이 옮겨집니다.", sync_in: function (a, b) { return "링크에서 찜 " + a + "개, 봤음 " + b + "개를 가져왔습니다."; }, sync_none: "복사할 찜이나 봤음 표시가 아직 없습니다.",
+      sr_ph: "전시, 작가, 공간 검색", dir: "길찾기", by: "제공: <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=header\" target=\"_blank\" rel=\"noopener\">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시", mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤음", b_seen_done: "봤음", mk_note: "찜과 봤음 표시는 이 브라우저에 저장됩니다. 다른 기기에서 쓰려면 '다른 기기로 옮기기'를 누르세요.", rt_lbl: "루트", rt_none: "선택 안 함", shut: "오늘 휴관", rt_only: "루트 공간만 보기", rt_saved: "찜한 곳만", rt_need: "전시를 2곳 이상 찜하면 내 루트가 만들어집니다.", rt_word: "루트", rt_stops: function (n, km) { return n + "곳, 직선거리 합계 약 " + km + "km"; }, rt_leg: function (m) { return "다음 공간까지 직선 " + m + "m"; }, rt_walk: "구글맵에서 열기 \u2197", sync: "다른 기기로 옮기기", sync_title: "찜 목록을 다른 기기로 옮기기", sync_s1: "아래 링크를 복사합니다.", sync_s2: "다른 기기로 보냅니다. 카카오톡 나에게 보내기, 이메일, 메모 모두 됩니다.", sync_s3: "그 기기에서 링크를 열면 찜과 봤음 표시가 합쳐집니다.", sync_copy: "링크 복사", sync_copied: "복사됨", sync_close: "닫기", sync_note: "서버에 저장되지 않고, 목록이 링크 안에 담깁니다. 나중에 추가한 찜은 새 링크로 다시 옮겨야 합니다.", sync_ok: "링크를 복사했습니다. 다른 기기에서 열면 목록이 옮겨집니다.", sync_in: function (a, b) { return "링크에서 찜 " + a + "개, 봤음 " + b + "개를 가져왔습니다."; }, sync_none: "복사할 찜이나 봤음 표시가 아직 없습니다.",
       about: "서울 전시 지도(Seoul Art On View)는 서울 갤러리, 미술관, 비영리 전시 공간의 현재 전시를 정리한 무료 안내 지도입니다. 경기도 일부 공간도 포함합니다. 삼청·북촌, 한남·이태원, 도산공원·청담, 성수, 강남 등 주요 갤러리 지역과 국립현대미술관, 서울시립미술관, 리움 같은 미술관을 다룹니다. 매주 업데이트합니다. 서울 밖 전국 국공립미술관은 전국 국공립미술관 맵에서 볼 수 있습니다.",
       pub: "서울 전시 지도는 글로벌 아트 홍보 에이전시 제스퍼(JESPR)가 만듭니다. 보도·협업 문의와 전시 정보 제보는 <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=footer\" target=\"_blank\" rel=\"noopener\">jes-pr.com</a>에서 받습니다.",
       foot1: "각 공간 공식 사이트와 공개된 전시 정보를 바탕으로 정리했습니다. 일정과 제목은 바뀔 수 있으니 방문이나 보도 전 해당 공간에 확인하시기 바랍니다.",
@@ -345,7 +414,7 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
     if (state.mark === "seen") return !!m.s;
     return !m.s;
   }
-  var DATA, MAP, ROUTES = [], svg, gDots, VB = { x: 0, y: 0, w: 1000, h: 1000 }, anim = null;
+  var HOURS = {}, DATA, MAP, ROUTES = [], svg, gDots, VB = { x: 0, y: 0, w: 1000, h: 1000 }, anim = null;
 
   function today() {
     var s = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
@@ -372,6 +441,10 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
     if (dayDiff(t, en) <= 14) return "closing";
     if (s && dayDiff(s, t) <= 14) return "new";
     return "on";
+  }
+  function shutToday(e) {
+    var h = HOURS[e.venue && e.venue.en];
+    return !!(h && h.closed.indexOf(today().getUTCDay()) !== -1);
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function proj(lng, lat) { var p = MAP.proj; return [(lng - p.lon0) * p.k * p.s, (p.lat1 - lat) * p.s]; }
@@ -470,52 +543,115 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
     if (qi) qi.addEventListener("input", function () { state.q = qi.value; state.venue = null; render(); });
   })();
 
+  var openDD = null;
+  function closeDD() {
+    if (!openDD) return;
+    var w = document.querySelector('.dd[data-dd="' + openDD + '"]');
+    if (w) { w.querySelector(".dd-btn").setAttribute("aria-expanded", "false"); w.querySelector(".dd-panel").hidden = true; }
+    document.getElementById("dd-back").hidden = true;
+    openDD = null;
+  }
+  function placeDD(w) {
+    var btn = w.querySelector(".dd-btn"), pn = w.querySelector(".dd-panel"), r = btn.getBoundingClientRect();
+    if (window.innerWidth <= 600) return;
+    pn.style.top = (r.bottom + 6) + "px";
+    pn.style.left = Math.max(12, Math.min(r.left, window.innerWidth - pn.offsetWidth - 12)) + "px";
+  }
+  function toggleDD(id) {
+    if (openDD === id) { closeDD(); return; }
+    closeDD();
+    var w = document.querySelector('.dd[data-dd="' + id + '"]'); if (!w) return;
+    openDD = id;
+    w.querySelector(".dd-btn").setAttribute("aria-expanded", "true");
+    var pn = w.querySelector(".dd-panel"); pn.hidden = false; placeDD(w);
+    var bk = document.getElementById("dd-back"); bk.hidden = false; bk.className = "dd-back" + (window.innerWidth <= 600 ? "" : " clear");
+    var cur = pn.querySelector('[aria-checked="true"]'); if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: "nearest" });
+  }
+  (function () {
+    Array.prototype.forEach.call(document.querySelectorAll(".dd"), function (w) {
+      w.querySelector(".dd-btn").addEventListener("click", function () { toggleDD(w.getAttribute("data-dd")); });
+    });
+    document.getElementById("dd-back").addEventListener("click", closeDD);
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") closeDD(); });
+    window.addEventListener("scroll", function () { if (openDD && window.innerWidth > 600) closeDD(); }, { passive: true });
+  })();
+  function opt(label, n, checked, onpick) {
+    var b = document.createElement("button");
+    b.className = "opt"; b.type = "button"; b.setAttribute("role", "menuitemradio");
+    b.setAttribute("aria-checked", checked ? "true" : "false");
+    b.innerHTML = '<span class="ck" aria-hidden="true">' + (checked ? "\u2713" : "") + '</span><span class="nm">' + esc(label) + "</span>" + (n != null ? '<span class="n">' + n + "</span>" : "");
+    b.addEventListener("click", function () { closeDD(); onpick(); });
+    return b;
+  }
+  function optSep() { var d = document.createElement("div"); d.className = "opt-sep"; return d; }
+  function setDD(id, value, on) {
+    var w = document.querySelector('.dd[data-dd="' + id + '"]'); if (!w) return;
+    document.getElementById("v-" + id).textContent = value || "";
+    w.classList.toggle("on", !!on);
+  }
+
   function renderFilters(list) {
     var L = state.lang, t = T[L];
-    var fr = document.getElementById("f-region"), fs = document.getElementById("f-status"), ft = document.getElementById("f-type"), fm = document.getElementById("f-mark");
-    [fr, fs, ft, fm].forEach(function (el) { while (el.children.length > 1) el.removeChild(el.lastChild); });
+    var fr = document.getElementById("f-region"), fs = document.getElementById("f-status"), ft = document.getElementById("f-type"), fm = document.getElementById("f-mark"), fo = document.getElementById("f-route");
+    [fr, fs, ft, fm, fo].forEach(function (el) { el.innerHTML = ""; });
     document.getElementById("lbl-region").textContent = t.area;
     document.getElementById("lbl-status").textContent = t.status;
     document.getElementById("lbl-type").textContent = t.type;
     document.getElementById("lbl-mark").textContent = t.mk_label;
-    (function () {
-      var fr2 = document.getElementById("f-route"); if (!fr2) return;
-      while (fr2.children.length > 1) fr2.removeChild(fr2.lastChild);
-      fr2.hidden = !ROUTES.length;
-      document.getElementById("lbl-route").textContent = t.rt_lbl;
-      var mr = myRoute();
-      var vis = ROUTES.filter(function (r) { return state.route === r.id || state.region === "all" || state.region === r.region || (regionById(r.region) && regionById(r.region).area === state.region); });
-      fr2.hidden = !vis.length && !mr;
-      (mr ? vis.concat([mr]) : vis).forEach(function (r) { fr2.appendChild(chip(r.short[L], r.stops.length, state.route === r.id, function () { setRoute(r.id); })); });
-    })();
+    document.getElementById("lbl-route").textContent = t.rt_lbl;
     var base = list.filter(function (e) { return matchStatus(e) && matchType(e) && matchMark(e); });
     function cnt(fn) { return base.filter(fn).length; }
-    fr.appendChild(chip(t.all, base.length, state.region === "all", function () { setRegion("all"); }));
-    fr.appendChild(chip(t.seoul, cnt(function (e) { return regionById(e.region).area === "seoul"; }), state.region === "seoul", function () { setRegion("seoul"); }));
-    fr.appendChild(chip(t.gyeonggi, cnt(function (e) { return regionById(e.region).area === "gyeonggi"; }), state.region === "gyeonggi", function () { setRegion("gyeonggi"); }));
-    fr.appendChild(sep());
+    function pickRegion(id) { return function () { setRegion(id); }; }
+    fr.appendChild(opt(t.all, base.length, state.region === "all" && !state.route, pickRegion("all")));
+    fr.appendChild(opt(t.seoul, cnt(function (e) { return regionById(e.region).area === "seoul"; }), state.region === "seoul" && !state.route, pickRegion("seoul")));
+    fr.appendChild(opt(t.gyeonggi, cnt(function (e) { return regionById(e.region).area === "gyeonggi"; }), state.region === "gyeonggi" && !state.route, pickRegion("gyeonggi")));
+    fr.appendChild(optSep());
     DATA.regions.forEach(function (r) {
       var n = cnt(function (e) { return e.region === r.id; });
-      fr.appendChild(chip(r[L], n, state.region === r.id, function () { setRegion(r.id); }));
+      if (!n && state.region !== r.id) return;
+      fr.appendChild(opt(r[L], n, state.region === r.id && !state.route, pickRegion(r.id)));
     });
-    fr.appendChild(sep());
-    var lk = document.createElement("a"); lk.className = "chip"; lk.href = (window.DATA_BASE || "") + "korea/#" + L; lk.style.cssText = "text-decoration:none;display:inline-flex;align-items:center;gap:6px;background:#ffa3d7;color:#0d0d0f;border-color:#ffa3d7;font-weight:600"; lk.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>' + esc((L === "ko" ? "전국 국공립 미술관 지도" : "Korea Public Museum Map")) + " \u2192"; fr.appendChild(lk);
+    fr.appendChild(optSep());
+    var lk = document.createElement("a"); lk.className = "opt link"; lk.href = (window.DATA_BASE || "") + "korea/#" + L;
+    lk.innerHTML = '<span class="ck" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><span class="nm">' + esc(L === "ko" ? "전국 국공립 미술관 지도" : "Korea Public Museum Map") + "</span><span class=\"n\">\u2192</span>";
+    fr.appendChild(lk);
+    var rName = state.route ? "" : state.region === "all" ? "" : state.region === "seoul" ? t.seoul : state.region === "gyeonggi" ? t.gyeonggi : (regionById(state.region) || {})[L];
+    setDD("region", rName, !!rName);
+
     var b2 = list.filter(function (e) { return matchRegion(e) && matchType(e) && matchMark(e); });
-    [["all", t.st_all], ["on", t.st_on], ["new", t.st_new], ["closing", t.st_closing], ["soon", t.st_soon]].forEach(function (p) {
+    var SL = [["all", t.st_all], ["on", t.st_on], ["new", t.st_new], ["closing", t.st_closing], ["soon", t.st_soon]];
+    SL.forEach(function (p) {
       var n = p[0] === "all" ? b2.length : b2.filter(function (e) { var s = state.status; state.status = p[0]; var m = matchStatus(e); state.status = s; return m; }).length;
-      fs.appendChild(chip(p[1], n, state.status === p[0], function () { state.status = p[0]; state.venue = null; render(); }));
+      fs.appendChild(opt(p[1], n, state.status === p[0], function () { state.status = p[0]; state.venue = null; render(); }));
     });
+    SL.forEach(function (p) { if (p[0] === state.status) setDD("status", p[0] === "all" ? "" : p[1], p[0] !== "all"); });
+
     var b3 = list.filter(function (e) { return matchRegion(e) && matchStatus(e) && matchMark(e); });
-    var b4 = list.filter(function (e) { return matchRegion(e) && matchStatus(e) && matchType(e); });
-    [["all", t.mk_all], ["wish", t.mk_wish], ["seen", t.mk_seen], ["unseen", t.mk_unseen]].forEach(function (p) {
-      var n = b4.filter(function (e) { var m = markOf(e); return p[0] === "all" ? true : p[0] === "wish" ? !!m.w : p[0] === "seen" ? !!m.s : !m.s; }).length;
-      fm.appendChild(chip(p[1], n, state.mark === p[0], function () { state.mark = p[0]; state.venue = null; render(); }));
-    });
-    [["all", t.ty_all], ["museum", t.museum], ["gallery", t.gallery], ["nonprofit", t.nonprofit]].forEach(function (p) {
+    var TL = [["all", t.ty_all], ["museum", t.museum], ["gallery", t.gallery], ["nonprofit", t.nonprofit]];
+    TL.forEach(function (p) {
       var n = p[0] === "all" ? b3.length : b3.filter(function (e) { return e.type === p[0]; }).length;
-      ft.appendChild(chip(p[1], n, state.type === p[0], function () { state.type = p[0]; state.venue = null; render(); }));
+      ft.appendChild(opt(p[1], n, state.type === p[0], function () { state.type = p[0]; state.venue = null; render(); }));
     });
+    TL.forEach(function (p) { if (p[0] === state.type) setDD("type", p[0] === "all" ? "" : p[1], p[0] !== "all"); });
+
+    var b4 = list.filter(function (e) { return matchRegion(e) && matchStatus(e) && matchType(e); });
+    var ML = [["all", t.mk_all], ["wish", t.mk_wish], ["seen", t.mk_seen], ["unseen", t.mk_unseen]];
+    ML.forEach(function (p) {
+      var n = b4.filter(function (e) { var m = markOf(e); return p[0] === "all" ? true : p[0] === "wish" ? !!m.w : p[0] === "seen" ? !!m.s : !m.s; }).length;
+      fm.appendChild(opt(p[1], n, state.mark === p[0], function () { state.mark = p[0]; state.venue = null; render(); }));
+    });
+    ML.forEach(function (p) { if (p[0] === state.mark) setDD("mark", p[0] === "all" ? "" : p[1], p[0] !== "all"); });
+
+    var mr = myRoute();
+    fo.appendChild(opt(t.rt_none, null, !state.route, function () { if (state.route) setRoute(state.route); }));
+    fo.appendChild(optSep());
+    (mr ? ROUTES.concat([mr]) : ROUTES).forEach(function (r) {
+      fo.appendChild(opt(r.short[L], r.stops.length, state.route === r.id, function () { if (state.route !== r.id) setRoute(r.id); }));
+    });
+    var cr = state.route ? routeById(state.route) : null;
+    setDD("route", cr ? cr.short[L] : "", !!cr);
   }
+  window.addEventListener("resize", function () { if (openDD) closeDD(); });
 
   function setRegion(id) { state.route = null; state.region = id; state.venue = null; render(); zoomTo(boundsFor(id), true); }
 
@@ -607,7 +743,7 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
         if (FT && ri >= 0 && ri < RT.stops.length - 1 && !legSeen[ri]) { legSeen[ri] = 1; var lg = leg(RT.stops[ri], RT.stops[ri + 1]); legHTML = '<div class="leg">' + esc(t.rt_leg(lg.m)) + "</div>"; }
         if (e.url) venue = '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + venue + "</a>";
         a.innerHTML =
-          '<div class="top"><span class="venue">' + (ri >= 0 ? '<span class="rn">' + (ri + 1) + "</span>" : "") + venue + ' <span class="type">· ' + t[e.type] + '</span></span><span class="pill s-' + e._st + '">' + esc(pillText(e)) + "</span></div>" +
+          '<div class="top"><span class="venue">' + (ri >= 0 ? '<span class="rn">' + (ri + 1) + "</span>" : "") + venue + ' <span class="type">· ' + t[e.type] + '</span></span><span class="pills">' + (e._st !== "between" && e._st !== "soon" && shutToday(e) ? '<span class="pill s-shut">' + esc(t.shut) + "</span>" : "") + '<span class="pill s-' + e._st + '">' + esc(pillText(e)) + "</span></span></div>" +
           (e._st === "between" ? "<h3>" + esc(t.betweenTitle) + "</h3>" + (e.note ? '<div class="note">' + esc(e.note[L]) + "</div>" : "") :
           "<h3>" + titleHTML(e) + "</h3>" +
           '<div class="artists">' + esc(e.artists[L]) + "</div>" +
@@ -637,7 +773,7 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
 
   // ---------- map ----------
   var NS = "http://www.w3.org/2000/svg";
-  function mk(tag, attrs) { var n = document.createElementNS(NS, tag); for (var k in attrs) n.setAttribute(k, attrs[k]); return n; }
+  function mk(tag, attrs) { var n = document.createElementNS(NS, tag); for (var k in attrs) if (attrs[k] != null) n.setAttribute(k, attrs[k]); return n; }
   var LABELS = { "Gwacheon-si": 1, "Yongin-si": 1, "Suwon-si": 1, "Ansan-si": 1, "Seongnam-si": 1, "Goyang-si": 1, "Anyang-si": 1, "Hanam-si": 1, "Guri-si": 1, "Bucheon-si": 1, "Uiwang-si": 1, "Gwangmyeong-si": 1, "Hwaseong-si": 1, "Siheung-si": 1, "Gunpo-si": 1 };
   var labelEls = [];
   function buildMap() {
@@ -664,6 +800,10 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
     });
     gDots = mk("g", {});
     svg.appendChild(gLand); svg.appendChild(gLab); svg.appendChild(gDots);
+    var defs = mk("defs", {});
+    defs.innerHTML = '<radialGradient id="glass" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#fff" stop-opacity="0.98"/><stop offset="0.55" stop-color="#fff" stop-opacity="0.82"/><stop offset="1" stop-color="#fff" stop-opacity="0.62"/></radialGradient>' +
+      '<filter id="gshadow" x="-0.6" y="-0.6" width="2.2" height="2.2" primitiveUnits="objectBoundingBox"><feDropShadow dx="0" dy="0.06" stdDeviation="0.09" flood-color="#000" flood-opacity="0.16"/></filter>';
+    svg.insertBefore(defs, svg.firstChild);
     host.insertBefore(svg, host.firstChild);
   }
 
@@ -713,16 +853,26 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
       tx.textContent = state.lang === "ko" ? tx._ko : tx._en;
     });
     var RT = activeRoute();
+    document.getElementById("map").classList.toggle("routing", !!(RT && state.route));
+    RA.band = RA.line = RA.mover = null; RA.stops = []; RA.legs = [];
     if (RT) {
-      var pd = RT.stops.map(function (s, i) { var q = proj(s.lng, s.lat); return (i ? "L" : "M") + q[0] + " " + q[1]; }).join(" ");
-      gDots.appendChild(mk("path", { d: pd, "class": "rline", "stroke-width": 2 * upp, "stroke-dasharray": (6 * upp) + " " + (5 * upp) }));
+      if (RA.id !== RT.id) { RA.id = RT.id; RA.t0 = performance.now() + 420; }
+      var pts = RT.stops.map(function (s) { return proj(s.lng, s.lat); });
+      var pd = pts.map(function (q, i) { return (i ? "L" : "M") + q[0] + " " + q[1]; }).join(" ");
+      var cum = [0]; for (var ci = 1; ci < pts.length; ci++) cum.push(cum[ci - 1] + Math.hypot(pts[ci][0] - pts[ci - 1][0], pts[ci][1] - pts[ci - 1][1]));
+      RA.frac = cum.map(function (c) { return cum[cum.length - 1] ? c / cum[cum.length - 1] : 0; });
+      RA.band = mk("path", { d: pd, "class": "rband", "stroke-width": 10 * upp });
+      RA.line = mk("path", { d: pd, "class": "rline", "stroke-width": 2 * upp });
+      gDots.appendChild(RA.band); gDots.appendChild(RA.line);
+      RA.len = RA.line.getTotalLength ? RA.line.getTotalLength() : 0;
       RT.stops.slice(0, -1).forEach(function (st, i) {
-        var q1 = proj(st.lng, st.lat), q2 = proj(RT.stops[i + 1].lng, RT.stops[i + 1].lat), lg = leg(st, RT.stops[i + 1]);
+        var q1 = pts[i], q2 = pts[i + 1], lg = leg(st, RT.stops[i + 1]);
         if (Math.hypot(q2[0] - q1[0], q2[1] - q1[1]) / upp < 64) return;
         var lt = mk("text", { x: (q1[0] + q2[0]) / 2, y: (q1[1] + q2[1]) / 2 - 5 * upp, "class": "legl", "font-size": 11 * upp, "stroke-width": 3 * upp });
-        lt.textContent = lg.m + " m"; gDots.appendChild(lt);
+        lt.textContent = lg.m + " m"; gDots.appendChild(lt); RA.legs.push([lt, RA.frac[i + 1]]);
       });
-    }
+      RA.mover = mk("circle", { r: 4.5 * upp, "class": "rmove", "stroke-width": 3 * upp });
+    } else RA.id = null;
     var sc = document.getElementById("scale");
     if (sc && MAP) {
       var a0 = proj(127.0, 37.5), a1 = proj(127.01, 37.5), mpu = 882 / Math.abs(a1[0] - a0[0]), opts = [100, 200, 500, 1000, 2000, 5000, 10000, 20000], L0 = opts[0];
@@ -738,7 +888,7 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
       var g = groups[k], p = proj(g.e.lng, g.e.lat), n = g.items.length;
       var ri = RT ? routeIdx(g.e, RT) : -1;
       var r = (ri >= 0 ? 9.5 : n > 1 ? 9 : 6.5) * upp;
-      var c = mk("circle", { cx: p[0], cy: p[1], r: r, "class": "dot" + (g.items.every(function (x) { return x._st === "between"; }) ? " between" : "") + (state.venue === k ? " sel" : "") + (state.venue && state.venue !== k ? " dim" : ""), "stroke-width": 1.5 * upp, tabindex: "0", role: "button" });
+      var c = mk("circle", { cx: p[0], cy: p[1], r: r, "data-ri": ri >= 0 ? ri : null, "class": "dot" + (g.items.every(function (x) { return x._st === "between"; }) ? " between" : "") + (state.venue === k ? " sel" : "") + (state.venue && state.venue !== k ? " dim" : ""), "stroke-width": 1.5 * upp, tabindex: "0", role: "button" });
       var name = g.e.venue[state.lang].split(/,| /)[0] === "" ? g.e.venue[state.lang] : g.e.venue[state.lang].replace(/,.*$/, "");
       c.setAttribute("aria-label", name + " (" + n + ")");
       c.addEventListener("click", function () { selectVenue(k); });
@@ -746,19 +896,45 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
       c.addEventListener("mouseenter", function () { showTip(name + " · " + n, p); });
       c.addEventListener("mouseleave", hideTip);
       gDots.appendChild(c);
-      if (ri >= 0 || n > 1) { var tx = mk("text", { x: p[0], y: p[1], "class": "dcount", "font-size": (ri >= 0 ? 11 : 10) * upp }); tx.textContent = ri >= 0 ? ri + 1 : n; gDots.appendChild(tx); }
+      if (ri >= 0 || n > 1) { var tx = mk("text", { x: p[0], y: p[1], "data-ri": ri >= 0 ? ri : null, "class": "dcount", "font-size": (ri >= 0 ? 11 : 10) * upp }); tx.textContent = ri >= 0 ? ri + 1 : n; gDots.appendChild(tx); }
     });
     if (RT) drawIdleStops(RT, upp);
+    if (RT) { Array.prototype.forEach.call(gDots.querySelectorAll("[data-ri]"), function (el) { RA.stops.push([el, RA.frac[+el.getAttribute("data-ri")] || 0]); }); gDots.appendChild(RA.mover); paintRoute(); if (!RA.raf) RA.raf = requestAnimationFrame(tickRoute); }
+  }
+  // Route motion: the line draws itself through the stops in order, each stop lights up as the line reaches it,
+  // then a small marker keeps walking the route.
+  var RA = { id: null, t0: 0, raf: 0, len: 0, frac: [], stops: [], legs: [] }, DRAW = 2200, WALK = 5200;
+  function reducedMotion() { return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches; }
+  function paintRoute() {
+    if (!RA.line) return;
+    var el = performance.now() - RA.t0, red = reducedMotion();
+    var k = red ? 1 : Math.max(0, Math.min(1, el / DRAW)), p = 1 - Math.pow(1 - k, 2);
+    var L0 = RA.len || 0;
+    [RA.band, RA.line].forEach(function (ln) { ln.style.strokeDasharray = L0 + " " + L0; ln.style.strokeDashoffset = L0 * (1 - p); });
+    RA.stops.forEach(function (x) { x[0].style.opacity = p + 0.001 >= x[1] ? 1 : 0.22; });
+    RA.legs.forEach(function (x) { x[0].style.opacity = p + 0.001 >= x[1] ? 1 : 0; });
+    if (!RA.mover) return;
+    if (red || k < 1 || !L0) { RA.mover.style.display = "none"; return; }
+    var w = ((el - DRAW) % (WALK + 900)) / WALK;
+    if (w > 1) { RA.mover.style.display = "none"; return; }
+    var e2 = w < 0.5 ? 2 * w * w : 1 - Math.pow(-2 * w + 2, 2) / 2, pt = RA.line.getPointAtLength(L0 * e2);
+    RA.mover.style.display = ""; RA.mover.setAttribute("cx", pt.x); RA.mover.setAttribute("cy", pt.y);
+  }
+  function tickRoute() {
+    RA.raf = 0;
+    if (!RA.line || !RA.line.isConnected) return;
+    paintRoute();
+    if (!reducedMotion()) RA.raf = requestAnimationFrame(tickRoute);
   }
   function drawIdleStops(RT, upp) {
     RT.stops.forEach(function (st, i) {
       var k = stopKey(st), has = shownCache.some(function (e) { return e.lat != null && keyOf(e) === k; });
       if (has) return;
       var p = proj(st.lng, st.lat), name = st.venue[state.lang];
-      var c = mk("circle", { cx: p[0], cy: p[1], r: 9.5 * upp, "class": "dot between", "stroke-width": 1.5 * upp });
+      var c = mk("circle", { cx: p[0], cy: p[1], r: 9.5 * upp, "data-ri": i, "class": "dot between", "stroke-width": 1.5 * upp });
       c.addEventListener("mouseenter", function () { showTip(name, p); }); c.addEventListener("mouseleave", hideTip);
       gDots.appendChild(c);
-      var tx = mk("text", { x: p[0], y: p[1], "class": "dcount idle", "font-size": 11 * upp }); tx.textContent = i + 1; gDots.appendChild(tx);
+      var tx = mk("text", { x: p[0], y: p[1], "data-ri": i, "class": "dcount idle", "font-size": 11 * upp }); tx.textContent = i + 1; gDots.appendChild(tx);
     });
   }
   function showTip(text, p) {
@@ -869,14 +1045,17 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
     return nav.indexOf("ko") === 0 ? "ko" : "en";
   }
   window.addEventListener("hashchange", function () { state.lang = readHash(); render(); });
-  window.addEventListener("resize", function () { zoomTo(boundsFor(state.region), false); });
+  var lastW = window.innerWidth;
+  window.addEventListener("resize", function () { if (Math.abs(window.innerWidth - lastW) < 2) return; lastW = window.innerWidth; var ar = activeRoute(); zoomTo(ar && state.route ? routeBounds(ar) : boundsFor(state.region), false); });
 
   Promise.all([
     fetch((window.DATA_BASE || "") + "data/exhibitions.json").then(function (r) { return r.json(); }),
     fetch((window.DATA_BASE || "") + "data/map.json").then(function (r) { return r.json(); }),
-    fetch((window.DATA_BASE || "") + "data/routes.json").then(function (r) { return r.json(); }).catch(function () { return { routes: [] }; })
+    fetch((window.DATA_BASE || "") + "data/routes.json").then(function (r) { return r.json(); }).catch(function () { return { routes: [] }; }),
+    fetch((window.DATA_BASE || "") + "data/hours.json").then(function (r) { return r.json(); }).catch(function () { return { venues: [] }; })
   ]).then(function (res) {
     DATA = res[0]; MAP = res[1]; ROUTES = (res[2] && res[2].routes) || [];
+    ((res[3] && res[3].venues) || []).forEach(function (h) { if (h && h.venue && h.closed) HOURS[h.venue] = h; });
     state.lang = readHash();
     importFromUrl();
     buildMap();
