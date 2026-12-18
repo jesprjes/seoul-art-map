@@ -2300,23 +2300,6 @@
       },
       "start": "2026-11-27",
       "end": "2027-04-18"
-    },
-    {
-      "id": "doqseoul-venue",
-      "region": "hannam",
-      "type": "gallery",
-      "venue": {
-        "en": "DOQ SEOUL (62 Hoenamu-ro 41-gil, Yongsan-gu)",
-        "ko": "도큐서울(회나무로41길 62)"
-      },
-      "lat": 37.538,
-      "lng": 126.997,
-      "url": "https://www.ppscorp.kr/pps",
-      "between": true,
-      "appointment": {
-        "en": "Private exhibition space open only on set dates for brand events and curated shows. Check the open dates before visiting.",
-        "ko": "프라이빗 전시공간. 지정된 날짜에만 열리며 오픈일자 확인 후 입장 가능."
-      }
     }
   ]
 }
