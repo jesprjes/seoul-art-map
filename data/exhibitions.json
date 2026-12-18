@@ -2275,8 +2275,8 @@
       "url": "https://www.categorie.org",
       "between": true,
       "note": {
-        "en": "Last show: Tony Just, Lines Touching (Nov. 17 to Dec. 12, 2026). Tue to Fri noon to 6 p.m., Sat 11 a.m. to 5 p.m.",
-        "ko": "직전 전시: 토니 저스트, Lines Touching (2026.11.17~12.12). 화~금 낮 12시~오후 6시, 토 오전 11시~오후 5시."
+        "en": "Next show planned for January 2027. Tue to Fri noon to 6 p.m., Sat 11 a.m. to 5 p.m.",
+        "ko": "다음 전시는 2027년 1월 예정. 화~금 낮 12시~오후 6시, 토 오전 11시~오후 5시."
       }
     },
     {
@@ -2300,6 +2300,19 @@
       },
       "start": "2026-11-27",
       "end": "2027-04-18"
+    },
+    {
+      "id": "doqseoul-venue",
+      "region": "hannam",
+      "type": "gallery",
+      "venue": {
+        "en": "DOQ SEOUL (62 Hoenamu-ro 41-gil, Yongsan-gu)",
+        "ko": "도큐서울(회나무로41길 62)"
+      },
+      "lat": 37.538,
+      "lng": 126.997,
+      "url": "https://www.ppscorp.kr/pps",
+      "between": true
     }
   ]
 }
