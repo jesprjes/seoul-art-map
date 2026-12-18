@@ -161,9 +161,7 @@ footer p { margin: 0; max-width: 80ch; }
 .wishbtn { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; font-weight: 600; }
 .wishbtn:hover { border-color: var(--ink); }
 .wishbtn[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-.mk[data-k="w"][aria-pressed="true"] { background: var(--card); color: #e0457b; border-color: #e0457b; }
-.mk[data-k="w"]:not([aria-pressed="true"]):hover { color: #e0457b; border-color: #e0457b; }
-.wishbtn .hrt { color: #e0457b; }
+.wishbtn .hrt { color: inherit; }
 .qbox { width: min(440px, 100%); border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 8px 16px; font: inherit; font-size: 14px; }
 .qbox:focus { outline: none; border-color: var(--ink); }
 .card .go { margin-top: 8px; font-size: 13px; }
@@ -216,7 +214,6 @@ html[lang="ko"] .brand h1 { font-weight: 800; font-size: clamp(40px, 8vw, 84px);
 .meta { gap: 10px; }
 .stamp { order: 5; width: 100%; font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; }
 html[lang="ko"] .stamp { text-transform: none; letter-spacing: 0; }
-.wishbtn .hrt { color: var(--ink); }
 .summary { gap: 0; padding: 0 24px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); }
 .summary button.sum { box-sizing: border-box; flex: 1 1 25%; min-width: 0; display: block; padding: 16px 12px 14px 0; border-bottom: 0; border-top: 4px solid transparent; margin-top: -1px; position: relative; }
 .summary button.sum b { display: block; font-size: clamp(34px, 6vw, 60px); font-weight: 700; line-height: 1; letter-spacing: -0.05em; }
