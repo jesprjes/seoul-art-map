@@ -621,7 +621,7 @@ html[lang="ko"] .opt-h { text-transform: none; letter-spacing: 0; }
     if (state.route) { var rr = routeById(state.route); state.region = rr && rr.region ? rr.region : "all"; state.status = "all"; state.type = "all"; state.mark = "all"; state.q = ""; var qi = document.getElementById("q"); if (qi) qi.value = ""; }
     render();
     zoomTo(state.route ? routeBounds(routeById(state.route)) : boundsFor("all"), true);
-    if (state.route) { var l = document.getElementById("list"); if (l && l.scrollIntoView && window.innerWidth < 900) l.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    if (state.route) { var mp = document.getElementById("map"); if (mp && mp.scrollIntoView) { var br = mp.getBoundingClientRect(); if (br.top < 0 || br.bottom > window.innerHeight) mp.scrollIntoView({ behavior: "smooth", block: "center" }); } }
   }
   function activeRoute() {
     if (state.route) return routeById(state.route);
