@@ -250,6 +250,8 @@ html[lang="ko"] .summary button.sum span { text-transform: none; letter-spacing:
 html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align: 1px; }
 @keyframes livepulse { 0%, 100% { box-shadow: 0 0 0 1px var(--ink), 0 0 0 0 rgba(244,255,26,0.9); } 50% { box-shadow: 0 0 0 1px var(--ink), 0 0 0 6px rgba(244,255,26,0); } }
 @media (max-width: 860px) {
+  .brand h1 { font-size: clamp(34px, 9vw, 52px); }
+  html[lang="ko"] .brand h1 { font-size: clamp(30px, 7.5vw, 44px); }
   header.top { padding: 28px 16px 20px; }
   .summary { padding: 0 16px; }
   .summary button.sum { flex: 1 1 50%; }
@@ -340,6 +342,22 @@ html[lang="ko"] .opt-h { text-transform: none; letter-spacing: 0; }
 .dd-panel { background: rgba(255,255,255,0.72); -webkit-backdrop-filter: blur(28px) saturate(180%); backdrop-filter: blur(28px) saturate(180%); border: 1px solid rgba(255,255,255,0.9); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .map { border-color: rgba(255,255,255,0.08); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 10px 30px rgba(0,0,0,0.35); background: var(--paper); } :root:not([data-theme="light"]) .map .muni { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.08); } :root:not([data-theme="light"]) .map .muni.seoul { fill: rgba(255,255,255,0.09); } :root:not([data-theme="light"]) .tip, :root:not([data-theme="light"]) .dd-btn, :root:not([data-theme="light"]) .dd-panel { background: rgba(40,42,48,0.62); color: var(--ink); border-color: rgba(255,255,255,0.1); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08); } }
 :root[data-theme="dark"] .map { border-color: rgba(255,255,255,0.08); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 10px 30px rgba(0,0,0,0.35); background: var(--paper); } :root[data-theme="dark"] .map .muni { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.08); } :root[data-theme="dark"] .map .muni.seoul { fill: rgba(255,255,255,0.09); } :root[data-theme="dark"] .tip, :root[data-theme="dark"] .dd-btn, :root[data-theme="dark"] .dd-panel { background: rgba(40,42,48,0.62); color: var(--ink); border-color: rgba(255,255,255,0.1); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08); }
+
+/* desktop header: compact two-column top so the map shows on the first screen */
+@media (min-width: 861px) {
+  header.top { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 40px; row-gap: 0; align-items: start; padding: 22px 24px 18px; }
+  header.top .brand, header.top .titlerow { display: contents; }
+  .brand h1 { grid-column: 1; grid-row: 1 / span 3; font-size: clamp(30px, 3vw, 42px); line-height: 1; letter-spacing: -0.045em; max-width: none; white-space: nowrap; align-self: start; }
+  html[lang="ko"] .brand h1 { font-size: clamp(26px, 2.6vw, 36px); letter-spacing: -0.04em; line-height: 1.1; }
+  .brand p#h-sub { grid-column: 2; grid-row: 1; margin-top: 4px; font-size: 15px; line-height: 1.5; max-width: 40em; }
+  .brand .by { grid-column: 2; grid-row: 2; margin-top: 4px; }
+  header.top .meta { grid-column: 2; grid-row: 3; margin-top: 12px; }
+  .lang { grid-column: 3; grid-row: 1; margin-top: 0; justify-self: end; }
+  .stamp { order: 0; width: auto; }
+  .summary button.sum { padding: 10px 12px 10px 0; }
+  .summary button.sum b { font-size: clamp(28px, 2.8vw, 40px); }
+  .summary button.sum span { margin-top: 5px; }
+}
 </style>
 </head>
 <body>
