@@ -2094,23 +2094,6 @@
    }
   },
   {
-   "id": "sangheeut-venue",
-   "region": "hannam",
-   "type": "gallery",
-   "venue": {
-    "en": "sangheeut, 30 Sinheung-ro (Haebangchon)",
-    "ko": "상히읗(신흥로 30, 해방촌)"
-   },
-   "lat": 37.5418,
-   "lng": 126.9893,
-   "url": "https://sangheeut.net",
-   "between": true,
-   "note": {
-    "en": "Last show: Organic Recipes (Oct. 16 – Nov. 21, 2026). Next show to be announced. Tue–Sat 11 a.m.–6 p.m., closed on public holidays.",
-    "ko": "직전 전시: <Organic Recipes>(2026.10.16–11.21). 다음 전시 발표 예정. 화–토 11:00–18:00, 공휴일 휴무"
-   }
-  },
-  {
    "id": "twr-venue",
    "region": "hannam",
    "type": "gallery",
@@ -2301,44 +2284,6 @@
    "end": "2027-03-01"
   },
   {
-   "id": "gs-hannam-venue",
-   "region": "hannam",
-   "type": "gallery",
-   "venue": {
-    "en": "Groundseesaw Hannam (B1 Nine One Hannam, 91 Hannam-daero)",
-    "ko": "그라운드시소 한남(한남대로 91 나인원 한남 지하)"
-   },
-   "lat": 37.5345,
-   "lng": 127.0078,
-   "url": "https://groundseesaw.co.kr",
-   "between": true,
-   "flag": {
-    "en": "Last show: Seongryul, Summer-Like Us (from Apr. 30, 2026). Sources give different end dates (Sept. 27 and Nov. 22); the next show is not confirmed.",
-    "ko": "직전 전시: 성률 기획전 <여름을 닮은 우리>(2026.4.30–). 종료일이 자료마다 다름(9.27, 11.22). 다음 전시 미확인"
-   },
-   "note": {
-    "en": "Daily 10 a.m.–7 p.m. (last admission 6 p.m.).",
-    "ko": "매일 10:00–19:00(입장 마감 18:00)"
-   }
-  },
-  {
-   "id": "gs-east-venue",
-   "region": "seongsu",
-   "type": "gallery",
-   "venue": {
-    "en": "Groundseesaw East (2F East Pole, 402 Achasan-ro, Gwangjin-gu)",
-    "ko": "그라운드시소 이스트(광진구 아차산로 402 이스트폴 2층)"
-   },
-   "lat": 37.5373,
-   "lng": 127.0866,
-   "url": "https://groundseesaw.co.kr",
-   "between": true,
-   "note": {
-    "en": "Last shows: Jo Eun, Today's Garden, and Lee Kihoon, Tomorrow's Paradise (July 17 – Nov. 29, 2026). Daily 10 a.m.–7 p.m.",
-    "ko": "직전 전시: 조은 원화전 <오늘의 정원>, 이기훈 원화전 <내일의 낙원>(2026.7.17–11.29). 매일 10:00–19:00"
-   }
-  },
-  {
    "id": "coreana-venue",
    "region": "gangnam",
    "type": "museum",
@@ -2409,6 +2354,157 @@
     "en": "Last show: Tony Just, Lines Touching (Nov. 17 to Dec. 12, 2026). Tue to Fri noon to 6 p.m., Sat 11 a.m. to 5 p.m.",
     "ko": "직전 전시: 토니 저스트, Lines Touching (2026.11.17~12.12). 화~금 낮 12시~오후 6시, 토 오전 11시~오후 5시."
    }
+  },
+  {
+   "id": "gladstone-katz",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Gladstone Seoul (Hannam)",
+    "ko": "글래드스톤 서울(한남)"
+   },
+   "lat": 37.5385,
+   "lng": 126.9975,
+   "url": "https://www.gladstonegallery.com",
+   "title": {
+    "en": "Alex Katz",
+    "ko": "알렉스 카츠"
+   },
+   "artists": {
+    "en": "Alex Katz",
+    "ko": "알렉스 카츠"
+   },
+   "start": "2027-01-21",
+   "end": "2027-03-06",
+   "flag": {
+    "en": "Title not yet announced; the gallery lists the artist name only.",
+    "ko": "전시 제목 미공개(작가명만 공지)"
+   }
+  },
+  {
+   "id": "lehmann-binion",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Lehmann Maupin Seoul",
+    "ko": "리만머핀 서울"
+   },
+   "lat": 37.5347,
+   "lng": 127.0005,
+   "url": "https://www.lehmannmaupin.com",
+   "title": {
+    "en": "McArthur Binion",
+    "ko": "맥아더 비니언"
+   },
+   "artists": {
+    "en": "McArthur Binion",
+    "ko": "맥아더 비니언"
+   },
+   "start": "2027-01-14",
+   "end": "2027-03-06",
+   "flag": {
+    "en": "Title not yet announced; the gallery lists the artist name only.",
+    "ko": "전시 제목 미공개(작가명만 공지)"
+   }
+  },
+  {
+   "id": "sangheeut-tree",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "sangheeut, 30 Sinheung-ro (Haebangchon)",
+    "ko": "상히읗(신흥로 30, 해방촌)"
+   },
+   "lat": 37.5418,
+   "lng": 126.9893,
+   "url": "https://sangheeut.net",
+   "title": {
+    "en": "Tree",
+    "ko": "Tree"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "그룹전"
+   },
+   "start": "2026-12-11",
+   "end": "2027-01-02",
+   "flag": {
+    "en": "Participating artists not listed on the gallery site. Tue–Sat 11 a.m.–6 p.m., closed on public holidays.",
+    "ko": "참여 작가 미공개. 화–토 11:00–18:00, 공휴일 휴무"
+   }
+  },
+  {
+   "id": "gs-hannam-erem",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Groundseesaw Hannam (B1 Nine One Hannam, 91 Hannam-daero)",
+    "ko": "그라운드시소 한남(한남대로 91 나인원 한남 지하)"
+   },
+   "lat": 37.5345,
+   "lng": 127.0078,
+   "url": "https://groundseesaw.co.kr",
+   "title": {
+    "en": "Tibo Erem: A Magical Day",
+    "ko": "티보 에렘: 어느 마법 같은 하루"
+   },
+   "unofficialEn": true,
+   "artists": {
+    "en": "Tibo Erem",
+    "ko": "티보 에렘"
+   },
+   "start": "2026-12-11",
+   "end": "2027-05-16",
+   "flag": {
+    "en": "English spelling of the artist's name is not confirmed on the gallery site. Daily 10 a.m.–7 p.m. (last admission 6 p.m.).",
+    "ko": "작가명 영문 표기 미확인. 매일 10:00–19:00(입장 마감 18:00)"
+   }
+  },
+  {
+   "id": "gs-east-bluelock",
+   "region": "seongsu",
+   "type": "gallery",
+   "venue": {
+    "en": "Groundseesaw East (2F East Pole, 402 Achasan-ro, Gwangjin-gu)",
+    "ko": "그라운드시소 이스트(광진구 아차산로 402 이스트폴 2층)"
+   },
+   "lat": 37.5373,
+   "lng": 127.0866,
+   "url": "https://groundseesaw.co.kr",
+   "title": {
+    "en": "Blue Lock EGOIST EXHIBITION the animation Seoul",
+    "ko": "블루 록 EGOIST EXHIBITION the animation Seoul"
+   },
+   "unofficialEn": true,
+   "artists": {
+    "en": "Blue Lock (animation)",
+    "ko": "블루 록(애니메이션)"
+   },
+   "start": "2026-12-18",
+   "end": "2027-03-17"
+  },
+  {
+   "id": "gs-east-lookback",
+   "region": "seongsu",
+   "type": "gallery",
+   "venue": {
+    "en": "Groundseesaw East (2F East Pole, 402 Achasan-ro, Gwangjin-gu)",
+    "ko": "그라운드시소 이스트(광진구 아차산로 402 이스트폴 2층)"
+   },
+   "lat": 37.5373,
+   "lng": 127.0866,
+   "url": "https://groundseesaw.co.kr",
+   "title": {
+    "en": "Look Back Exhibition: Kiyotaka Oshiyama, Emotion of Lines",
+    "ko": "극장 애니메이션 룩백전: 오시야마 키요타카 선의 감정"
+   },
+   "unofficialEn": true,
+   "artists": {
+    "en": "Kiyotaka Oshiyama",
+    "ko": "오시야마 키요타카"
+   },
+   "start": "2026-12-18",
+   "end": "2027-03-17"
   }
  ]
 }
