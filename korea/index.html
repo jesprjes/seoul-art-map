@@ -1,4 +1,5 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}footer .by { margin-top: 10px; font-size: 11px; opacity: .6; }
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}footer #contact a { color: inherit; }
+footer .by { margin-top: 10px; font-size: 11px; opacity: .6; }
 footer .by a { color: inherit; text-decoration: none; }
 footer .by a:hover { text-decoration: underline; }
 </style></head><body>
@@ -291,6 +292,7 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
 <footer>
   <p id="foot1"></p>
   <p id="foot2"></p>
+  <p id="contact"></p>
   <p id="by" class="by">Provided by <a href="https://jes-pr.com/?utm_source=seoulartonview&amp;utm_medium=referral&amp;utm_campaign=korea_map&amp;utm_content=footer" target="_blank" rel="noopener">JESPR (제스퍼)</a>, a global art PR agency</p>
 </footer>
 <script>
@@ -312,7 +314,7 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
       hint: "Tap a dot to see what's on at that museum. Tap a region to zoom. Pins are approximate.",
       mapsrc: "Boundaries: Statistics Korea via southkorea-maps",
       none: "No exhibitions match these filters.",
-      sr_ph: "Search exhibition, artist or venue", dir: "Directions", by: "Provided by <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=korea_map&utm_content=footer\" target=\"_blank\" rel=\"noopener\">JESPR (제스퍼)</a>, a global art PR agency", mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", mk_note: "Saved and seen marks stay in this browser only.",
+      sr_ph: "Search exhibition, artist or venue", dir: "Directions", contact: "To add or update an exhibition, contact <a href=\"mailto:info@jes-pr.com\">info@jes-pr.com</a>", by: "Provided by <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=korea_map&utm_content=footer\" target=\"_blank\" rel=\"noopener\">JESPR (제스퍼)</a>, a global art PR agency", mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", mk_note: "Saved and seen marks stay in this browser only.",
       foot1: "Compiled from museum websites, the national culture portal and published listings. Dates and titles can change; confirm with the venue before visiting or publishing.",
       foot2: "",
       website: "Website",
@@ -334,7 +336,7 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
       hint: "점을 누르면 해당 미술관의 전시를, 지역을 누르면 지도가 확대됩니다. 핀 위치는 대략적입니다.",
       mapsrc: "경계: 통계청(southkorea-maps)",
       none: "조건에 맞는 전시가 없습니다.",
-      sr_ph: "전시, 작가, 공간 검색", dir: "길찾기", by: "제공: <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=korea_map&utm_content=footer\" target=\"_blank\" rel=\"noopener\">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시", mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤어요", b_seen_done: "봤음", mk_note: "찜과 봤음 표시는 이 브라우저에만 저장됩니다.",
+      sr_ph: "전시, 작가, 공간 검색", dir: "길찾기", contact: "전시 등록·정보 수정 문의: <a href=\"mailto:info@jes-pr.com\">info@jes-pr.com</a>", by: "제공: <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=korea_map&utm_content=footer\" target=\"_blank\" rel=\"noopener\">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시", mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤어요", b_seen_done: "봤음", mk_note: "찜과 봤음 표시는 이 브라우저에만 저장됩니다.",
       foot1: "각 공간 공식 사이트와 공개된 전시 정보를 바탕으로 정리했습니다. 일정과 제목은 바뀔 수 있으니 방문이나 보도 전 해당 공간에 확인하시기 바랍니다.",
       foot2: "",
       website: "웹사이트",
@@ -668,6 +670,7 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
     document.getElementById("mapsrc").textContent = t.mapsrc;
     document.getElementById("foot1").textContent = t.foot1;
     document.getElementById("by").innerHTML = t.by;
+    document.getElementById("contact").innerHTML = t.contact;
     document.getElementById("foot2").textContent = t.foot2 + " " + t.mk_note;
     var qi0 = document.getElementById("q"); if (qi0) qi0.placeholder = t.sr_ph;
     var all = active();
