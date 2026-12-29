@@ -65,15 +65,8 @@ def main():
     desc = ("Seoul art map of current exhibitions at galleries and museums in Hannam, Samcheong, Cheongdam and Seongsu. "
             "Updated weekly by JESPR, a global art PR agency.")
     title = "Seoul Art On View: Art Map of Galleries, Museums & Exhibitions"
-    BY_EN = 'Provided by <a href="https://jes-pr.com/?utm_source=seoulartonview&amp;utm_medium=referral&amp;utm_campaign=seoul_map&amp;utm_content=footer" target="_blank" rel="noopener">JESPR (제스퍼)</a>, a global art PR agency'
-    BY_KO = '제공: <a href="https://jes-pr.com/?utm_source=seoulartonview&amp;utm_medium=referral&amp;utm_campaign=seoul_map&amp;utm_content=footer" target="_blank" rel="noopener">JESPR(제스퍼)</a>, 글로벌 아트 홍보 에이전시'
-    ABOUT_EN = ("Seoul Art On View is a free Seoul art map: a guide to current exhibitions at galleries, museums and nonprofit art spaces in Seoul, with some venues in Gyeonggi. "
-                "It covers the main gallery districts: Samcheong and Bukchon, Hannam and Itaewon, Dosan Park and Cheongdam, Seongsu, and Gangnam, along with museums such as MMCA, SeMA and Leeum. "
-                "Listings are checked every week. For national and city museums elsewhere in Korea, see the Korea Public Museum Map.")
-    ABOUT_KO = ("서울 전시 지도(Seoul Art On View)는 서울 갤러리, 미술관, 비영리 전시 공간의 현재 전시를 정리한 무료 안내 지도입니다. 경기도 일부 공간도 포함합니다. "
-                "삼청·북촌, 한남·이태원, 도산공원·청담, 성수, 강남 등 주요 갤러리 지역과 국립현대미술관, 서울시립미술관, 리움 같은 미술관을 다룹니다. "
-                "매주 업데이트합니다. 서울 밖 전국 국공립 미술관은 전국 국공립 미술관 지도에서 볼 수 있습니다.")
-
+    BY_EN = 'Run by JESPR, a global art PR agency: <a href="https://jes-pr.com/?utm_source=seoulartonview&amp;utm_medium=referral&amp;utm_campaign=seoul_map&amp;utm_content=footer" target="_blank" rel="noopener">jes-pr.com</a>'
+    BY_KO = '운영: 글로벌 아트 홍보 에이전시 JESPR(제스퍼) <a href="https://jes-pr.com/?utm_source=seoulartonview&amp;utm_medium=referral&amp;utm_campaign=seoul_map&amp;utm_content=footer" target="_blank" rel="noopener">jes-pr.com</a>'
     events = []
     for x in shows:
         ev = {"@type": "ExhibitionEvent", "name": x["title"]["en"] or x["title"].get("ko"),
@@ -128,7 +121,7 @@ def main():
         '<meta name="last-modified" content="%s">' % updated,
         '<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"),
     ])
-    out = tpl.replace("<!--SEO_HEAD-->", head).replace("<!--STATIC_LIST-->", static_list).replace("<!--ABOUT-->", e(ABOUT_EN)).replace("<!--BY-->", BY_EN)
+    out = tpl.replace("<!--SEO_HEAD-->", head).replace("<!--STATIC_LIST-->", static_list).replace("<!--BY-->", BY_EN)
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(out)
 
     # Korean page (static Korean title, description and pre-rendered list)
@@ -182,7 +175,7 @@ def main():
         '<script type="application/ld+json">%s</script>' % json.dumps(kld, ensure_ascii=False).replace("</", "<\\/"),
         '<script>window.DEFAULT_LANG="ko";window.DATA_BASE="../";</script>',
     ])
-    kout = tpl.replace('<html lang="en">', '<html lang="ko">', 1).replace("<!--SEO_HEAD-->", khead).replace("<!--STATIC_LIST-->", "\n".join(kparts)).replace("<!--ABOUT-->", e(ABOUT_KO)).replace("<!--BY-->", BY_KO)
+    kout = tpl.replace('<html lang="en">', '<html lang="ko">', 1).replace("<!--SEO_HEAD-->", khead).replace("<!--STATIC_LIST-->", "\n".join(kparts)).replace("<!--BY-->", BY_KO)
     kout = kout.replace('<h1 id="h-title">Seoul Art On View</h1>', '<h1 id="h-title">서울 전시 지도</h1>', 1)
     kout = re.sub(r'(<p id="h-sub">).*?(</p>)', r'\g<1>서울·경기 갤러리, 미술관, 비영리 공간의 전시를 권역별로 정리했습니다. 매주 업데이트합니다.\g<2>', kout, count=1)
     os.makedirs(os.path.join(ROOT, "ko"), exist_ok=True)
