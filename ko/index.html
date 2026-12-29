@@ -844,7 +844,7 @@ footer .by a:hover { text-decoration: underline; }
 
   function pillText(e) {
     var t = T[state.lang], tdy = today();
-    if (e._st === "between") return t.st_between;
+    if (e._st === "between") return e.status ? e.status[state.lang] : t.st_between;
     if (e._st === "soon") return t.opensIn(dayDiff(tdy, D(e.start)));
     if (e._st === "closing") return t.days(dayDiff(tdy, D(e.end)));
     if (e._st === "new") return t.st_new;
@@ -920,7 +920,7 @@ footer .by a:hover { text-decoration: underline; }
         if (e.url) venue = '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + venue + "</a>";
         a.innerHTML =
           '<div class="top"><span class="venue">' + (ri >= 0 ? '<span class="rn">' + (ri + 1) + "</span>" : "") + venue + ' <span class="type">· ' + t[e.type] + '</span></span><span class="pills">' + (e._st !== "between" && e._st !== "soon" && shutToday(e) ? '<span class="pill s-shut">' + esc(t.shut) + "</span>" : "") + '<span class="pill s-' + e._st + '">' + esc(pillText(e)) + "</span></span></div>" +
-          (e._st === "between" ? "<h3>" + esc(t.betweenTitle) + "</h3>" + (e.note ? '<div class="note">' + esc(e.note[L]) + "</div>" : "") :
+          (e._st === "between" ? "<h3>" + esc(e.headline ? e.headline[L] : t.betweenTitle) + "</h3>" + (e.note ? '<div class="note">' + esc(e.note[L]) + "</div>" : "") :
           "<h3>" + titleHTML(e) + "</h3>" +
           '<div class="artists">' + esc(e.artists[L]) + "</div>" +
           (e.blurb && e.blurb[L] ? '<div class="blurb">' + esc(e.blurb[L]) + "</div>" : "") +
