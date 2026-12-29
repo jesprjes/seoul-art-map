@@ -192,6 +192,10 @@ footer p { margin: 0; max-width: 80ch; }
 .scale span { position: absolute; left: 0; bottom: 9px; font-size: 11px; color: var(--ink); white-space: nowrap; background: rgba(255,255,255,0.8); padding: 0 3px; }
 .map .legl { fill: var(--ink); stroke: #fff; paint-order: stroke; text-anchor: middle; font-weight: 600; pointer-events: none; }
 .card .leg { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+.rp-l { list-style: none; margin: 14px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line); display: grid; gap: 8px; font-size: 14px; }
+.rp-l li { display: flex; align-items: baseline; gap: 8px; }
+.rp-v { flex: 1; min-width: 0; }
+.rp-d { color: var(--muted); font-size: 13px; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .routepanel { border: 1px solid var(--line); background: var(--card); border-radius: 8px; padding: 14px 16px; margin: 0 0 18px; }
 .rp-t { font-size: 17px; font-weight: 700; }
 .rp-s { font-size: 13.5px; color: var(--muted); margin: 4px 0 10px; }
@@ -847,15 +851,6 @@ html[lang="ko"] .opt-h { text-transform: none; letter-spacing: 0; }
     var L = state.lang, t = T[L];
     var el = document.getElementById("list");
     el.innerHTML = "";
-    if (!shown.length) {
-      el.innerHTML = '<p class="empty">' + t.none + '</p><p><button type="button" class="rbtn" id="clr-f">' + t.clr + "</button></p>";
-      document.getElementById("clr-f").onclick = function () {
-        state.route = null; state.region = "all"; state.status = "all"; state.type = "all"; state.mark = "all"; state.q = ""; state.venue = null;
-        var qi = document.getElementById("q"); if (qi) qi.value = "";
-        render(); zoomTo(boundsFor("all"), true);
-      };
-      return;
-    }
     (function () {
       var cur = null; for (var k = 0; k < ROUTES.length; k++) if (state.region !== "all" && ROUTES[k].region === state.region) cur = ROUTES[k];
       var RP = activeRoute(), sv = !!myRoute(null);
@@ -870,10 +865,24 @@ html[lang="ko"] .opt-h { text-transform: none; letter-spacing: 0; }
       } else h += '<div class="rp-s">' + esc(t.rt_need) + '</div><div class="rp-b">';
       h += '<button type="button" class="rbtn" id="rp-saved" aria-pressed="' + (state.mark === "wish") + '">' + (state.mark === "wish" ? "\u2665 " : "\u2661 ") + esc(t.rt_saved) + "</button>";
       if (cur && state.mark !== "wish") h += '<button type="button" class="rbtn" id="rp-only" aria-pressed="' + !!state.route + '">' + esc(t.rt_only) + "</button>";
-      pn.innerHTML = h + "</div>"; el.appendChild(pn);
+      h += "</div>";
+      if (RP) h += '<ol class="rp-l">' + RP.stops.map(function (s3, i3) {
+        var nx = RP.stops[i3 + 1];
+        return '<li><span class="rn">' + (i3 + 1) + '</span><span class="rp-v">' + esc(s3.venue[L].replace(/\s*\(.*\)$/, "").replace(/,.*$/, "")) + "</span>" + (nx ? '<span class="rp-d">\u2193 ' + leg(s3, nx).m + " m</span>" : "") + "</li>";
+      }).join("") + "</ol>";
+      pn.innerHTML = h; el.appendChild(pn);
       pn.querySelector("#rp-saved").onclick = function () { state.mark = state.mark === "wish" ? "all" : "wish"; state.route = null; state.venue = null; render(); var ar = activeRoute(); zoomTo(ar ? routeBounds(ar) : boundsFor(state.region), true); };
       var ob = pn.querySelector("#rp-only"); if (ob) ob.onclick = function () { setRoute(cur.id); };
     })();
+    if (!shown.length) {
+      var em = document.createElement("div"); em.innerHTML = '<p class="empty">' + t.none + '</p><p><button type="button" class="rbtn" id="clr-f">' + t.clr + "</button></p>"; el.appendChild(em);
+      document.getElementById("clr-f").onclick = function () {
+        state.route = null; state.region = "all"; state.status = "all"; state.type = "all"; state.mark = "all"; state.q = ""; state.venue = null;
+        var qi = document.getElementById("q"); if (qi) qi.value = "";
+        render(); zoomTo(boundsFor("all"), true);
+      };
+      return;
+    }
     var order = { closing: 0, new: 1, on: 2, soon: 3, between: 4 };
     var FT = state.route ? routeById(state.route) : null, RT = activeRoute(), legSeen = {};
     var groups = FT ? [{ id: "route", area: "route", en: RT.title.en, ko: RT.title.ko }] : DATA.regions;
@@ -973,10 +982,12 @@ html[lang="ko"] .opt-h { text-transform: none; letter-spacing: 0; }
       if (id === "seoul" || id === "gyeonggi") return r.area === id;
       return e.region === id;
     }).filter(function (e) { return e.lat != null; }).map(function (e) { return proj(e.lng, e.lat); });
+    ROUTES.forEach(function (rt) { if (rt.region === id) rt.stops.forEach(function (st) { pts.push(proj(st.lng, st.lat)); }); });
     if (!pts.length) return { x: 0, y: 0, w: MAP.w, h: MAP.h };
     var x0 = Math.min.apply(null, pts.map(function (p) { return p[0]; })), x1 = Math.max.apply(null, pts.map(function (p) { return p[0]; }));
     var y0 = Math.min.apply(null, pts.map(function (p) { return p[1]; })), y1 = Math.max.apply(null, pts.map(function (p) { return p[1]; }));
-    var w = Math.max(x1 - x0, 40), h = Math.max(y1 - y0, 40), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+    var mn = id === "all" || id === "seoul" || id === "gyeonggi" ? 40 : 12;
+    var w = Math.max(x1 - x0, mn), h = Math.max(y1 - y0, mn), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
     var host = document.getElementById("map").getBoundingClientRect();
     var ar = host.width / Math.max(host.height, 1) || 1;
     w *= 1.35; h *= 1.35;
@@ -1024,11 +1035,32 @@ html[lang="ko"] .opt-h { text-transform: none; letter-spacing: 0; }
       RA.line = mk("path", { d: pd, "class": "rline", "stroke-width": 2 * upp });
       gDots.appendChild(RA.band); gDots.appendChild(RA.line);
       RA.len = RA.line.getTotalLength ? RA.line.getTotalLength() : 0;
+      // Distance labels sit beside the line; each one takes the first spot clear of the pins and the other labels.
+      var boxes = pts.map(function (q) { return [q[0] - 11 * upp, q[1] - 11 * upp, q[0] + 11 * upp, q[1] + 11 * upp]; });
+      shownCache.forEach(function (e) { if (e.lat == null || routeIdx(e, RT) >= 0) return; var q = proj(e.lng, e.lat); boxes.push([q[0] - 8 * upp, q[1] - 8 * upp, q[0] + 8 * upp, q[1] + 8 * upp]); });
       RT.stops.slice(0, -1).forEach(function (st, i) {
-        var q1 = pts[i], q2 = pts[i + 1], lg = leg(st, RT.stops[i + 1]);
-        if (Math.hypot(q2[0] - q1[0], q2[1] - q1[1]) / upp < 64) return;
-        var lt = mk("text", { x: (q1[0] + q2[0]) / 2, y: (q1[1] + q2[1]) / 2 - 5 * upp, "class": "legl", "font-size": 11 * upp, "stroke-width": 3 * upp });
-        lt.textContent = lg.m + " m"; gDots.appendChild(lt); RA.legs.push([lt, RA.frac[i + 1]]);
+        var q1 = pts[i], q2 = pts[i + 1], txt = leg(st, RT.stops[i + 1]).m + " m";
+        var dx = q2[0] - q1[0], dy = q2[1] - q1[1], len = Math.hypot(dx, dy) || 1, nx = -dy / len, ny = dx / len;
+        var hw = (txt.length * 6.2 / 2 + 2) * upp, hh = 7 * upp, mx = (q1[0] + q2[0]) / 2, my = (q1[1] + q2[1]) / 2, best = null, bestHit = 1e9, bestScore = 1e15;
+        (state.route ? [0, 8, 16, 26, 38] : [0, 6, 12]).forEach(function (ex) {
+          [1, -1].forEach(function (sd) {
+            if (bestScore === 0) return;
+            var off = Math.abs(nx) * hw + Math.abs(ny) * hh + (6 + ex) * upp, x = mx + nx * off * sd, y = my + ny * off * sd;
+            var bx = [x - hw, y - hh, x + hw, y + hh], hit = 0;
+            boxes.forEach(function (o) { hit += Math.max(0, Math.min(bx[2], o[2]) - Math.max(bx[0], o[0])) * Math.max(0, Math.min(bx[3], o[3]) - Math.max(bx[1], o[1])); });
+            var ln = 0; // also keep off the route line itself
+            for (var li = 0; li < pts.length - 1; li++) for (var lt2 = 0; lt2 <= 1; lt2 += 0.05) { var lx = pts[li][0] + (pts[li + 1][0] - pts[li][0]) * lt2, ly = pts[li][1] + (pts[li + 1][1] - pts[li][1]) * lt2; if (lx > bx[0] && lx < bx[2] && ly > bx[1] && ly < bx[3]) ln++; }
+            // a label nearer to another leg than to its own would be misread
+            var dOwn = 0, dMin = 1e9;
+            for (var si = 0; si < pts.length - 1; si++) { var ax = pts[si][0], ay = pts[si][1], ux = pts[si + 1][0] - ax, uy = pts[si + 1][1] - ay, tt = Math.max(0, Math.min(1, ((x - ax) * ux + (y - ay) * uy) / ((ux * ux + uy * uy) || 1))), ds = Math.hypot(x - ax - ux * tt, y - ay - uy * tt); if (si === i) dOwn = ds; else dMin = Math.min(dMin, ds); }
+            if (dMin < dOwn) ln += 50;
+            if (hit * 1e6 + ln < bestScore) { bestScore = hit * 1e6 + ln; bestHit = hit; best = { x: x, y: y, b: bx }; }
+          });
+        });
+        if (bestHit > 0 && !state.route) return; // crowded area view: the list below the map carries the distance
+        boxes.push(best.b);
+        var lt = mk("text", { x: best.x, y: best.y + 4 * upp, "class": "legl", "font-size": 11 * upp, "stroke-width": 3 * upp });
+        lt.textContent = txt; gDots.appendChild(lt); RA.legs.push([lt, RA.frac[i + 1]]);
       });
       RA.mover = mk("circle", { r: 4.5 * upp, "class": "rmove", "stroke-width": 3 * upp });
     } else RA.id = null;

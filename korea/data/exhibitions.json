@@ -106,7 +106,7 @@
         "en": "Do Ho Suh",
         "ko": "서도호"
       },
-      "start": "2026-08-28",
+      "start": "2026-08-27",
       "end": "2027-02-09"
     },
     {
@@ -128,8 +128,8 @@
         "en": "Korean graphic design since the 1970s",
         "ko": "1970년대 이후 한국 그래픽 디자인"
       },
-      "start": "2026-11-20",
-      "end": "2027-04-04",
+      "start": "2026-11-27",
+      "end": "2027-04-11",
       "unofficialEn": true
     },
     {
@@ -168,7 +168,7 @@
       "url": "https://www.mmca.go.kr",
       "title": {
         "en": "Strangers in Paris",
-        "ko": "파리의 이방인"
+        "ko": "파리(巴里)의 이방인"
       },
       "artists": {
         "en": "Korean artists in Paris, 1920s–1970s",
@@ -222,11 +222,7 @@
       },
       "start": "2026-11-27",
       "end": "2027-04-18",
-      "unofficialEn": true,
-      "flag": {
-        "en": "Ticketed. English title is a working translation; the Korea Herald uses a different title.",
-        "ko": "유료 전시입니다. 영문명은 가제이며 코리아헤럴드는 다른 제목을 씁니다."
-      }
+      "unofficialEn": true
     },
     {
       "id": "acc-miraesang",
@@ -340,11 +336,7 @@
       },
       "start": "2026-06-25",
       "end": "2027-04-11",
-      "unofficialEn": true,
-      "flag": {
-        "en": "Start year inferred from a city news article that says only 'last June'.",
-        "ko": "서울시 기사에 '지난 6월'로만 나와 시작 연도는 추정입니다."
-      }
+      "unofficialEn": true
     },
     {
       "id": "sema-namseoul",
