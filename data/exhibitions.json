@@ -818,7 +818,7 @@
       },
       "lat": 37.433,
       "lng": 126.99,
-      "url": null,
+      "url": "https://www.kandlmuseum.com/en/exhibitions/",
       "title": {
         "en": "Wifredo Lam: A New New World",
         "ko": "위프레도 람: 새로운 신세계"
@@ -827,8 +827,8 @@
         "en": "Wifredo Lam",
         "ko": "위프레도 람"
       },
-      "start": null,
-      "end": "2026-12-27"
+      "start": "2026-08-30",
+      "end": "2027-01-31"
     },
     {
       "id": "hoam-artspectrum",
