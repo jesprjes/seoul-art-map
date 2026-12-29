@@ -1030,7 +1030,7 @@ html[lang="ko"] .opt-h { text-transform: none; letter-spacing: 0; }
     var shown = all.filter(function (e) { return matchRegion(e) && matchStatus(e) && matchType(e) && matchMark(e); });
     shownCache = shown;
     renderFilters(all);
-    renderSummary(all, shown);
+    renderSummary(all.filter(function (e) { return matchRegion(e) && matchType(e) && matchMark(e); }), shown);
     renderList(shown);
     drawDots();
   }
