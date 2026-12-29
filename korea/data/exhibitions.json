@@ -140,8 +140,8 @@
         "en": "National Museum of Modern and Contemporary Art (MMCA), Gwacheon",
         "ko": "국립현대미술관 과천"
       },
-      "lat": 37.4339,
-      "lng": 127.0094,
+      "lat": 37.4311,
+      "lng": 127.0201,
       "url": "https://www.mmca.go.kr",
       "title": {
         "en": "Oh! Sense Museum",
@@ -199,6 +199,29 @@
       },
       "start": "2026-09-22",
       "end": "2028-12-31",
+      "unofficialEn": true
+    },
+    {
+      "id": "mmca-cheongju-nostalgia",
+      "region": "chungbuk",
+      "type": "national",
+      "venue": {
+        "en": "National Museum of Modern and Contemporary Art (MMCA), Cheongju",
+        "ko": "국립현대미술관 청주"
+      },
+      "lat": 36.648,
+      "lng": 127.488,
+      "url": "https://www.mmca.go.kr",
+      "title": {
+        "en": "Nostalgia of Technology: MMCA New Media Collection",
+        "ko": "기술의 노스탤지어"
+      },
+      "artists": {
+        "en": "23 artists including Nam June Paik, Park Hyunki, Kimsooja, Ian Cheng and Ho Tzu Nyen",
+        "ko": "백남준, 박현기, 김수자, 이안 쳉, 호 추 니엔 등 23명"
+      },
+      "start": "2026-11-06",
+      "end": "2027-03-14",
       "unofficialEn": true
     },
     {
@@ -437,8 +460,8 @@
         "en": "Busan Museum of Art",
         "ko": "부산시립미술관"
       },
-      "lat": 35.1856,
-      "lng": 129.0693,
+      "lat": 35.1668,
+      "lng": 129.137,
       "url": "https://art.busan.go.kr",
       "title": {
         "en": "Future Museology",
@@ -459,8 +482,8 @@
         "en": "Busan Museum of Art",
         "ko": "부산시립미술관"
       },
-      "lat": 35.1856,
-      "lng": 129.0693,
+      "lat": 35.1668,
+      "lng": 129.137,
       "url": "https://art.busan.go.kr",
       "title": {
         "en": "Dear All The Yesterdays",
@@ -471,11 +494,7 @@
         "ko": "재개관 소장자료 특별전, 참여 작가 5인"
       },
       "start": "2026-09-17",
-      "end": "2027-03-14",
-      "flag": {
-        "en": "A culture-portal listing gives Sept. 16 as the start; the city page says Sept. 17.",
-        "ko": "문화포털에는 9월 16일, 부산시 페이지에는 9월 17일 개막으로 나옵니다."
-      }
+      "end": "2027-03-14"
     },
     {
       "id": "moca-busan",
@@ -485,8 +504,8 @@
         "en": "Busan Museum of Contemporary Art",
         "ko": "부산현대미술관"
       },
-      "lat": 35.095,
-      "lng": 128.956,
+      "lat": 35.109,
+      "lng": 128.9427,
       "url": "https://www.busan.go.kr/moca",
       "title": {
         "en": "The Labor of Reading the World",
@@ -507,8 +526,8 @@
         "en": "Daegu Art Museum",
         "ko": "대구미술관"
       },
-      "lat": 35.8355,
-      "lng": 128.6215,
+      "lat": 35.8275,
+      "lng": 128.6745,
       "url": "https://daeguartmuseum.or.kr",
       "title": {
         "en": "Lee Myung-mi: I Can No Longer Say It",
@@ -523,6 +542,29 @@
       "unofficialEn": true
     },
     {
+      "id": "daegu-goya",
+      "region": "daegu",
+      "type": "metro",
+      "venue": {
+        "en": "Daegu Art Museum",
+        "ko": "대구미술관"
+      },
+      "lat": 35.8275,
+      "lng": 128.6745,
+      "url": "https://daeguartmuseum.or.kr",
+      "title": {
+        "en": "Goya's Prints: I Saw It",
+        "ko": "고야의 판화: 나는 그것을 보았다"
+      },
+      "artists": {
+        "en": "Francisco de Goya",
+        "ko": "프란시스코 데 고야"
+      },
+      "start": null,
+      "end": "2027-02-14",
+      "unofficialEn": true
+    },
+    {
       "id": "daegu-portrait",
       "region": "daegu",
       "type": "metro",
@@ -530,24 +572,20 @@
         "en": "Daegu Art Museum",
         "ko": "대구미술관"
       },
-      "lat": 35.8355,
-      "lng": 128.6215,
+      "lat": 35.8275,
+      "lng": 128.6745,
       "url": "https://daeguartmuseum.or.kr",
       "title": {
         "en": "From Picasso to Kiki Smith: Portraits of Modernity",
         "ko": "피카소에서 키키 스미스까지: 모더니티의 초상"
       },
       "artists": {
-        "en": "Works from the Lille Museum of Modern Art collection (about 100)",
-        "ko": "작품 100여 점"
+        "en": "Picasso, Modigliani, Kiki Smith and others; exchange show with LaM, Lille",
+        "ko": "피카소, 모딜리아니, 키키 스미스 등 (프랑스 LaM 미술관 교류전)"
       },
       "start": "2026-11-17",
       "end": "2027-03-14",
-      "unofficialEn": true,
-      "flag": {
-        "en": "Lender not checked.",
-        "ko": "출품 기관은 확인하지 못했습니다."
-      }
+      "unofficialEn": true
     },
     {
       "id": "daegu-thidet",
@@ -557,8 +595,8 @@
         "en": "Daegu Art Museum",
         "ko": "대구미술관"
       },
-      "lat": 35.8355,
-      "lng": 128.6215,
+      "lat": 35.8275,
+      "lng": 128.6745,
       "url": "https://daeguartmuseum.or.kr",
       "title": {
         "en": "Stéphane Thidet: Time Out of Joint",
@@ -573,7 +611,7 @@
       "unofficialEn": true
     },
     {
-      "id": "dma-grass",
+      "id": "dma-line",
       "region": "daejeon",
       "type": "metro",
       "venue": {
@@ -582,12 +620,18 @@
       },
       "lat": 36.3764,
       "lng": 127.388,
-      "url": "https://dmma.daejeon.go.kr",
-      "between": true,
-      "flag": {
-        "en": "Last listed show ended Dec. 20. No new show confirmed.",
-        "ko": "마지막 확인된 전시는 12월 20일 종료. 새 전시는 확인되지 않았습니다."
-      }
+      "url": "https://www.daejeon.go.kr/dma/index.do",
+      "title": {
+        "en": "Line and Color, Memories of a Region",
+        "ko": "선과 색, 지역의 기억"
+      },
+      "artists": {
+        "en": "Daejeon art history project III",
+        "ko": "지역미술조명사업 III"
+      },
+      "start": "2026-10-21",
+      "end": "2027-01-31",
+      "unofficialEn": true
     },
     {
       "id": "ulsan-living",
@@ -632,11 +676,7 @@
         "ko": "줄리안 오피"
       },
       "start": "2026-07-02",
-      "end": "2027-02-21",
-      "flag": {
-        "en": "Culture portal lists the end as Feb. 28, 2027 and Feb. 21 (extended) on the detail page.",
-        "ko": "문화포털 목록은 2027년 2월 28일, 상세 페이지는 2월 21일(연장)입니다."
-      }
+      "end": "2027-02-21"
     },
     {
       "id": "gm-asia",
@@ -646,24 +686,20 @@
         "en": "Gyeonggi Museum of Modern Art",
         "ko": "경기도미술관"
       },
-      "lat": 37.3112,
-      "lng": 126.8365,
+      "lat": 37.3212,
+      "lng": 126.8129,
       "url": "https://gmoma.ggcf.kr",
       "title": {
-        "en": "Asian Contemporary Art",
-        "ko": "아시아 현대미술"
+        "en": "Index Asia",
+        "ko": "사랑노동아시아하기"
       },
       "artists": {
-        "en": "20th anniversary international show",
-        "ko": "개관 20주년 국제전"
+        "en": "14 artists and teams from eight Asian regions",
+        "ko": "아시아 8개 지역 14인(팀)"
       },
       "start": "2026-10-29",
       "end": "2027-02-14",
-      "unofficialEn": true,
-      "flag": {
-        "en": "Title from the museum's 2026 plan; confirm.",
-        "ko": "미술관 2026년 계획 기준 제목입니다. 확인하세요."
-      }
+      "unofficialEn": true
     },
     {
       "id": "gm-connect",
@@ -673,8 +709,8 @@
         "en": "Gyeonggi Museum of Modern Art",
         "ko": "경기도미술관"
       },
-      "lat": 37.3112,
-      "lng": 126.8365,
+      "lat": 37.3212,
+      "lng": 126.8129,
       "url": "https://gmoma.ggcf.kr",
       "title": {
         "en": "GMoMA Connect (participatory project gallery, second phase)",
@@ -686,6 +722,29 @@
       },
       "start": "2026-09-15",
       "end": "2026-12-31",
+      "unofficialEn": true
+    },
+    {
+      "id": "suma-leeyoungil",
+      "region": "gyeonggi",
+      "type": "metro",
+      "venue": {
+        "en": "Suwon Museum of Art",
+        "ko": "수원시립미술관"
+      },
+      "lat": 37.2828,
+      "lng": 127.014,
+      "url": "https://suma.suwon.go.kr/exhi/current_list.do",
+      "title": {
+        "en": "Lee Young-il",
+        "ko": "이영일"
+      },
+      "artists": {
+        "en": "Lee Young-il",
+        "ko": "이영일"
+      },
+      "start": "2026-11-26",
+      "end": "2027-03-07",
       "unofficialEn": true
     },
     {
@@ -709,28 +768,75 @@
       },
       "start": "2026-10-14",
       "end": "2027-02-14",
-      "unofficialEn": true,
-      "flag": {
-        "en": "Ticketed (adults 18,000 won).",
-        "ko": "유료 전시입니다(성인 18,000원)."
-      }
+      "unofficialEn": true
     },
     {
-      "id": "jeonbuk-moa",
+      "id": "jma-ondara",
       "region": "jeonbuk",
       "type": "provincial",
       "venue": {
         "en": "Jeonbuk Museum of Art",
         "ko": "전북도립미술관"
       },
-      "lat": null,
-      "lng": null,
+      "lat": 35.7386,
+      "lng": 127.0966,
       "url": "https://www.jma.go.kr",
-      "between": true,
-      "flag": {
-        "en": "Last listed show ended Nov. 8. Pin location not set.",
-        "ko": "마지막 확인된 전시는 11월 8일 종료. 핀 위치는 지정하지 않았습니다."
-      }
+      "title": {
+        "en": "Art of Participation: Ondara Museum of Art",
+        "ko": "참여의 미술, 온다라미술관"
+      },
+      "artists": {
+        "en": "Jeonbuk art history series II",
+        "ko": "전북미술사 연구시리즈 II"
+      },
+      "start": "2026-10-23",
+      "end": "2027-02-14",
+      "unofficialEn": true
+    },
+    {
+      "id": "jma-water",
+      "region": "jeonbuk",
+      "type": "provincial",
+      "venue": {
+        "en": "Jeonbuk Museum of Art",
+        "ko": "전북도립미술관"
+      },
+      "lat": 35.7386,
+      "lng": 127.0966,
+      "url": "https://www.jma.go.kr",
+      "title": {
+        "en": "Where the Water Was",
+        "ko": "징게 맹갱 외에밋들, 물이 있던 자리"
+      },
+      "artists": {
+        "en": "Group exhibition on Saemangeum",
+        "ko": "새만금 주제 기획전"
+      },
+      "start": "2026-10-23",
+      "end": "2027-02-14",
+      "unofficialEn": true
+    },
+    {
+      "id": "jma-eliasson",
+      "region": "jeonbuk",
+      "type": "provincial",
+      "venue": {
+        "en": "Jeonbuk Museum of Art",
+        "ko": "전북도립미술관"
+      },
+      "lat": 35.7386,
+      "lng": 127.0966,
+      "url": "https://www.jma.go.kr",
+      "title": {
+        "en": "The Unpredictable Orbit",
+        "ko": "예측할 수 없는 궤도"
+      },
+      "artists": {
+        "en": "Olafur Eliasson",
+        "ko": "올라퍼 엘리아슨"
+      },
+      "start": "2026-11-10",
+      "end": "2027-02-14"
     },
     {
       "id": "jeonnam-paik",
@@ -740,8 +846,8 @@
         "en": "Jeonnam Museum of Art",
         "ko": "전남도립미술관"
       },
-      "lat": 34.94,
-      "lng": 127.7,
+      "lat": 34.974,
+      "lng": 127.586,
       "url": "https://www.jeonnam.go.kr/jma",
       "title": {
         "en": "Good Morning Mr. Paik & Jung: The Jung Ki-yong Collection",
@@ -753,48 +859,56 @@
       },
       "start": "2026-04-04",
       "end": "2027-02-28",
-      "unofficialEn": true,
-      "flag": {
-        "en": "Pin location approximate.",
-        "ko": "핀 위치는 대략적입니다."
-      }
+      "unofficialEn": true
     },
     {
-      "id": "gyeongnam-moa",
+      "id": "gam-machine",
       "region": "gyeongnam",
       "type": "provincial",
       "venue": {
         "en": "Gyeongnam Art Museum",
         "ko": "경남도립미술관"
       },
-      "lat": null,
-      "lng": null,
+      "lat": 35.2415,
+      "lng": 128.6925,
       "url": "https://www.gyeongnam.go.kr/gmoa",
-      "between": true,
-      "flag": {
-        "en": "Last listed shows (Song Jeong-in, Jung Yeondu) ended Nov. 1. Pin location not set.",
-        "ko": "마지막 확인된 전시(송정인, 정연두)는 11월 1일 종료. 핀 위치는 지정하지 않았습니다."
-      }
+      "title": {
+        "en": "Machine Human Ghost",
+        "ko": "기계 인간 유령"
+      },
+      "artists": {
+        "en": "Group exhibition",
+        "ko": "단체전"
+      },
+      "start": "2026-11-25",
+      "end": "2027-02-14",
+      "unofficialEn": true
     },
     {
-      "id": "jeju-moa",
+      "id": "jmoa-salon",
       "region": "jeju",
       "type": "provincial",
       "venue": {
         "en": "Jeju Museum of Art",
         "ko": "제주도립미술관"
       },
-      "lat": 33.45,
-      "lng": 126.54,
+      "lat": 33.4525,
+      "lng": 126.4893,
       "url": "https://www.jeju.go.kr/jejuartmuseum",
-      "between": true,
-      "flag": {
-        "en": "Last listed show (Jeju Biennale) ended Nov. 15. Pin location approximate.",
-        "ko": "마지막 확인된 전시(제주비엔날레)는 11월 15일 종료. 핀 위치는 대략적입니다."
-      }
+      "title": {
+        "en": "Salon de Jeju: Why We Gathered",
+        "ko": "살롱 드 제주: 우리는 왜 모였는가"
+      },
+      "artists": {
+        "en": "109 Jeju artists",
+        "ko": "제주 작가 109명"
+      },
+      "start": "2026-12-08",
+      "end": "2027-03-14",
+      "unofficialEn": true
     },
     {
-      "id": "jeju-kim",
+      "id": "jkim-leeungno",
       "region": "jeju",
       "type": "provincial",
       "venue": {
@@ -804,11 +918,17 @@
       "lat": 33.347,
       "lng": 126.264,
       "url": "https://www.jeju.go.kr/kimtschangyeul",
-      "between": true,
-      "flag": {
-        "en": "Last listed show ended Oct. 25. Pin location approximate.",
-        "ko": "마지막 확인된 전시는 10월 25일 종료. 핀 위치는 대략적입니다."
-      }
+      "title": {
+        "en": "Lee Ungno · Kim Tschang-yeul",
+        "ko": "이응노·김창열"
+      },
+      "artists": {
+        "en": "Lee Ungno, Kim Tschang-yeul",
+        "ko": "이응노, 김창열"
+      },
+      "start": "2026-11-10",
+      "end": "2027-03-01",
+      "unofficialEn": true
     },
     {
       "id": "poma-refigure",
@@ -922,6 +1042,29 @@
       },
       "start": "2026-02-24",
       "end": "2027-08-29",
+      "unofficialEn": true
+    },
+    {
+      "id": "gam-meaning",
+      "region": "gyeongnam",
+      "type": "provincial",
+      "venue": {
+        "en": "Gyeongnam Art Museum",
+        "ko": "경남도립미술관"
+      },
+      "lat": 35.2415,
+      "lng": 128.6925,
+      "url": "https://www.gyeongnam.go.kr/gmoa",
+      "title": {
+        "en": "That Is How Meaning Is Made",
+        "ko": "의미는 그렇게 만들어진다"
+      },
+      "artists": {
+        "en": "27 works from the collection",
+        "ko": "소장품 27점"
+      },
+      "start": "2026-11-25",
+      "end": "2027-02-14",
       "unofficialEn": true
     }
   ]

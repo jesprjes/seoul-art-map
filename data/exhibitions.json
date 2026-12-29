@@ -983,7 +983,7 @@
    "url": null,
    "title": {
     "en": "Oh Gwi-won Invitational",
-    "ko": "오귀원 초대전"
+    "ko": "오귀원 초대전: 여기에 있는 것과 저기에 있는 것"
    },
    "artists": {
     "en": "Oh Gwi-won",
@@ -1686,7 +1686,6 @@
    "end": "2027-01-24"
   },
   {
-   "id": "loop-venue",
    "region": "euljiro",
    "type": "nonprofit",
    "venue": {
@@ -1696,11 +1695,18 @@
    "lat": 37.5682,
    "lng": 126.9988,
    "url": "http://altspaceloop.com",
-   "between": true,
-   "note": {
-    "en": "Moved from Hongdae to Euljiro in December 2025. Last show: Minja Gu, Middle Ground: (Im)possible Kitchen (Oct. 16 – Nov. 14, 2026). Tue–Sat 10 a.m.–7 p.m.",
-    "ko": "2025년 12월 홍대에서 을지로로 이전. 직전 전시: 구민자 개인전 <Middle Ground: (불)가능한 식탁>(2026.10.16–11.14). 화–토 10:00–19:00"
-   }
+   "id": "loop-jangjia",
+   "title": {
+    "en": "As If Someone Were Listening",
+    "ko": "누군가 듣고 있기라도 한 것처럼"
+   },
+   "artists": {
+    "en": "Jang Jia",
+    "ko": "장지아"
+   },
+   "start": "2026-12-11",
+   "end": "2027-01-30",
+   "unofficialEn": true
   },
   {
    "id": "ranee-venue",
@@ -1860,7 +1866,7 @@
    }
   },
   {
-   "id": "whistle-venue",
+   "id": "whistle-an",
    "region": "hannam",
    "type": "gallery",
    "venue": {
@@ -1870,11 +1876,16 @@
    "lat": 37.5385,
    "lng": 126.9905,
    "url": "https://whistlewhistle.kr",
-   "between": true,
-   "note": {
-    "en": "Last show: Modes of Emergence (Sept. 1 – Oct. 17, 2026). Tue–Sat 1–7 p.m.",
-    "ko": "직전 전시: <Modes of Emergence>(2026.9.1–10.17). 화–토 13:00–19:00"
-   }
+   "title": {
+    "en": "Hovering",
+    "ko": "Hovering"
+   },
+   "artists": {
+    "en": "Jungju An",
+    "ko": "안정주"
+   },
+   "start": "2026-11-28",
+   "end": "2027-01-16"
   },
   {
    "id": "yunhouse-venue",
@@ -2287,6 +2298,96 @@
    "start": "2026-12-03",
    "end": "2027-02-28",
    "unofficialEn": true
+  },
+  {
+   "id": "hakgojae-leejinyong",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Hakgojae Gallery",
+    "ko": "학고재"
+   },
+   "lat": 37.58,
+   "lng": 126.9811,
+   "url": "https://www.hakgojae.com",
+   "title": {
+    "en": "Moments of Repetition",
+    "ko": "반복의 순간"
+   },
+   "artists": {
+    "en": "Lee Jin-yong",
+    "ko": "이진용"
+   },
+   "start": "2026-12-16",
+   "end": "2027-01-16",
+   "unofficialEn": true
+  },
+  {
+   "id": "kumho-drawing",
+   "region": "samcheong",
+   "type": "museum",
+   "venue": {
+    "en": "Kumho Museum of Art",
+    "ko": "금호미술관"
+   },
+   "lat": 37.5776,
+   "lng": 126.9807,
+   "url": "https://www.kumhomuseum.com",
+   "title": {
+    "en": "Whereabouts of Drawing",
+    "ko": "드로잉의 행방"
+   },
+   "artists": {
+    "en": "Oh Jeseong, Koo Gijeong and others",
+    "ko": "오제성, 구기정 외"
+   },
+   "start": "2026-12-18",
+   "end": "2027-01-31",
+   "unofficialEn": true
+  },
+  {
+   "id": "whitecube-almond",
+   "region": "cheongdam",
+   "type": "gallery",
+   "venue": {
+    "en": "White Cube Seoul",
+    "ko": "화이트 큐브 서울"
+   },
+   "lat": 37.5235,
+   "lng": 127.0362,
+   "url": "https://www.whitecube.com/locations/white-cube-seoul",
+   "title": {
+    "en": "Darren Almond",
+    "ko": "대런 아몬드"
+   },
+   "artists": {
+    "en": "Darren Almond",
+    "ko": "대런 아몬드"
+   },
+   "start": "2027-01-20",
+   "end": "2027-03-06"
+  },
+  {
+   "id": "chapterii-collection",
+   "region": "yeonhui",
+   "type": "gallery",
+   "venue": {
+    "en": "Chapter II, Yeonnam-dong",
+    "ko": "챕터투(연남동)"
+   },
+   "lat": 37.5617,
+   "lng": 126.9236,
+   "url": "https://www.chapterii.org",
+   "title": {
+    "en": "Chapter II Collection Exhibition",
+    "ko": "챕터투 소장품전"
+   },
+   "artists": {
+    "en": "Collection exhibition",
+    "ko": "소장품전"
+   },
+   "start": "2027-01-27",
+   "end": "2027-03-20"
   }
  ]
 }
