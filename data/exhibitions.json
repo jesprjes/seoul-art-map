@@ -1352,7 +1352,7 @@
     "ko": "Larissa Bates, Erin Milez, Carson Monahan, Marcelle Reinecke, Bryan Rogers, Lily Taylor"
    },
    "start": "2026-11-17",
-   "end": "2027-01-09"
+   "end": "2027-01-30"
   },
   {
    "id": "hanmi-kimtaedong",
@@ -1747,7 +1747,7 @@
    }
   },
   {
-   "id": "royal-venue",
+   "id": "royal-kimyunhwan",
    "region": "gangnam",
    "type": "gallery",
    "venue": {
@@ -1757,11 +1757,16 @@
    "lat": 37.5197,
    "lng": 127.0315,
    "url": "https://royallounge.iroyalbath.com/gallery/current_exh",
-   "between": true,
-   "note": {
-    "en": "Last listed show: Lee Jeongmi, Times (Aug. 20 – Oct. 31, 2026).",
-    "ko": "직전 게시 전시: 이정미 개인전 <시간들>(2026.8.20–10.31)"
-   }
+   "title": {
+    "en": "Unintended House",
+    "ko": "Unintended House"
+   },
+   "artists": {
+    "en": "Kim Yunhwan",
+    "ko": "김윤환"
+   },
+   "start": "2026-12-04",
+   "end": "2027-02-13"
   },
   {
    "id": "gallthes-venue",
@@ -1782,14 +1787,14 @@
   },
   {
    "id": "bhak-venue",
-   "region": "gangnam",
+   "region": "hannam",
    "type": "gallery",
    "venue": {
-    "en": "BHAK, 35 Dosan-daero 25-gil, Sinsa",
-    "ko": "갤러리박 BHAK(도산대로25길 35)"
+    "en": "BHAK, 19 Hannam-daero 40-gil",
+    "ko": "갤러리박 BHAK(한남대로40길 19)"
    },
-   "lat": 37.5232,
-   "lng": 127.0292,
+   "lat": 37.5375,
+   "lng": 127.0053,
    "url": "https://galeriebhak.com",
    "between": true,
    "note": {
@@ -1832,7 +1837,7 @@
    }
   },
   {
-   "id": "twr-venue",
+   "id": "twr-moonmean",
    "region": "hannam",
    "type": "gallery",
    "venue": {
@@ -1842,11 +1847,16 @@
    "lat": 37.5385,
    "lng": 127.004,
    "url": "http://thisweekendroom.com",
-   "between": true,
-   "note": {
-    "en": "Last show: Emil Urbánek (through Nov. 21, 2026). Wed–Sat noon–7 p.m.",
-    "ko": "직전 전시: 에밀 우르바넥 개인전(~2026.11.21). 수–토 12:00–19:00"
-   }
+   "title": {
+    "en": "Study of Tomorrows",
+    "ko": "외피의 발생"
+   },
+   "artists": {
+    "en": "Moon Mean",
+    "ko": "Moon Mean"
+   },
+   "start": "2026-12-03",
+   "end": "2027-01-09"
   },
   {
    "id": "foundry-venue",
@@ -1972,8 +1982,8 @@
    "url": "https://thepage-gallery.com",
    "between": true,
    "note": {
-    "en": "Last show: Up Against the Walls!, organized with Le Consortium, Dijon (Aug. 26 – Oct. 10, 2026). Tue–Sun 10:30 a.m.–6 p.m.",
-    "ko": "직전 전시: <Up Against the Walls!>(디종 르 콩소르시움 협업, 2026.8.26–10.10). 화–일 10:30–18:00"
+    "en": "Last show: Up Against the Walls!, organized with Le Consortium, Dijon (Aug. 26 – Nov. 6, 2026). Tue–Sun 10:30 a.m.–6 p.m.",
+    "ko": "직전 전시: <Up Against the Walls!>(디종 르 콩소르시움 협업, 2026.8.26–11.6). 화–일 10:30–18:00"
    }
   },
   {
@@ -2151,12 +2161,12 @@
    "lng": 127.0078,
    "url": "https://groundseesaw.co.kr",
    "title": {
-    "en": "Tibo Erem: A Magical Day",
+    "en": "Thibaud Herem: A Magical Day",
     "ko": "티보 에렘: 어느 마법 같은 하루"
    },
    "unofficialEn": true,
    "artists": {
-    "en": "Tibo Erem",
+    "en": "Thibaud Herem",
     "ko": "티보 에렘"
    },
    "start": "2026-12-11",
@@ -2357,8 +2367,8 @@
    "lng": 127.0362,
    "url": "https://www.whitecube.com/locations/white-cube-seoul",
    "title": {
-    "en": "Darren Almond",
-    "ko": "대런 아몬드"
+    "en": "Day by Day",
+    "ko": "Day by Day"
    },
    "artists": {
     "en": "Darren Almond",

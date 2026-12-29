@@ -306,10 +306,10 @@
         "en": "Route: Sinsa",
         "ko": "루트: 신사"
       },
-      "km": 2.0,
+      "km": 1.8,
       "desc": {
-        "en": "Five stops around Sinsa and Nonhyeon.",
-        "ko": "신사·논현 일대 5곳."
+        "en": "Four stops around Sinsa and Nonhyeon.",
+        "ko": "신사·논현 일대 4곳."
       },
       "stops": [
         {
@@ -330,11 +330,11 @@
         },
         {
           "venue": {
-            "en": "BHAK, 35 Dosan-daero 25-gil, Sinsa",
-            "ko": "갤러리박 BHAK(도산대로25길 35)"
+            "en": "Horim Museum, Sinsa",
+            "ko": "호림박물관 신사분관"
           },
-          "lat": 37.5232,
-          "lng": 127.0292
+          "lat": 37.5245,
+          "lng": 127.0335
         },
         {
           "venue": {
@@ -343,14 +343,6 @@
           },
           "lat": 37.5197,
           "lng": 127.0315
-        },
-        {
-          "venue": {
-            "en": "Horim Museum, Sinsa",
-            "ko": "호림박물관 신사분관"
-          },
-          "lat": 37.5245,
-          "lng": 127.0335
         }
       ]
     }

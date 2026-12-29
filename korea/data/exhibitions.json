@@ -702,29 +702,6 @@
       "unofficialEn": true
     },
     {
-      "id": "gm-connect",
-      "region": "gyeonggi",
-      "type": "provincial",
-      "venue": {
-        "en": "Gyeonggi Museum of Modern Art",
-        "ko": "경기도미술관"
-      },
-      "lat": 37.3212,
-      "lng": 126.8129,
-      "url": "https://gmoma.ggcf.kr",
-      "title": {
-        "en": "GMoMA Connect (participatory project gallery, second phase)",
-        "ko": "지모마커넥트 (참여형 프로젝트갤러리, 2차)"
-      },
-      "artists": {
-        "en": "Collection-based participatory program",
-        "ko": "소장품 기반 참여 프로그램"
-      },
-      "start": "2026-09-15",
-      "end": "2026-12-31",
-      "unofficialEn": true
-    },
-    {
       "id": "suma-leeyoungil",
       "region": "gyeonggi",
       "type": "metro",
