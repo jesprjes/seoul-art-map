@@ -2219,6 +2219,74 @@
    "start": "2026-12-09",
    "end": "2027-04-11",
    "unofficialEn": true
+  },
+  {
+   "id": "suma-leeyoungil",
+   "region": "southgg",
+   "type": "museum",
+   "venue": {
+    "en": "Suwon Museum of Art",
+    "ko": "수원시립미술관"
+   },
+   "lat": 37.2817,
+   "lng": 127.0175,
+   "url": "https://suma.suwon.go.kr",
+   "title": {
+    "en": "Lee Young-il",
+    "ko": "이영일"
+   },
+   "artists": {
+    "en": "Lee Young-il",
+    "ko": "이영일"
+   },
+   "start": "2026-11-26",
+   "end": "2027-03-07",
+   "unofficialEn": true
+  },
+  {
+   "id": "smp-closeeyes",
+   "region": "north",
+   "type": "museum",
+   "venue": {
+    "en": "Seoul Museum of Photography",
+    "ko": "서울시립 사진미술관"
+   },
+   "lat": 37.6535,
+   "lng": 127.047,
+   "url": "https://sema.seoul.go.kr",
+   "title": {
+    "en": "When We Close Our Eyes",
+    "ko": "눈을 감으면"
+   },
+   "artists": {
+    "en": "Kim Gyoosik, Kim Geunwon, Park Hyunjin, Seong Euiseok, Yang Seungwon, Lee Euirock, Jung Seungwon",
+    "ko": "김규식, 김근원, 박현진, 성의석, 양승원, 이의록, 정승원"
+   },
+   "start": "2026-12-18",
+   "end": "2027-04-04"
+  },
+  {
+   "id": "semass-dawood",
+   "region": "west",
+   "type": "museum",
+   "venue": {
+    "en": "SeMA Seo-Seoul Museum of Art",
+    "ko": "서울시립 서서울미술관"
+   },
+   "lat": 37.471,
+   "lng": 126.896,
+   "url": "https://sema.seoul.go.kr",
+   "title": {
+    "en": "Shezad Dawood: Memories of the Future",
+    "ko": "셰자드 다우드: 미래의 기억"
+   },
+   "artists": {
+    "en": "Shezad Dawood",
+    "ko": "셰자드 다우드"
+   },
+   "start": "2026-12-03",
+   "end": "2027-02-28",
+   "unofficialEn": true
   }
  ]
 }

@@ -349,11 +349,17 @@
       "lat": 37.4813,
       "lng": 126.9815,
       "url": "https://sema.seoul.go.kr",
-      "between": true,
-      "note": {
-        "en": "A show is planned for December. Dates not confirmed.",
-        "ko": "12월 전시가 예정되어 있습니다. 일정은 확인되지 않았습니다."
-      }
+      "title": {
+        "en": "Dynamics of Adaptation",
+        "ko": "적응의 역학"
+      },
+      "artists": {
+        "en": "Fabien Giraud & Raphael Siboni and others",
+        "ko": "김영미, 손경민, 이완, 유화수, 장종완, 장진승, 정서희, 최민규, 파비앙 지로 & 라파엘 시보니"
+      },
+      "start": "2026-12-09",
+      "end": "2027-04-11",
+      "unofficialEn": true
     },
     {
       "id": "sema-photo",
@@ -376,11 +382,29 @@
       },
       "start": "2026-11-25",
       "end": "2027-03-21",
-      "unofficialEn": true,
-      "flag": {
-        "en": "Pin location approximate.",
-        "ko": "핀 위치는 대략적입니다."
-      }
+      "unofficialEn": true
+    },
+    {
+      "region": "seoul",
+      "type": "metro",
+      "venue": {
+        "en": "Seoul Museum of Photography",
+        "ko": "서울시립 사진미술관"
+      },
+      "lat": 37.653,
+      "lng": 127.047,
+      "url": "https://sema.seoul.go.kr",
+      "id": "sema-photo-closeeyes",
+      "title": {
+        "en": "When We Close Our Eyes",
+        "ko": "눈을 감으면"
+      },
+      "artists": {
+        "en": "Kim Gyoosik, Kim Geunwon, Park Hyunjin, Seong Euiseok, Yang Seungwon, Lee Euirock, Jung Seungwon",
+        "ko": "김규식, 김근원, 박현진, 성의석, 양승원, 이의록, 정승원"
+      },
+      "start": "2026-12-18",
+      "end": "2027-04-04"
     },
     {
       "id": "sema-westseoul",
@@ -390,10 +414,20 @@
         "en": "Seoul Museum of Art (SeMA), West Seoul",
         "ko": "서울시립미술관 서서울미술관"
       },
-      "lat": 37.4559,
-      "lng": 126.8978,
+      "lat": 37.471,
+      "lng": 126.896,
       "url": "https://sema.seoul.go.kr",
-      "between": true
+      "title": {
+        "en": "Shezad Dawood: Memories of the Future",
+        "ko": "셰자드 다우드: 미래의 기억"
+      },
+      "artists": {
+        "en": "Shezad Dawood",
+        "ko": "셰자드 다우드"
+      },
+      "start": "2026-12-03",
+      "end": "2027-02-28",
+      "unofficialEn": true
     },
     {
       "id": "bma-future",
