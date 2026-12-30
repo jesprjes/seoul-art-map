@@ -78,7 +78,6 @@ button { font: inherit; color: inherit; }
 
 header.top { padding: 28px 24px 18px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: end; justify-content: space-between; }
 .brand h1 { font-family: var(--display); font-weight: 400; font-size: clamp(30px, 4.4vw, 46px); line-height: 1.02; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
-html[lang="ko"] .brand h1 { font-family: "Nanum Gothic", "Apple SD Gothic Neo", sans-serif; font-weight: 600; font-size: clamp(26px, 3.6vw, 36px); letter-spacing: -0.02em; }
 .brand p { margin: 8px 0 0; color: var(--muted); max-width: 62ch; }
 .meta { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
 .stamp { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
@@ -229,10 +228,10 @@ html[lang="ko"] input, html[lang="ko"] button, html[lang="ko"] .chip, html[lang=
 /* header v2: bigger type, live dot, numeral stats */
 header.top { padding: 40px 24px 26px; border-bottom: 0; align-items: flex-start; }
 .brand h1 { font-weight: 700; font-size: clamp(48px, 9.5vw, 112px); line-height: 0.9; letter-spacing: -0.055em; max-width: 7.2em; }
-html[lang="ko"] .brand h1 { font-weight: 800; font-size: clamp(40px, 8vw, 84px); letter-spacing: -0.06em; line-height: 1; max-width: none; }
 .titlerow { align-items: flex-start; gap: 14px 18px; }
 .lang { margin-top: 10px; }
 .brand p#h-sub { margin-top: 18px; font-size: 16px; line-height: 1.55; max-width: 34em; color: var(--ink); }
+.brand p#h-sub .kname { display: block; font-weight: 700; font-size: 1.15em; color: var(--ink); }
 .meta { gap: 10px; }
 .stamp { order: 5; width: 100%; font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; }
 html[lang="ko"] .stamp { text-transform: none; letter-spacing: 0; }
@@ -248,7 +247,6 @@ html[lang="ko"] .summary button.sum[data-st="on"] span::before { vertical-align:
 @keyframes livepulse { 0%, 100% { box-shadow: 0 0 0 1px var(--ink), 0 0 0 0 rgba(244,255,26,0.9); } 50% { box-shadow: 0 0 0 1px var(--ink), 0 0 0 6px rgba(244,255,26,0); } }
 @media (max-width: 860px) {
   .brand h1 { font-size: clamp(34px, 9vw, 52px); }
-  html[lang="ko"] .brand h1 { font-size: clamp(30px, 7.5vw, 44px); }
   header.top { padding: 28px 16px 20px; }
   .summary { padding: 0 16px; }
   .summary button.sum { flex: 1 1 50%; }
@@ -349,7 +347,6 @@ html[lang="ko"] .opt-h { text-transform: none; letter-spacing: 0; }
   header.top { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 40px; row-gap: 0; align-items: start; padding: 22px 24px 18px; }
   header.top .brand, header.top .titlerow { display: contents; }
   .brand h1 { grid-column: 1; grid-row: 1 / span 3; font-size: clamp(30px, 3vw, 42px); line-height: 1; letter-spacing: -0.045em; max-width: none; white-space: nowrap; align-self: start; }
-  html[lang="ko"] .brand h1 { font-size: clamp(26px, 2.6vw, 36px); letter-spacing: -0.04em; line-height: 1.1; }
   .brand p#h-sub { grid-column: 2; grid-row: 1; margin-top: 4px; font-size: 15px; line-height: 1.5; max-width: 40em; }
   header.top .meta { grid-column: 2; grid-row: 3; margin-top: 12px; }
   .lang { grid-column: 3; grid-row: 1; margin-top: 0; justify-self: end; }
@@ -549,19 +546,19 @@ footer .by a { color: inherit; white-space: nowrap; }
       ty_all: "All", museum: "Museum", gallery: "Gallery", nonprofit: "Nonprofit",
       through: "Through", opens: "Opens",
       verify: "To verify:", tr: "unofficial translation", appt: "By appointment:",
-      st_between: "Between shows", betweenTitle: "No current exhibition listed. Check the venue before visiting.",
+      st_between: "Between shows", betweenTitle: "No current exhibition listed. Please contact the venue before your visit.",
       showing: "shown", venues: "venues", onview: "on view", soon: "opening soon", closing: "closing within 2 weeks",
       hint: "Tap a dot to see what's on at that venue. Tap an area to zoom.",
       mapsrc: "Boundaries: Statistics Korea via southkorea-maps",
       none: "No exhibitions match these filters.", clr: "Clear filters",
       sr_ph: "Search exhibition, artist or venue", dir: "Directions", contact: "Add or update a listing: <a href=\"mailto:info@jes-pr.com\">info@jes-pr.com</a>", by: "Run by JESPR, a global art PR agency: <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=footer\" target=\"_blank\" rel=\"noopener\">jes-pr.com</a>", mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", rt_lbl: "Routes", rt_none: "No route", shut: "Closed today", rt_only: "Route stops only", rt_saved: "Saved only", rt_need: "Save two or more exhibitions to see your route.", rt_word: "Route", rt_stops: function (n, km) { return n + " stops, about " + km + " km in total (straight-line)"; }, rt_leg: function (m) { return "To the next stop: " + m + " m (straight-line)"; }, rt_walk: "Open in Google Maps \u2197", sync: "Move to another device", sync_title: "Move your saved list to another device", sync_s1: "Copy the link below.", sync_s2: "Send it to your other device (KakaoTalk to yourself, email, notes).", sync_s3: "Open the link there. Your saved and seen marks are added to that device.", sync_copy: "Copy link", sync_copied: "Copied", sync_close: "Close", sync_note: "Nothing is uploaded. The list travels inside the link. Marks you add later need a new link.", sync_ok: "Link copied. Open it on another device to bring your list over.", sync_in: function (a, b) { return "Added " + a + " saved and " + b + " seen from the link."; }, sync_none: "Nothing saved yet to copy.",
-      foot1: "Check dates with the venue before you visit.",
+      foot1: "Dates may change. Please confirm with the venue before your visit.",
       website: "Website",
       days: function (n) { return n === 0 ? "Last day" : n === 1 ? "1 day left" : n + " days left"; },
       opensIn: function (n) { return n === 1 ? "Opens tomorrow" : "Opens in " + n + " days"; }
     },
     ko: {
-      title: "서울 전시 지도",
+      title: "Seoul Art On View", kname: "서울 전시 지도",
       sub: "서울·경기 갤러리, 미술관, 비영리 공간의 전시를 권역별로 정리했습니다. 매주 업데이트합니다.",
       updated: "업데이트",
       area: "권역", status: "상태", type: "공간",
@@ -1180,7 +1177,7 @@ footer .by a { color: inherit; white-space: nowrap; }
     document.documentElement.lang = L;
     document.title = L === "ko" ? "서울 전시 지도: 서울 갤러리·미술관 전시 일정 | Seoul Art On View" : "Seoul Art On View: Art Map of Galleries, Museums & Exhibitions";
     document.getElementById("h-title").textContent = t.title;
-    document.getElementById("h-sub").textContent = t.sub;
+    document.getElementById("h-sub").innerHTML = (t.kname ? '<strong class="kname">' + t.kname + "</strong>" : "") + t.sub;
     document.getElementById("l-en").setAttribute("aria-current", L === "en" ? "true" : "false");
     document.getElementById("l-ko").setAttribute("aria-current", L === "ko" ? "true" : "false");
     document.getElementById("stamp").textContent = t.updated + " " + fmt(D(DATA.updated), L);
