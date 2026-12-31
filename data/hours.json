@@ -533,6 +533,56 @@
    ],
    "source": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=75628",
    "checked": "2026-12-31"
+  },
+  {
+   "venue": "Seoul Hall of Urbanism & Architecture",
+   "closed": [
+    1
+   ],
+   "source": "https://mediahub.seoul.go.kr/archives/2019950",
+   "checked": "2026-12-31"
+  },
+  {
+   "venue": "D Museum, Seoul Forest",
+   "closed": [
+    1
+   ],
+   "source": "https://www.29cm.co.kr/products/4401212",
+   "checked": "2026-12-31"
+  },
+  {
+   "venue": "Kim Tschang-Yeul's house and studio, 74 Pyeongchang 7-gil",
+   "closed": [
+    1
+   ],
+   "source": "https://jfac.or.kr/site/main/content/kimty01",
+   "checked": "2026-12-31"
+  },
+  {
+   "venue": "Hangaram Design Museum, Seoul Arts Center",
+   "closed": [
+    1
+   ],
+   "source": "https://www.sac.or.kr/site/main/show/show_view?SN=77679",
+   "checked": "2026-12-31"
+  },
+  {
+   "venue": "Gallery Grappe, 10 Samseong-ro 149-gil",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://culture.seoul.go.kr",
+   "checked": "2026-12-31"
+  },
+  {
+   "venue": "Gallery Planet, 14 Apgujeong-ro 71-gil",
+   "closed": [
+    0,
+    1
+   ],
+   "source": "https://culture.seoul.go.kr",
+   "checked": "2026-12-31"
   }
  ]
 }

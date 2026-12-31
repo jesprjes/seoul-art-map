@@ -11,9 +11,17 @@
   "en": "New works look at people driven to tragedy by Korean historical and social circumstances.",
   "ko": "한국의 역사와 사회적 상황이 비극으로 내몬 사람들을 다루는 작업을 선보입니다."
  },
+ "arariomuseum-parkwunggyu": {
+  "en": "Ink paintings and a folding screen turn unpleasant things, such as slugs and hair from a drain, into strange bodies. In the basement of a landmark 1970s brick building.",
+  "ko": "민달팽이나 배수구의 머리카락처럼 불쾌한 대상을 낯선 몸으로 바꿔 그린 회화와 병풍을 선보입니다. 옛 공간 사옥의 지하 전시실에서 열립니다."
+ },
  "arko-leap": {
   "en": "Four artists based outside Seoul show works made from old haenyeo diving suits, driftwood and wild grass, camera-less photographs and linked water tanks.",
   "ko": "지역에서 활동해 온 작가 4인의 전시입니다. 버려진 해녀복을 꿰맨 작업, 유목과 들풀로 만든 설치, 카메라 없이 만든 사진, 물이 순환하는 수조 등이 나옵니다."
+ },
+ "artchosun-photo": {
+  "en": "About 80 original and vintage prints by 17 photographers, including a complete 15-print portfolio by Tina Modotti.",
+  "ko": "사진가 17명의 오리지널·빈티지 프린트 80여 점을 선보입니다. 티나 모도티의 대표작 15점을 모은 포트폴리오 전체가 포함됩니다."
  },
  "artside-kang": {
   "en": "Eighteen paintings imagining a journey from forest and garden to water, which stands for purification, renewal, and coexistence of people and nature.",
@@ -47,6 +55,14 @@
   "en": "Media art show for children and all ages with six pieces, mostly new works, on a space that embraces children and on coexistence of technology and humans.",
   "ko": "어린이를 안아주는 공간을 주제로 한 신작 중심의 미디어 작품 6점을 선보입니다. 기술과 인간, 다양한 존재의 공존을 어린이의 눈높이에서 다룹니다."
  },
+ "bukseoul-simlee": {
+  "en": "Sounds recorded while following wild animals and endangered species on foot, along with the path of a cat living near the museum.",
+  "ko": "야생동물과 멸종위기종의 발자취를 따라 걸으며 모은 소리를 들려줍니다. 미술관 주변에 사는 고양이의 길도 따라갑니다."
+ },
+ "bukseoul-smallstudiosemi": {
+  "en": "Eight wooden works to lean on, step on and play with, made with traditional Korean joinery in the first-floor lounge. Free admission.",
+  "ko": "전통 소목 기술로 만든 나무 작품 8점을 1층 라운지에서 몸으로 경험합니다. 청각과 촉각, 후각까지 쓰는 전시입니다. 무료입니다."
+ },
  "bukseoul-sound": {
   "en": "About 110 works by 19 artists and teams in drawing, sound, video, installation and performance, tracing sound art from radio avant-garde to performance.",
   "ko": "드로잉, 사운드, 영상, 설치, 퍼포먼스 등 110여 점을 19개 작가와 팀의 작업으로 선보입니다. 라디오 기반 실험 사운드에서 사운드 퍼포먼스까지 소리의 역사를 다룹니다."
@@ -63,6 +79,10 @@
   "en": "More than 400 works by a pioneering Korean textile designer, from 100-odd patterns to paper, lighting, furniture and rooms. Free admission.",
   "ko": "한국 1세대 텍스타일 디자이너의 40년 작업을 400여 점으로 돌아봅니다. 무늬 100여 종이 한지, 조명, 가구, 공간으로 이어집니다. 무료입니다."
  },
+ "craft-wood": {
+  "en": "Children touch, smell and fit together wooden pieces by a furniture maker trained in traditional Korean joinery. In the children's museum; book ahead.",
+  "ko": "전통 소목 기술을 바탕으로 작업하는 작가의 나무 작품을 어린이가 만지고 냄새 맡고 조립해 봅니다. 어린이박물관에서 열리며 사전 예약이 필요합니다."
+ },
  "daelim-dcf": {
   "en": "About 70 domestic and international works from the mid-20th century to today, shown publicly for the first time and arranged without regard to era or genre.",
   "ko": "20세기 중반부터 현재까지 국내외 작가 작품 70여 점을 처음 공개합니다. 시대와 장르를 가리지 않고 배치해 작품 사이의 새로운 연결을 찾아보게 합니다."
@@ -70,6 +90,10 @@
  "ddp-thiebaud": {
   "en": "Retrospective of 105 works spanning seven decades, from cakes and deli counters to portraits, cityscapes and beach scenes.",
   "ko": "70년에 걸친 작업을 105점으로 돌아보는 국내 첫 회고전입니다. 케이크와 델리 진열대부터 초상, 도시 풍경, 해변 그림까지 선보입니다."
+ },
+ "dmuseum-collectors": {
+  "en": "About 780 artworks, design furniture and objects, many owned by six real collectors, arranged in rooms like a home.",
+  "ko": "실제 컬렉터 6인의 소장품을 중심으로 작품과 디자인 가구, 오브제 780여 점을 집처럼 꾸민 공간에 펼칩니다."
  },
  "doosan-dec": {
   "en": "Five artists and teams fill a gallery staged like a film set with stories told through detours, repetition and concealment.",
@@ -83,6 +107,10 @@
   "en": "Mixed-media installations using mirrors, light, sound, water and books to explore presence through relationships among people, other life, and time.",
   "ko": "거울, 빛, 소리, 물, 책을 활용한 혼합매체 설치 작업으로, 사람과 다른 생명, 시간이 맺는 관계를 통해 존재의 의미를 탐구합니다. 거울 미로와 스케치북 수백 권을 투사한 대형 화면 등이 놓입니다."
  },
+ "gallery508-parksaengkwang": {
+  "en": "Paintings by a master of Korean color (1904–1985), who drew on Buddhist art, shaman rituals, folk painting and the bright patterns of temple roofs.",
+  "ko": "불교미술과 무속, 민화, 단청에서 소재를 얻어 강렬한 오방색으로 그린 채색화가 박생광(1904–1985)의 개인전입니다."
+ },
  "gladstone-katz": {
   "en": "A solo show by the American painter known for large, flat portraits and landscapes.",
   "ko": "크고 평면적인 인물화와 풍경화로 알려진 미국 화가의 개인전입니다."
@@ -94,6 +122,10 @@
  "gmoma-indexasia": {
   "en": "14 artists and collectives from eight Asian countries on politics, ecology, labor, gender and disaster, marking the museum's 20th anniversary.",
   "ko": "아시아 8개국 작가와 팀 14곳이 참여하는 개관 20주년 기념전입니다. 서구 근대성과 자본, 국가 권력이 남긴 흔적을 정치, 생태, 노동, 젠더, 재난의 관점에서 다룹니다."
+ },
+ "grappe-poetics": {
+  "en": "Large paintings by the French artist Damien Cabanes meet the Chinese artist Zhu Jinshi's works, built up in very thick layers of paint. Free admission.",
+  "ko": "프랑스 작가 다미앙 카반의 대형 회화와 물감을 아주 두껍게 쌓은 중국 작가 주진스의 작품을 함께 선보입니다. 무료입니다."
  },
  "gs-central-pyo": {
   "en": "More than 460 photographs and videos, mainly of Han River light, arranged as a single day from dawn to night.",
@@ -139,9 +171,21 @@
   "en": "About 20 landscape paintings, drawings, and paper collages of lakes, trees, houses, and hills in smooth oil surfaces and warm pastel tones.",
   "ko": "호수, 나무, 집, 언덕 등을 단순한 형태와 따뜻한 파스텔 톤으로 그린 풍경화와 드로잉, 종이 콜라주 약 20점을 선보입니다."
  },
+ "joeun-choi": {
+  "en": "26 paintings and drawings that turn everyday encounters with nature into color and line.",
+  "ko": "일상에서 만난 자연과 그때의 감정을 색과 선으로 옮긴 회화와 드로잉 26점입니다."
+ },
  "kcy-oh": {
   "en": "A sculptor asks what makes something a work of art, and how people and things change between here and there, now and later.",
   "ko": "무엇이 작품이 되고 무엇을 예술이라 부르는지를 묻는 조각가의 초대전입니다. 지금 여기 있는 것과 시간이 흘러 달라질 것의 관계를 살펴봅니다."
+ },
+ "kf-warmwinds": {
+  "en": "About 20 paintings, videos, weavings and installations that start from nature and daily life in warm climates. Free admission.",
+  "ko": "중남미와 동남아시아, 한국 작가 8명이 자연과 일상에서 출발한 회화, 영상, 직조, 설치 20여 점을 선보입니다. 무료입니다."
+ },
+ "kimtschangyeul-traces": {
+  "en": "24 works on Korean paper and canvas in the house where the water-drop painter lived and worked for 30 years. His basement studio is kept as he left it.",
+  "ko": "물방울 화가가 30여 년 살며 작업한 평창동 집에서 한지 작업을 중심으로 24점을 선보입니다. 지하 작업실은 생전 모습에 가깝게 보존했습니다."
  },
  "kl-lam": {
   "en": "The Cuban-born modernist's first large print show in Korea: 58 prints and four artist books of hybrid human, animal, plant and spirit figures.",
@@ -175,6 +219,10 @@
   "en": "Historical and new paintings, wood sculptures and painting-sculptures on material, gesture and nature, shown across two floors.",
   "ko": "회화와 목조 조각, 회화와 조각을 결합한 작업 등 과거작과 신작을 두 개 층에 선보입니다. 재료와 몸짓, 자연의 관계를 다루며 귀국 후 이 갤러리에서 여는 첫 개인전입니다."
  },
+ "lkif-breslin": {
+  "en": "Solo show in Cheongdam by a painter born in Limerick, Ireland, in 1986.",
+  "ko": "1986년 아일랜드 리머릭에서 태어난 화가의 개인전입니다. 청담동에서 열립니다."
+ },
  "loop-jangjia": {
   "en": "A fictional mathematician counts down humanity's remaining time in a video that turns his voice into Morse code, shown with works in cow blood, pig fat and plant dye.",
   "ko": "인류에게 남은 시간을 계산하는 가상의 수학자가 주인공입니다. 목소리가 모스 부호로 바뀌는 영상과 소의 피, 돼지기름, 식물 색소를 쓴 작업을 선보입니다."
@@ -187,9 +235,17 @@
   "en": "Large solo show of about 500 drawings, sculptures, videos and installations, including a 22-meter passage joining corridors and doors from homes in several cities.",
   "ko": "드로잉, 조각, 영상, 설치 등 500여 점으로 작업 세계를 돌아보는 대규모 개인전. 여러 도시의 집에서 떼어온 복도와 문을 잇는 22m 통로 설치를 포함합니다."
  },
+ "mmca-dohosuh-onsite": {
+  "en": "Thirteen documentaries follow how the artist's installations were made and put in place around the world. Screened in the museum's film theater. Free admission.",
+  "ko": "서도호의 작품이 세계 곳곳에서 만들어지고 설치되는 과정을 담은 다큐멘터리 13편을 영상관에서 상영합니다. 무료입니다."
+ },
  "mmca-reading": {
   "en": "About 500 works by roughly 40 teams trace Korean graphic design and publishing since the 1970s, from phototypesetting tools to AI-related works.",
   "ko": "1970년대 이후 한국 그래픽 디자인과 출판의 역사를 읽기라는 행위로 돌아봅니다. 약 40개 팀의 작품과 자료 500여 점을 사진식자기부터 AI 관련 작업까지 선보입니다."
+ },
+ "mmca-yangjungwook": {
+  "en": "Three new moving sculptures and installations by the 2024 Korea Artist Prize winner, with hands-on activities for children and families. Free admission.",
+  "ko": "2024년 올해의 작가상 수상자의 신작 3점을 선보입니다. 어린이와 가족이 직접 만들고 시도해 보는 체험을 함께 운영합니다. 무료입니다."
  },
  "mmcadsg-paris": {
   "en": "About 170 works by 83 artists, including Kim Whanki, Lee Ungno and Lee Ufan, trace the Korean artists who moved to Paris in the 20th century.",
@@ -207,6 +263,10 @@
   "en": "Thirteen works, seven watercolors and six ceramic sculptures, recast everyday objects, figures and spaces as scenes between the real and the unreal.",
   "ko": "수채화 7점과 도자 조각 6점, 총 13점을 선보입니다. 일상의 사물과 인물, 공간을 현실과 비현실 사이의 장면으로 풀어냅니다."
  },
+ "museumhead-horizon": {
+  "en": "An outdoor sculpture show: about 10 works, some new, by seven artists who question how sculpture stands in open space.",
+  "ko": "작가 7인의 조각 10여 점을 야외에 선보입니다. 신작을 포함하며, 조각이 바깥에 놓이는 방식을 묻습니다."
+ },
  "namseoul-adaptation": {
   "en": "Nineteen works in painting, sculpture, video and an interactive game look at how people and technologies such as AI, robots and gene editing change each other.",
   "ko": "회화, 조각, 영상, 인터랙티브 게임 등 19점으로 인공지능과 로봇, 유전자 편집 같은 기술과 인간이 서로를 바꾸는 과정을 살펴봅니다."
@@ -219,6 +279,10 @@
   "en": "About 190 items, including royal belongings, portraits, clothing, jewelry and furniture, shown with modern fashion and film costumes; co-organized with the V&A.",
   "ko": "왕실 소장품과 초상화, 의복, 보석, 가구 등 190여 건을 현대 패션과 영화 의상과 함께 선보입니다. 영국 빅토리아 앤드 앨버트 박물관과 공동 기획했습니다."
  },
+ "nmk-yiinsang": {
+  "en": "22 works of painting and calligraphy by an 18th-century scholar-artist. His waterfall painting Guryongyeon goes on view Jan. 29. Free admission.",
+  "ko": "18세기 문인화가의 글씨와 그림 22점을 선보입니다. 금강산 폭포를 그린 <구룡연>은 1월 29일부터 볼 수 있습니다. 무료입니다."
+ },
  "nmk-zurich": {
   "en": "85 works by 49 artists from Kunsthaus Zürich, grouped by how art responded to upheavals such as the French Revolution and the discovery of X-rays.",
   "ko": "스위스 쿤스트하우스 취리히 소장품 85점을 국내에서 처음 선보입니다. 프랑스 혁명과 X선 발견 같은 격변기에 예술이 보인 반응을 주제별로 구성했습니다."
@@ -226,6 +290,10 @@
  "pace-evelyn": {
   "en": "Nine oil paintings and recent works on paper on London city life, drawing on glass reflections, graffiti and light on concrete.",
   "ko": "런던의 도시 생활을 주제로 한 유화 9점과 최근 종이 작업을 선보이는 한국 첫 개인전입니다. 유리 건물의 반사와 그래피티, 콘크리트 위 석양빛에서 추상을 끌어냅니다."
+ },
+ "pageroom8-wayu": {
+  "en": "31 works by three painters who use traditional Korean materials, shown in a converted apartment building in Seochon, near the mountain that Jeong Seon painted.",
+  "ko": "한국화 작가 3인의 작품 31점을 선보입니다. 겸재 정선이 그린 인왕산 가까이, 다세대 주택을 고친 옥인동 공간에서 열립니다."
  },
  "parkseobo-dodinh": {
   "en": "42 paintings by two artists from different eras, shown across three floors around the themes of emptying out and layered time and material.",
@@ -243,6 +311,18 @@
   "en": "More than 30 new works, from abstraction to figuration, including large paintings and shaped panels, explore the self as it changes with relationships.",
   "ko": "추상과 구상을 오가는 신작 30여 점을 선보입니다. 대형 회화와 변형 패널 작업을 통해 관계에 따라 변하는 자아를 다룹니다."
  },
+ "planet-hongsejin": {
+  "en": "17 new works, some in oil on stainless steel, mix shapes that recall buildings, machine parts and plants, so no single point stays in focus. Free admission.",
+  "ko": "건축물과 기계 부품, 식물을 떠올리게 하는 형상을 겹친 신작 17점입니다. 스테인리스 스틸에 유화로 색을 입힌 작품도 있습니다. 무료입니다."
+ },
+ "pnc-jisujang": {
+  "en": "About 60 paintings, drawings, ceramics and installations on anger passed between mother and daughter, starting from the artist's memory of her mother's yellowed hands and feet.",
+  "ko": "어머니와 딸 사이에서 되풀이되는 분노를 다룬 회화, 드로잉, 도자, 설치 60여 점입니다. 어린 시절 본 어머니의 노란 손과 발에서 출발했습니다."
+ },
+ "pompidou-anadol": {
+  "en": "Room-size moving images made by AI from more than two million photographs taken by the Hubble telescope, the space station and a Mars orbiter.",
+  "ko": "허블 우주망원경과 국제우주정거장, 화성 궤도선이 찍은 200만 장 넘는 사진을 인공지능으로 재구성한 몰입형 영상 작품입니다."
+ },
  "pompidou-chagall": {
   "en": "65 works in six sections from 1908 to the 1970s, including paintings, sculpture, ceramics and stained glass; 61 are new to Korea.",
   "ko": "1908년부터 1970년대까지 6개 부문으로 구성한 65점을 선보입니다. 회화, 조각, 도자, 스테인드글라스 작업을 포함하며 61점은 국내에서 처음 공개됩니다."
@@ -259,9 +339,29 @@
   "en": "Curved wooden tables, cabinets, lights and mirrors by an art furniture maker are arranged together as a house.",
   "ko": "아트퍼니처 작가가 곡선 유닛을 반복해 만든 테이블과 캐비닛, 조명, 거울을 하나의 집처럼 구성했습니다."
  },
+ "sac-blackcube": {
+  "en": "Eight Korean artists and teams fill dark galleries with moving, sounding and light-based works. Some respond to visitors' movements and voices.",
+  "ko": "국내 작가 8팀이 어두운 전시장에서 빛과 소리, 움직임으로 이루어진 작품을 선보입니다. 관람객의 움직임과 목소리에 반응하는 작품도 있습니다."
+ },
+ "sac-botticelli": {
+  "en": "About 50 Renaissance works from the Uffizi in Florence, 10 of them by Botticelli. One of three shows that reopen the museum after renovation.",
+  "ko": "피렌체 우피치미술관의 르네상스 작품 50여 점을 선보입니다. 보티첼리 작품 10점이 포함됩니다. 재단장을 마친 미술관의 재개관 전시입니다."
+ },
+ "sac-monet": {
+  "en": "A century of modern art from Museum Boijmans Van Beuningen in Rotterdam, including Degas' Little Dancer Aged Fourteen and Van Gogh's portrait of Armand Roulin.",
+  "ko": "로테르담 보이만스 판뵈닝언 미술관의 소장품으로 근대미술 100년을 보여줍니다. 드가의 <열네 살의 어린 무용수>와 반 고흐의 <아르망 룰랭의 초상>이 포함됩니다."
+ },
+ "sac-spain": {
+  "en": "95 original works from the Hispanic Society Museum & Library in New York, from Gothic altarpieces to early 20th-century painting. The collection's first showing in Asia.",
+  "ko": "뉴욕 히스패닉 소사이어티 박물관 & 도서관의 원화 95점을 선보입니다. 고딕 시대 종교화부터 20세기 초 회화까지 다루며, 아시아에서 처음 공개합니다."
+ },
  "sangheeut-tree": {
   "en": "A year-end group show of 24 artists and teams from Korea and abroad in Haebangchon.",
   "ko": "국내외 작가 24인(팀)이 참여하는 해방촌의 연말 단체전입니다."
+ },
+ "savina-arkoleap": {
+  "en": "Three solo shows by artists who work outside Seoul. One presents 100 paintings of places tied to civilian killings during the Korean War.",
+  "ko": "서울 밖에서 활동하는 작가 3인의 개인전을 함께 엽니다. 권승찬은 한국전쟁기 민간인 학살과 얽힌 풍경을 그린 회화 100점을 선보입니다."
  },
  "schipper-gander": {
   "en": "Sculpture, installation and animatronic works, including a mechanical squirrel and toad and a ticket dispenser that prints sentences from novels.",
@@ -274,6 +374,10 @@
  "sehwa-baselitz": {
   "en": "Retrospective of 46 paintings, drawings and sculptures from 1966 on, covering war memory, inverted images, portraits of his wife, and aging.",
   "ko": "1966년 작품부터 마지막 작품까지 회화, 드로잉, 조각 46점을 선보입니다. 전쟁의 기억, 거꾸로 그린 그림, 아내의 초상, 노년의 몸을 다룹니다."
+ },
+ "sejong-lautrec": {
+  "en": "About 110 works by 31 artists of late 19th-century Paris, including oils and early drawings from the Toulouse-Lautrec museum in Albi, France.",
+  "ko": "19세기 말 파리에서 활동한 화가 31명의 작품 110여 점을 선보입니다. 프랑스 알비의 툴루즈 로트렉 미술관이 소장한 유화와 초기 드로잉이 포함됩니다."
  },
  "sema-hershman": {
   "en": "Survey of more than 200 works in painting, photography, sculpture, media installation and film on how identity is shaped by media, technology and AI.",
@@ -298,6 +402,14 @@
  "semass-snake": {
   "en": "Emerging new media artists, including Noh Okyung and Seren Hui, use video, sound and ceramics to approach gaps in family and historical memory.",
   "ko": "노오경, 세렌 후이 등 신진 작가들이 영상과 사운드, 세라믹으로 세대를 거쳐 전해진 기억의 빈자리를 다룹니다."
+ },
+ "seoulhour-big": {
+  "en": "The first show in Korea by the Danish architect's firm: about 110 models arranged around 10 building materials, from stone to recycled matter. Free admission.",
+  "ko": "덴마크 건축가 비야케 잉겔스가 이끄는 건축사무소의 국내 첫 기획전입니다. 돌부터 재활용 재료까지 10가지 재료를 중심으로 모형 110여 점을 선보입니다. 무료입니다."
+ },
+ "shinsegae-hanji": {
+  "en": "Clothing, sculpture, scrolls and furniture made with hanji, Korea's mulberry paper. UNESCO added the craft to its intangible heritage list in December 2026.",
+  "ko": "닥나무로 만든 종이 한지로 제작한 의상과 조각, 족자, 가구를 선보입니다. 한지 제작 기술은 2026년 12월 유네스코 인류무형문화유산에 올랐습니다."
  },
  "shinsegae-leesangwon": {
   "en": "Paintings of the sea, forests and crowded ski slopes follow how light changes with the seasons.",

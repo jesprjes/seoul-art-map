@@ -509,6 +509,111 @@
       }
     },
     {
+      "id": "mmca-yangjungwook",
+      "region": "seoul",
+      "type": "national",
+      "venue": {
+        "en": "National Museum of Modern and Contemporary Art (MMCA), Seoul",
+        "ko": "국립현대미술관 서울"
+      },
+      "lat": 37.5788,
+      "lng": 126.9807,
+      "url": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhId=202603300002070",
+      "title": {
+        "en": "The Days We Still Tried",
+        "ko": "그래도 해보던 날들"
+      },
+      "artists": {
+        "en": "Yang Jung Uk",
+        "ko": "양정욱"
+      },
+      "start": "2026-04-17",
+      "end": "2027-02-28",
+      "unofficialEn": true,
+      "blurb": {
+        "en": "Three new moving sculptures and installations by the 2024 Korea Artist Prize winner, with hands-on activities for children and families. Free admission.",
+        "ko": "2024년 올해의 작가상 수상자의 신작 3점을 선보입니다. 어린이와 가족이 직접 만들고 시도해 보는 체험을 함께 운영합니다. 무료입니다."
+      }
+    },
+    {
+      "id": "mmca-dohosuh-onsite",
+      "region": "seoul",
+      "type": "national",
+      "venue": {
+        "en": "National Museum of Modern and Contemporary Art (MMCA), Seoul",
+        "ko": "국립현대미술관 서울"
+      },
+      "lat": 37.5788,
+      "lng": 126.9807,
+      "url": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhId=202610270002108",
+      "title": {
+        "en": "Do Ho Suh: On Site",
+        "ko": "서도호의 현장들"
+      },
+      "artists": {
+        "en": "Do Ho Suh and others",
+        "ko": "서도호 외"
+      },
+      "start": "2026-11-11",
+      "end": "2027-01-10",
+      "blurb": {
+        "en": "Thirteen documentaries follow how the artist's installations were made and put in place around the world. Screened in the museum's film theater. Free admission.",
+        "ko": "서도호의 작품이 세계 곳곳에서 만들어지고 설치되는 과정을 담은 다큐멘터리 13편을 영상관에서 상영합니다. 무료입니다."
+      }
+    },
+    {
+      "id": "nmk-yiinsang",
+      "region": "seoul",
+      "type": "national",
+      "venue": {
+        "en": "National Museum of Korea, Painting and Calligraphy Gallery 1",
+        "ko": "국립중앙박물관 서화1실"
+      },
+      "lat": 37.5239,
+      "lng": 126.9803,
+      "url": "https://www.museum.go.kr",
+      "title": {
+        "en": "Rediscovering Yi Insang: The True Icon of Joseon Literati Painting",
+        "ko": "아는 사람만 아는 문인화가, 이인상"
+      },
+      "artists": {
+        "en": "Yi Insang",
+        "ko": "이인상"
+      },
+      "start": "2026-11-27",
+      "end": "2027-03-14",
+      "blurb": {
+        "en": "22 works of painting and calligraphy by an 18th-century scholar-artist. His waterfall painting Guryongyeon goes on view Jan. 29. Free admission.",
+        "ko": "18세기 문인화가의 글씨와 그림 22점을 선보입니다. 금강산 폭포를 그린 <구룡연>은 1월 29일부터 볼 수 있습니다. 무료입니다."
+      }
+    },
+    {
+      "id": "bukseoul-smallstudiosemi",
+      "region": "seoul",
+      "type": "metro",
+      "venue": {
+        "en": "Seoul Museum of Art (SeMA), Buk-Seoul",
+        "ko": "서울시립미술관 북서울미술관"
+      },
+      "lat": 37.6422,
+      "lng": 127.0642,
+      "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1512457",
+      "title": {
+        "en": "Somatic Ground: Small Studio Semi",
+        "ko": "몸을 위한 간주곡: 소목장세미"
+      },
+      "artists": {
+        "en": "Small Studio Semi",
+        "ko": "소목장세미"
+      },
+      "start": "2026-04-02",
+      "end": "2027-05-30",
+      "blurb": {
+        "en": "Eight wooden works to lean on, step on and play with, made with traditional Korean joinery in the first-floor lounge. Free admission.",
+        "ko": "전통 소목 기술로 만든 나무 작품 8점을 1층 라운지에서 몸으로 경험합니다. 청각과 촉각, 후각까지 쓰는 전시입니다. 무료입니다."
+      }
+    },
+    {
       "id": "bma-future",
       "region": "busan",
       "type": "metro",
