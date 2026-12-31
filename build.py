@@ -26,7 +26,33 @@ def fmt(d):
     return dt.strftime("%b. %-d, %Y").replace("May.", "May").replace("Jun.", "June").replace("Jul.", "July").replace("Sep.", "Sept.").replace("Mar.", "March").replace("Apr.", "April")
 
 
+def keep_blurbs():
+    """Descriptions are kept in data/blurbs.json by record id, so an update that
+    drops a record's "blurb" gets it back here. Lists current shows without one."""
+    dp, bp = os.path.join(ROOT, "data/exhibitions.json"), os.path.join(ROOT, "data/blurbs.json")
+    data = json.load(open(dp, encoding="utf-8"))
+    store = json.load(open(bp, encoding="utf-8")) if os.path.exists(bp) else {}
+    restored, missing = [], []
+    for x in data["exhibitions"]:
+        if x.get("between"):
+            continue
+        if x.get("blurb"):
+            store[x["id"]] = x["blurb"]
+        elif x["id"] in store:
+            x["blurb"] = store[x["id"]]
+            restored.append(x["id"])
+        else:
+            missing.append(x["id"])
+    json.dump(store, open(bp, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+    if restored:
+        json.dump(data, open(dp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("Descriptions restored:", ", ".join(restored))
+    if missing:
+        print("Shows without a description (blurb):", ", ".join(missing))
+
+
 def main():
+    keep_blurbs()
     data = json.load(open(os.path.join(ROOT, "data/exhibitions.json"), encoding="utf-8"))
     tpl = open(os.path.join(ROOT, "template.html"), encoding="utf-8").read()
     updated = data.get("updated") or datetime.date.today().isoformat()

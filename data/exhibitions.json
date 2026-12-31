@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "regions": [
   {
    "id": "samcheong",
@@ -125,7 +125,11 @@
     "ko": "서도호"
    },
    "start": "2026-08-27",
-   "end": "2027-02-09"
+   "end": "2027-02-09",
+   "blurb": {
+    "en": "Large solo show of about 500 drawings, sculptures, videos and installations, including a 22-meter passage joining corridors and doors from homes in several cities.",
+    "ko": "드로잉, 조각, 영상, 설치 등 500여 점으로 작업 세계를 돌아보는 대규모 개인전. 여러 도시의 집에서 떼어온 복도와 문을 잇는 22m 통로 설치를 포함합니다."
+   }
   },
   {
    "id": "mmca-reading",
@@ -147,7 +151,11 @@
     "ko": "단체전"
    },
    "start": "2026-11-27",
-   "end": "2027-04-11"
+   "end": "2027-04-11",
+   "blurb": {
+    "en": "About 500 works by roughly 40 teams trace Korean graphic design and publishing since the 1970s, from phototypesetting tools to AI-related works.",
+    "ko": "1970년대 이후 한국 그래픽 디자인과 출판의 역사를 읽기라는 행위로 돌아봅니다. 약 40개 팀의 작품과 자료 500여 점을 사진식자기부터 AI 관련 작업까지 선보입니다."
+   }
   },
   {
    "id": "kukje-holzer",
@@ -169,7 +177,11 @@
     "ko": "제니 홀저"
    },
    "start": "2026-11-19",
-   "end": "2027-01-31"
+   "end": "2027-01-31",
+   "blurb": {
+    "en": "New works made for the gallery's hanok, including paintings based on redacted official documents.",
+    "ko": "한옥 공간을 위해 만든 신작 전시. 검열로 가려진 공문서를 옮긴 회화를 포함합니다."
+   }
   },
   {
    "id": "kukje-heejoonlee",
@@ -191,7 +203,11 @@
     "ko": "이희준"
    },
    "start": "2026-11-19",
-   "end": "2027-01-31"
+   "end": "2027-01-31",
+   "blurb": {
+    "en": "About 40 paintings, drawings and first bronze sculptures, with photographs painted over on canvas, explore how places and times connect.",
+    "ko": "흑백 사진을 캔버스에 붙여 덧그린 회화와 드로잉, 첫 청동 조각 등 40점가량을 선보입니다. 장소와 시간, 형태가 서로 이어지는 방식을 살펴봅니다."
+   }
   },
   {
    "id": "pkm-jeong",
@@ -213,7 +229,11 @@
     "ko": "정영도"
    },
    "start": "2026-11-13",
-   "end": "2026-12-30"
+   "end": "2026-12-30",
+   "blurb": {
+    "en": "More than 30 new works, from abstraction to figuration, including large paintings and shaped panels, explore the self as it changes with relationships.",
+    "ko": "추상과 구상을 오가는 신작 30여 점을 선보입니다. 대형 회화와 변형 패널 작업을 통해 관계에 따라 변하는 자아를 다룹니다."
+   }
   },
   {
    "id": "arario-ahn",
@@ -235,7 +255,11 @@
     "ko": "안창홍"
    },
    "start": "2026-11-04",
-   "end": "2026-12-26"
+   "end": "2026-12-26",
+   "blurb": {
+    "en": "New works look at people driven to tragedy by Korean historical and social circumstances.",
+    "ko": "한국의 역사와 사회적 상황이 비극으로 내몬 사람들을 다루는 작업을 선보입니다."
+   }
   },
   {
    "id": "artsonje-koizumi",
@@ -257,7 +281,11 @@
     "ko": "고이즈미 메이로"
    },
    "start": "2026-10-27",
-   "end": "2026-12-27"
+   "end": "2026-12-27",
+   "blurb": {
+    "en": "First solo museum show in Korea for the Japanese artist, using video, VR, sculpture and drawing to examine history, memory and loss.",
+    "ko": "일본 작가 고이즈미 메이로의 국내 첫 미술관 개인전. 영상, VR, 조각, 드로잉으로 역사와 기억, 소실을 다룹니다."
+   }
   },
   {
    "id": "artsonje-choi",
@@ -279,7 +307,11 @@
     "ko": "최하늘"
    },
    "start": "2026-10-27",
-   "end": "2026-12-27"
+   "end": "2026-12-27",
+   "blurb": {
+    "en": "Twelve sculptures, including the artist's first kinetic work, explore the body beyond conscious control through motorized rising and falling forms.",
+    "ko": "작가의 첫 키네틱 작업을 포함한 조각 12점을 선보입니다. 모터로 오르내리는 형상을 통해 의식으로 통제되지 않는 몸을 다룹니다."
+   }
   },
   {
    "id": "artsonje-verticals",
@@ -301,7 +333,11 @@
     "ko": "7인 단체전"
    },
    "start": "2026-10-27",
-   "end": "2026-12-27"
+   "end": "2026-12-27",
+   "blurb": {
+    "en": "Seven artists present site-responsive works across the building, hanok garden, and rooftop that reexamine verticality as a symbol of authority and masculinity.",
+    "ko": "작가 7명이 건물과 한옥 정원, 옥상 정원에 장소 특정적 작업을 선보입니다. 권위와 남성성의 상징으로 읽혀 온 수직성을 여성과 퀴어의 시선으로 다시 살펴봅니다."
+   }
   },
   {
    "id": "hanmi-ballen",
@@ -323,7 +359,11 @@
     "ko": "로저 발렌"
    },
    "start": "2026-10-16",
-   "end": "2027-02-21"
+   "end": "2027-02-21",
+   "blurb": {
+    "en": "More than 130 works from the late 1960s to recent color photographs trace how drawing and photography merge across about 60 years of practice.",
+    "ko": "1960년대 흑백 사진부터 최근의 컬러 사진까지 130점이 넘는 작품을 7개 섹션으로 소개합니다. 약 60년에 걸쳐 사진과 드로잉이 만나는 과정을 살펴봅니다."
+   }
   },
   {
    "id": "futura-devlin",
@@ -345,7 +385,11 @@
     "ko": "에스 데블린"
    },
    "start": "2026-08-20",
-   "end": "2027-01-17"
+   "end": "2027-01-17",
+   "blurb": {
+    "en": "Mixed-media installations using mirrors, light, sound, water and books to explore presence through relationships among people, other life, and time.",
+    "ko": "거울, 빛, 소리, 물, 책을 활용한 혼합매체 설치 작업으로, 사람과 다른 생명, 시간이 맺는 관계를 통해 존재의 의미를 탐구합니다. 거울 미로와 스케치북 수백 권을 투사한 대형 화면 등이 놓입니다."
+   }
   },
   {
    "id": "ilmin-mana",
@@ -367,7 +411,11 @@
     "ko": "고요손, 곽지수, 구동희, 머피염, 이형구, 정금형"
    },
    "start": "2026-11-25",
-   "end": "2027-01-24"
+   "end": "2027-01-24",
+   "blurb": {
+    "en": "Six artists show sculptures, installations, video and robotic works on how force moves bodies, machines and objects, marking the building's 100th year.",
+    "ko": "여섯 작가가 힘이 몸과 기계, 사물을 어떻게 움직이게 하는지를 조각, 설치, 영상, 로봇 작업으로 풀어냅니다. 미술관 건물 100주년을 기념하는 전시입니다."
+   }
   },
   {
    "id": "sehwa-baselitz",
@@ -389,7 +437,11 @@
     "ko": "게오르그 바젤리츠"
    },
    "start": "2026-08-13",
-   "end": "2026-12-27"
+   "end": "2026-12-27",
+   "blurb": {
+    "en": "Retrospective of 46 paintings, drawings and sculptures from 1966 on, covering war memory, inverted images, portraits of his wife, and aging.",
+    "ko": "1966년 작품부터 마지막 작품까지 회화, 드로잉, 조각 46점을 선보입니다. 전쟁의 기억, 거꾸로 그린 그림, 아내의 초상, 노년의 몸을 다룹니다."
+   }
   },
   {
    "id": "sema-hershman",
@@ -411,7 +463,11 @@
     "ko": "린 허쉬만 리슨"
    },
    "start": "2026-10-21",
-   "end": "2027-02-21"
+   "end": "2027-02-21",
+   "blurb": {
+    "en": "Survey of more than 200 works in painting, photography, sculpture, media installation and film on how identity is shaped by media, technology and AI.",
+    "ko": "회화, 사진, 조각, 미디어 설치, 영화 등 200여 점으로 미디어와 기술, 인공지능이 정체성을 어떻게 만들고 바꾸는지 살펴봅니다. 60여 년 작업을 여섯 개 섹션으로 구성했습니다."
+   }
   },
   {
    "id": "sema-seulgilee",
@@ -433,7 +489,11 @@
     "ko": "이슬기"
    },
    "start": "2026-11-26",
-   "end": "2027-02-28"
+   "end": "2027-02-28",
+   "blurb": {
+    "en": "About 70 works, including 9 new ones, in quilts, sculpture and installation made with artisans, linking everyday objects, language and traditional craft.",
+    "ko": "조각, 설치, 퀼트 등 70여 점을 선보이며 신작 9점이 포함됩니다. 국내외 장인과 협업해 일상의 사물과 언어, 전통 공예 기술을 현대미술로 잇습니다."
+   }
   },
   {
    "id": "ddp-thiebaud",
@@ -455,7 +515,11 @@
     "ko": "웨인 티보"
    },
    "start": "2026-09-19",
-   "end": "2027-02-21"
+   "end": "2027-02-21",
+   "blurb": {
+    "en": "Retrospective of 105 works spanning seven decades, from cakes and deli counters to portraits, cityscapes and beach scenes.",
+    "ko": "70년에 걸친 작업을 105점으로 돌아보는 국내 첫 회고전입니다. 케이크와 델리 진열대부터 초상, 도시 풍경, 해변 그림까지 선보입니다."
+   }
   },
   {
    "id": "semaarchive-ohyun",
@@ -477,7 +541,11 @@
     "ko": "오윤"
    },
    "start": "2026-08-27",
-   "end": "2027-02-14"
+   "end": "2027-02-14",
+   "blurb": {
+    "en": "31 artworks and over 300 archival items, including original print blocks, marking 40 years since the death of a 1980s Minjung Art printmaker.",
+    "ko": "작고 40주기를 맞아 작품 31점과 판화 원판, 드로잉, 노트 등 아카이브 자료 300여 점을 선보입니다. 유족이 2024년 기증한 자료를 바탕으로 합니다."
+   }
   },
   {
    "id": "whanki-highlights",
@@ -522,7 +590,11 @@
    },
    "start": "2026-08-21",
    "end": "2027-01-03",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "42 paintings by two artists from different eras, shown across three floors around the themes of emptying out and layered time and material.",
+    "ko": "서로 다른 시대와 문화권의 두 작가 회화 42점을 3개 층에 걸쳐 선보입니다. 비움의 과정과 시간, 물질이 겹쳐 쌓이는 깊이를 다룹니다."
+   }
   },
   {
    "id": "leeum-koo",
@@ -544,7 +616,11 @@
     "ko": "구정아"
    },
    "start": "2026-09-05",
-   "end": "2026-12-27"
+   "end": "2026-12-27",
+   "blurb": {
+    "en": "Largest solo show in Korea so far, with 1990s works and new commissions using gravity, light, scent and sound across galleries, lobby and outer walls.",
+    "ko": "국내 최대 규모의 개인전으로, 1990년대 작업과 신작을 선보입니다. 중력, 빛, 향, 소리처럼 정해진 형태가 없는 요소를 전시장과 로비, 건물 외벽에 펼칩니다."
+   }
   },
   {
    "id": "lehmann-kimyunshin",
@@ -566,7 +642,11 @@
     "ko": "김윤신"
    },
    "start": "2026-11-05",
-   "end": "2026-12-24"
+   "end": "2026-12-24",
+   "blurb": {
+    "en": "Historical and new paintings, wood sculptures and painting-sculptures on material, gesture and nature, shown across two floors.",
+    "ko": "회화와 목조 조각, 회화와 조각을 결합한 작업 등 과거작과 신작을 두 개 층에 선보입니다. 재료와 몸짓, 자연의 관계를 다루며 귀국 후 이 갤러리에서 여는 첫 개인전입니다."
+   }
   },
   {
    "id": "pace-evelyn",
@@ -588,7 +668,11 @@
     "ko": "팸 에블린"
    },
    "start": "2026-11-12",
-   "end": "2027-01-09"
+   "end": "2027-01-09",
+   "blurb": {
+    "en": "Nine oil paintings and recent works on paper on London city life, drawing on glass reflections, graffiti and light on concrete.",
+    "ko": "런던의 도시 생활을 주제로 한 유화 9점과 최근 종이 작업을 선보이는 한국 첫 개인전입니다. 유리 건물의 반사와 그래피티, 콘크리트 위 석양빛에서 추상을 끌어냅니다."
+   }
   },
   {
    "id": "gladstone-paik",
@@ -610,7 +694,11 @@
     "ko": "백승아"
    },
    "start": "2026-11-12",
-   "end": "2027-01-09"
+   "end": "2027-01-09",
+   "blurb": {
+    "en": "Twelve large multi-panel paintings from the ongoing Self Configuration series, shown at the gallery's Hannam-dong space.",
+    "ko": "연작 <Self Configuration>에서 나온 대형 멀티 패널 회화 12점을 한남동 갤러리에서 선보입니다."
+   }
   },
   {
    "id": "schipper-gander",
@@ -632,7 +720,11 @@
     "ko": "라이언 갠더"
    },
    "start": "2026-11-21",
-   "end": "2027-01-16"
+   "end": "2027-01-16",
+   "blurb": {
+    "en": "Sculpture, installation and animatronic works, including a mechanical squirrel and toad and a ticket dispenser that prints sentences from novels.",
+    "ko": "조각, 설치, 애니매트로닉스 작업을 선보입니다. 벽 콘센트에서 내다보는 기계 다람쥐, 소설의 첫 문장과 마지막 문장을 인쇄하는 티켓 발급기 등이 나옵니다."
+   }
   },
   {
    "id": "apma-lewitt",
@@ -654,7 +746,11 @@
     "ko": "솔 르윗"
    },
    "start": "2026-09-01",
-   "end": "2027-02-28"
+   "end": "2027-02-28",
+   "blurb": {
+    "en": "45 works including 13 wall drawings, from early structures to color compositions; the artist's first large-scale survey in Korea.",
+    "ko": "벽 드로잉 13점을 포함해 45점으로 초기 구조 작업부터 색채 중심의 후기 작업까지 살펴봅니다. 작가의 국내 첫 대규모 조망전입니다."
+   }
   },
   {
    "id": "nmk-zurich",
@@ -676,7 +772,11 @@
     "ko": "모네, 세잔, 피카소, 뭉크, 칸딘스키, 자코메티 등 49명 작가 85점"
    },
    "start": "2026-11-27",
-   "end": "2027-04-18"
+   "end": "2027-04-18",
+   "blurb": {
+    "en": "85 works by 49 artists from Kunsthaus Zürich, grouped by how art responded to upheavals such as the French Revolution and the discovery of X-rays.",
+    "ko": "스위스 쿤스트하우스 취리히 소장품 85점을 국내에서 처음 선보입니다. 프랑스 혁명과 X선 발견 같은 격변기에 예술이 보인 반응을 주제별로 구성했습니다."
+   }
   },
   {
    "id": "perrotin-ghadyanloo",
@@ -698,7 +798,11 @@
     "ko": "메흐디 가디안루"
    },
    "start": "2026-11-05",
-   "end": "2026-12-24"
+   "end": "2026-12-24",
+   "blurb": {
+    "en": "Paintings and a sculpture of playground slides, boxes and stairs in pink and yellow, on free will and waiting; first solo show in Korea.",
+    "ko": "놀이터 미끄럼틀과 상자, 계단을 분홍과 노랑으로 그린 회화와 조각을 선보이는 한국 첫 개인전입니다. 자유의지와 기다림을 주제로 합니다."
+   }
   },
   {
    "id": "pompidou-chagall",
@@ -721,7 +825,11 @@
    },
    "start": "2026-11-24",
    "end": "2027-03-28",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "65 works in six sections from 1908 to the 1970s, including paintings, sculpture, ceramics and stained glass; 61 are new to Korea.",
+    "ko": "1908년부터 1970년대까지 6개 부문으로 구성한 65점을 선보입니다. 회화, 조각, 도자, 스테인드글라스 작업을 포함하며 61점은 국내에서 처음 공개됩니다."
+   }
   },
   {
    "id": "pompidou-garden",
@@ -744,7 +852,11 @@
    },
    "start": null,
    "end": "2027-03-07",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "Outdoor sculptures in the Oudolf Garden: colored metal casts, eroding soap angels and plant-body forms that change with sun, wind and rain.",
+    "ko": "오우돌프 가든에서 색을 입힌 금속 조각, 비바람에 서서히 변하는 비누 천사, 식물과 인체가 섞인 조각을 선보입니다. 작품과 정원이 시간에 따라 함께 변하는 모습을 다룹니다."
+   }
   },
   {
    "id": "alt1-morandi",
@@ -766,7 +878,11 @@
     "ko": "조르조 모란디"
    },
    "start": "2026-11-21",
-   "end": "2027-03-01"
+   "end": "2027-03-01",
+   "blurb": {
+    "en": "About 80 oils, etchings, drawings and watercolors, with studio objects and etching plates, arranged in eight thematic sections.",
+    "ko": "유화, 에칭, 드로잉, 수채화 등 80여 점과 작업실 소품, 동판을 여덟 개 주제로 나누어 선보입니다. 우피치 미술관에서 빌려온 1924년 자화상이 국내에서 처음 공개됩니다."
+   }
   },
   {
    "id": "spacek-kaws",
@@ -789,7 +905,11 @@
    },
    "start": "2026-07-23",
    "end": "2026-12-27",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "More than 20 acrylic paintings and black bronze sculptures with the characters CHUM, Companion and Accomplice, on friendship, conflict and posture.",
+    "ko": "아크릴 회화와 검은 청동 조각 20여 점을 선보입니다. CHUM, Companion, Accomplice 캐릭터로 친구와 이웃의 관계, 갈등, 몸짓에 담긴 감정을 다룹니다."
+   }
   },
   {
    "id": "mmcag-okeeffe",
@@ -812,7 +932,11 @@
    },
    "start": "2026-11-12",
    "end": "2027-03-21",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "117 works, mainly from the Art Institute of Chicago, pairing American modernist paintings with photographs by Stieglitz, Strand and Weston.",
+    "ko": "시카고 미술관의 스티글리츠 컬렉션을 중심으로 회화와 사진 117점을 선보입니다. 재현과 추상의 경계, 도시와 자연에 대한 미국 모더니즘의 반응을 살펴봅니다."
+   }
   },
   {
    "id": "kl-lam",
@@ -834,7 +958,11 @@
     "ko": "위프레도 람"
    },
    "start": "2026-08-30",
-   "end": "2027-01-31"
+   "end": "2027-01-31",
+   "blurb": {
+    "en": "The Cuban-born modernist's first large print show in Korea: 58 prints and four artist books of hybrid human, animal, plant and spirit figures.",
+    "ko": "쿠바 출신 모더니즘 거장의 국내 첫 대규모 판화전입니다. 사람과 동물, 식물, 정령이 뒤섞인 판화 58점과 아티스트북 4권을 선보입니다."
+   }
   },
   {
    "id": "hoam-artspectrum",
@@ -856,7 +984,11 @@
     "ko": "23인(팀)"
    },
    "start": null,
-   "end": "2026-12-27"
+   "end": "2026-12-27",
+   "blurb": {
+    "en": "23 artists and collectives, co-curated with Palais de Tokyo, in a room where every radio is tuned to a different station; the first edition at Hoam.",
+    "ko": "팔레 드 도쿄와 공동 기획하며 작가와 팀 23곳이 참여합니다. 서로 다른 주파수가 겹치는 공간을 주제로 하며, 호암미술관에서 처음 열리는 아트 스펙트럼입니다."
+   }
   },
   {
    "id": "njp-translocal",
@@ -878,7 +1010,11 @@
     "ko": "크리스틴 선 김, 제인 진 카이젠, 비비안 카쿠리, 비아히츠 외"
    },
    "start": "2026-11-05",
-   "end": "2027-03-28"
+   "end": "2027-03-28",
+   "blurb": {
+    "en": "Works by four artists, with Pinacoteca de São Paulo, revisit Paik's 1984 satellite projects through moon, sound, language and deaf experience.",
+    "ko": "백남준의 1984년 위성 프로젝트를 되짚는 전시로, 상파울루 피나코테카와 공동 개최합니다. 달, 소리, 언어, 청각장애 경험을 통해 지역 간 연결과 단절을 다룹니다."
+   }
   },
   {
    "id": "gmoma-indexasia",
@@ -900,7 +1036,11 @@
     "ko": "아시아 8개 지역 14인(팀)"
    },
    "start": "2026-10-29",
-   "end": "2027-02-14"
+   "end": "2027-02-14",
+   "blurb": {
+    "en": "14 artists and collectives from eight Asian countries on politics, ecology, labor, gender and disaster, marking the museum's 20th anniversary.",
+    "ko": "아시아 8개국 작가와 팀 14곳이 참여하는 개관 20주년 기념전입니다. 서구 근대성과 자본, 국가 권력이 남긴 흔적을 정치, 생태, 노동, 젠더, 재난의 관점에서 다룹니다."
+   }
   },
   {
    "id": "hyundai-parkminjoon",
@@ -945,7 +1085,11 @@
    },
    "start": "2026-10-30",
    "end": "2027-05-30",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "About 70 domestic and international works from the mid-20th century to today, shown publicly for the first time and arranged without regard to era or genre.",
+    "ko": "20세기 중반부터 현재까지 국내외 작가 작품 70여 점을 처음 공개합니다. 시대와 장르를 가리지 않고 배치해 작품 사이의 새로운 연결을 찾아보게 합니다."
+   }
   },
   {
    "id": "piknic-turbeville",
@@ -968,7 +1112,11 @@
    },
    "start": "2026-10-23",
    "end": "2027-02-28",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "About 200 vintage prints, original collages and new prints, tracing a fashion photographer's turn to film, literature and old architecture.",
+    "ko": "빈티지 프린트와 오리지널 콜라주, 새로 제작한 프린트 등 200점가량을 선보입니다. 패션 사진에서 영화, 문학, 오래된 건축과 도시로 옮겨간 작업을 따라갑니다."
+   }
   },
   {
    "id": "kcy-oh",
@@ -991,7 +1139,11 @@
    },
    "start": "2026-11-13",
    "end": "2027-01-10",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "A sculptor asks what makes something a work of art, and how people and things change between here and there, now and later.",
+    "ko": "무엇이 작품이 되고 무엇을 예술이라 부르는지를 묻는 조각가의 초대전입니다. 지금 여기 있는 것과 시간이 흘러 달라질 것의 관계를 살펴봅니다."
+   }
   },
   {
    "id": "arko-leap",
@@ -1013,7 +1165,11 @@
     "ko": "김영진, 이하림, 정민정, 진주아"
    },
    "start": "2026-12-18",
-   "end": "2027-02-14"
+   "end": "2027-02-14",
+   "blurb": {
+    "en": "Four artists based outside Seoul show works made from old haenyeo diving suits, driftwood and wild grass, camera-less photographs and linked water tanks.",
+    "ko": "지역에서 활동해 온 작가 4인의 전시입니다. 버려진 해녀복을 꿰맨 작업, 유목과 들풀로 만든 설치, 카메라 없이 만든 사진, 물이 순환하는 수조 등이 나옵니다."
+   }
   },
   {
    "region": "hannam",
@@ -1036,7 +1192,11 @@
    },
    "start": "2026-12-18",
    "end": "2027-01-30",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "Plum blossoms and new landscapes in red ink by a painter trained by his grandfather, the literati master Heo Baek-ryeon.",
+    "ko": "의재 허백련의 손자로 남종화를 이어 온 작가의 개인전입니다. 대표 연작인 매화와 붉은 묵으로 그린 산수 신작을 선보입니다."
+   }
   },
   {
    "region": "hannam",
@@ -1058,7 +1218,11 @@
     "ko": "리암 길릭"
    },
    "start": "2026-12-18",
-   "end": "2027-01-30"
+   "end": "2027-01-30",
+   "blurb": {
+    "en": "New modular works in painted aluminum turn supply chains and logistics systems into abstract sculpture.",
+    "ko": "채색한 알루미늄 모듈 신작으로 공급망과 물류 시스템의 구조를 추상 조각으로 풀어냅니다."
+   }
   },
   {
    "id": "semass-snake",
@@ -1081,7 +1245,11 @@
    },
    "start": "2026-11-05",
    "end": "2027-02-28",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "Emerging new media artists, including Noh Okyung and Seren Hui, use video, sound and ceramics to approach gaps in family and historical memory.",
+    "ko": "노오경, 세렌 후이 등 신진 작가들이 영상과 사운드, 세라믹으로 세대를 거쳐 전해진 기억의 빈자리를 다룹니다."
+   }
   },
   {
    "id": "total-yearzero",
@@ -1103,7 +1271,11 @@
     "ko": "단체전"
    },
    "start": "2026-10-16",
-   "end": "2027-02-28"
+   "end": "2027-02-28",
+   "blurb": {
+    "en": "More than 60 artists in 42 stories across eight zones, covering 120 years from the 1903 migration to Hawaii to today, for the museum's 50th anniversary.",
+    "ko": "개관 50주년을 맞아 60여 명의 작가를 42개의 이야기로 엮어 선보입니다. 1903년 하와이 이민부터 현재까지 120여 년의 이주, 전쟁, 산업화, 민주화를 다룹니다."
+   }
   },
   {
    "id": "ropac-cragg",
@@ -1125,7 +1297,11 @@
     "ko": "토니 크랙"
    },
    "start": "2026-11-26",
-   "end": "2027-02-13"
+   "end": "2027-02-13",
+   "blurb": {
+    "en": "16 sculptures in bronze, wood and steel from the past decade, on the internal structures behind forms and on sculpture as a way to find new forms.",
+    "ko": "지난 10년간 제작한 청동, 나무, 강철 조각 16점을 선보입니다. 사물의 겉모습 뒤에 있는 내부 구조와, 조각을 통한 새로운 형태의 발견을 다룹니다."
+   }
   },
   {
    "id": "mrw-hucht",
@@ -1147,7 +1323,11 @@
     "ko": "안나 레아 후흐트"
    },
    "start": "2026-11-18",
-   "end": "2027-01-07"
+   "end": "2027-01-07",
+   "blurb": {
+    "en": "Thirteen works, seven watercolors and six ceramic sculptures, recast everyday objects, figures and spaces as scenes between the real and the unreal.",
+    "ko": "수채화 7점과 도자 조각 6점, 총 13점을 선보입니다. 일상의 사물과 인물, 공간을 현실과 비현실 사이의 장면으로 풀어냅니다."
+   }
   },
   {
    "id": "seaa-portrait",
@@ -1170,7 +1350,11 @@
    },
    "start": "2026-09-15",
    "end": "2027-01-09",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "20 paintings by 14 artists in three rooms on dreams, abstraction and landscape, from Chagall and de Kooning to Hockney and Nicolas Party.",
+    "ko": "14명의 작가가 그린 회화 20점을 꿈, 추상, 풍경이라는 세 전시실로 나누어 선보입니다. 샤갈, 데 쿠닝부터 호크니, 니콜라스 파티까지 아우릅니다."
+   }
   },
   {
    "id": "xlarge-hong",
@@ -1219,7 +1403,11 @@
     "ko": "미셸 들라크루아"
    },
    "start": "2026-12-04",
-   "end": "2027-03-07"
+   "end": "2027-03-07",
+   "blurb": {
+    "en": "About 250 works, over 70 new to Korea, in six sections laid out like a letter, with six media installations that animate paintings with music and movement.",
+    "ko": "250점가량을 편지의 쪽수처럼 6개 구역으로 나누어 선보이며 70여 점은 국내 첫 공개입니다. 그림에 음악과 움직임을 더한 미디어 설치 6점도 마련했습니다."
+   }
   },
   {
    "id": "mmcag-light",
@@ -1241,7 +1429,11 @@
     "ko": "제임스 터렐, 이반 나바로, 김아영, 필립 파레노 외"
    },
    "start": "2026-07-10",
-   "end": "2027-10-31"
+   "end": "2027-10-31",
+   "blurb": {
+    "en": "Light-based works by nine artists across the lobby, circular galleries and sculpture park, marking the 40th anniversary of the Gwacheon building.",
+    "ko": "과천관 개관 40주년을 맞아 로비와 원형 전시실, 야외 조각공원에서 아홉 작가의 빛을 다룬 작업을 선보입니다. 미술관 전체를 하나의 전시 공간으로 엮었습니다."
+   }
   },
   {
    "id": "mmcadsg-paris",
@@ -1264,7 +1456,11 @@
     "ko": "단체전"
    },
    "start": "2026-12-17",
-   "end": "2027-05-09"
+   "end": "2027-05-09",
+   "blurb": {
+    "en": "About 170 works by 83 artists, including Kim Whanki, Lee Ungno and Lee Ufan, trace the Korean artists who moved to Paris in the 20th century.",
+    "ko": "김환기, 이응노, 이우환 등 국내외 작가 83명의 작품 170여 점으로 20세기에 파리로 건너간 한국 미술가들의 삶과 작업을 돌아봅니다."
+   }
   },
   {
    "id": "chapterii-kim",
@@ -1330,7 +1526,11 @@
     "ko": "단체전"
    },
    "start": "2026-12-18",
-   "end": "2027-03-31"
+   "end": "2027-03-31",
+   "blurb": {
+    "en": "About 190 items, including royal belongings, portraits, clothing, jewelry and furniture, shown with modern fashion and film costumes; co-organized with the V&A.",
+    "ko": "왕실 소장품과 초상화, 의복, 보석, 가구 등 190여 건을 현대 패션과 영화 의상과 함께 선보입니다. 영국 빅토리아 앤드 앨버트 박물관과 공동 기획했습니다."
+   }
   },
   {
    "id": "lazymike-alonetogether",
@@ -1352,7 +1552,11 @@
     "ko": "Larissa Bates, Erin Milez, Carson Monahan, Marcelle Reinecke, Bryan Rogers, Lily Taylor"
    },
    "start": "2026-11-17",
-   "end": "2027-01-30"
+   "end": "2027-01-30",
+   "blurb": {
+    "en": "Six painters from New York's Monya Rowe Gallery show people sharing rooms, tables and streets while staying apart.",
+    "ko": "뉴욕 모냐 로 갤러리와 함께 꾸린 회화 6인전입니다. 같은 방과 식탁, 거리에 있으면서도 서로 떨어져 있는 사람들을 그립니다."
+   }
   },
   {
    "id": "hanmi-kimtaedong",
@@ -1374,7 +1578,11 @@
     "ko": "김태동"
    },
    "start": "2026-11-20",
-   "end": "2027-02-14"
+   "end": "2027-02-14",
+   "blurb": {
+    "en": "New photographs pairing side-profile portraits with nighttime cityscapes, in which daytime portraits are installed in night scenes and photographed again.",
+    "ko": "옆모습 인물 사진과 도시의 밤 풍경을 결합한 신작 사진을 선보입니다. 낮에 찍은 인물 사진을 밤의 도시에 설치해 다시 촬영한 작업입니다."
+   }
   },
   {
    "id": "bukseoul-kwon",
@@ -1396,7 +1604,11 @@
     "ko": "권병준"
    },
    "start": "2026-06-11",
-   "end": "2027-05-16"
+   "end": "2027-05-16",
+   "blurb": {
+    "en": "Media art show for children and all ages with six pieces, mostly new works, on a space that embraces children and on coexistence of technology and humans.",
+    "ko": "어린이를 안아주는 공간을 주제로 한 신작 중심의 미디어 작품 6점을 선보입니다. 기술과 인간, 다양한 존재의 공존을 어린이의 눈높이에서 다룹니다."
+   }
   },
   {
    "id": "jj-reinhardt",
@@ -1418,7 +1630,11 @@
     "ko": "수자 라인하르트"
    },
    "start": "2026-12-04",
-   "end": "2027-01-16"
+   "end": "2027-01-16",
+   "blurb": {
+    "en": "About 20 landscape paintings, drawings, and paper collages of lakes, trees, houses, and hills in smooth oil surfaces and warm pastel tones.",
+    "ko": "호수, 나무, 집, 언덕 등을 단순한 형태와 따뜻한 파스텔 톤으로 그린 풍경화와 드로잉, 종이 콜라주 약 20점을 선보입니다."
+   }
   },
   {
    "id": "bukseoul-sound",
@@ -1440,7 +1656,11 @@
     "ko": "김 크리스틴 선, 크시슈토프 크니텔, 콘라트 스몰렌스키, 조르카 볼니 등 19팀"
    },
    "start": "2026-12-10",
-   "end": "2027-03-21"
+   "end": "2027-03-21",
+   "blurb": {
+    "en": "About 110 works by 19 artists and teams in drawing, sound, video, installation and performance, tracing sound art from radio avant-garde to performance.",
+    "ko": "드로잉, 사운드, 영상, 설치, 퍼포먼스 등 110여 점을 19개 작가와 팀의 작업으로 선보입니다. 라디오 기반 실험 사운드에서 사운드 퍼포먼스까지 소리의 역사를 다룹니다."
+   }
   },
   {
    "id": "sema-songsuryeon",
@@ -1463,7 +1683,11 @@
    },
    "start": "2026-12-17",
    "end": "2027-03-21",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "Eighteen works by a painter who built her own abstract language from traditional Korean painting materials over more than 50 years.",
+    "ko": "한국화 재료에서 출발해 50여 년간 독자적인 추상을 만들어 온 작가의 작품 18점을 선보입니다. 2024년 기증받은 70점이 바탕이 됐습니다."
+   }
   },
   {
    "id": "artside-kang",
@@ -1484,7 +1708,11 @@
     "en": "Kang Jun-seok",
     "ko": "강준석"
    },
-   "end": "2026-12-26"
+   "end": "2026-12-26",
+   "blurb": {
+    "en": "Eighteen paintings imagining a journey from forest and garden to water, which stands for purification, renewal, and coexistence of people and nature.",
+    "ko": "숲과 정원에서 물로 이어지는 여정을 상상한 회화 18점을 선보입니다. 물을 정화와 회복의 매개로 삼아 사람과 자연의 공존을 그립니다."
+   }
   },
   {
    "id": "doosan-dec",
@@ -1506,7 +1734,11 @@
     "ko": "구동희, 깃발옆차기, 소민경, 송민정, 이민선"
    },
    "start": "2026-12-09",
-   "end": "2027-01-30"
+   "end": "2027-01-30",
+   "blurb": {
+    "en": "Five artists and teams fill a gallery staged like a film set with stories told through detours, repetition and concealment.",
+    "ko": "영화 세트처럼 꾸민 전시장에서 작가 5인(팀)이 돌아가고 반복하고 숨기는 방식으로 서로 다른 이야기를 펼칩니다."
+   }
   },
   {
    "id": "songeun-award26",
@@ -1528,7 +1760,11 @@
     "ko": "본선 진출 작가 20인"
    },
    "start": "2026-12-16",
-   "end": "2027-02-20"
+   "end": "2027-02-20",
+   "blurb": {
+    "en": "New works by 20 finalists, selected from 702 applicants, in painting, sculpture, installation, video, sound, and other media.",
+    "ko": "지원자 702명 중 선정된 최종 후보 20명의 신작을 선보입니다. 회화, 조각, 설치, 영상, 사운드 등 다양한 매체의 작품이 나옵니다."
+   }
   },
   {
    "id": "shinsegae-leesangwon",
@@ -1550,7 +1786,11 @@
     "ko": "이상원"
    },
    "start": "2026-11-11",
-   "end": "2027-01-26"
+   "end": "2027-01-26",
+   "blurb": {
+    "en": "Paintings of the sea, forests and crowded ski slopes follow how light changes with the seasons.",
+    "ko": "바다와 숲길, 스키장의 사람들을 그린 회화로 계절마다 달라지는 빛과 풍경을 담았습니다."
+   }
   },
   {
    "id": "spaceisu-loadingzone",
@@ -1616,7 +1856,11 @@
     "ko": "박승모"
    },
    "start": "2026-11-27",
-   "end": "2027-01-30"
+   "end": "2027-01-30",
+   "blurb": {
+    "en": "A stainless steel and lighting installation of rectangular metal structures with light leaking through the gaps, exploring presence and absence.",
+    "ko": "스테인리스 스틸과 조명으로 만든 설치 작업을 선보입니다. 직사각형 금속 구조물 틈새로 새어 나오는 빛으로 존재와 부재를 이야기합니다."
+   }
   },
   {
    "id": "smp-diffusion",
@@ -1639,7 +1883,11 @@
    },
    "start": "2026-11-25",
    "end": "2027-03-21",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "158 works by six photographers trace how photography became an art form in Korea after 1945, with some of Chung Hee-sup's film printed for the first time.",
+    "ko": "사진작가 6인의 작품 158점으로 해방 이후 한국 사진이 예술로 자리 잡은 과정을 살펴봅니다. 정희섭의 필름 일부는 새로 인화해 처음 공개합니다."
+   }
   },
   {
    "id": "duarte-kimhyunjin",
@@ -1661,7 +1909,11 @@
     "ko": "김현진"
    },
    "start": "2026-11-15",
-   "end": "2027-01-16"
+   "end": "2027-01-16",
+   "blurb": {
+    "en": "A solo show about babo, the Korean word for fool, seen here as the part of us that laughs and cries without calculation.",
+    "ko": "계산 없이 웃고 우는 우리 안의 여린 부분을 '바보'라고 부르는 작가의 개인전입니다."
+   }
   },
   {
    "id": "whitestone-hashizume",
@@ -1683,7 +1935,11 @@
     "ko": "하시즈메 유야"
    },
    "start": "2026-12-06",
-   "end": "2027-01-24"
+   "end": "2027-01-24",
+   "blurb": {
+    "en": "Monochrome eyewater paintings of figures shedding a single tear, a large-scale painting, and painted stools made for the artist's cat.",
+    "ko": "한 방울의 눈물을 흘리는 인물을 그린 단색 배경의 아이워터 연작과 대형 회화, 작가의 고양이를 위해 만든 그림 스툴을 선보입니다."
+   }
   },
   {
    "region": "euljiro",
@@ -1706,7 +1962,11 @@
    },
    "start": "2026-12-11",
    "end": "2027-01-30",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "A fictional mathematician counts down humanity's remaining time in a video that turns his voice into Morse code, shown with works in cow blood, pig fat and plant dye.",
+    "ko": "인류에게 남은 시간을 계산하는 가상의 수학자가 주인공입니다. 목소리가 모스 부호로 바뀌는 영상과 소의 피, 돼지기름, 식물 색소를 쓴 작업을 선보입니다."
+   }
   },
   {
    "id": "ranee-venue",
@@ -1766,7 +2026,11 @@
     "ko": "김윤환"
    },
    "start": "2026-12-04",
-   "end": "2027-02-13"
+   "end": "2027-02-13",
+   "blurb": {
+    "en": "Curved wooden tables, cabinets, lights and mirrors by an art furniture maker are arranged together as a house.",
+    "ko": "아트퍼니처 작가가 곡선 유닛을 반복해 만든 테이블과 캐비닛, 조명, 거울을 하나의 집처럼 구성했습니다."
+   }
   },
   {
    "id": "gallthes-venue",
@@ -1895,7 +2159,11 @@
     "ko": "안정주"
    },
    "start": "2026-11-28",
-   "end": "2027-01-16"
+   "end": "2027-01-16",
+   "blurb": {
+    "en": "Sound and video works, including AI-generated images, on a world just before disaster: a hovering kestrel, a falling rock, an endless countdown.",
+    "ko": "재난 직전의 불안한 세계를 소리와 영상, AI 이미지로 다룹니다. 공중에 멈춘 황조롱이, 굴러떨어지는 바위, 끝나지 않는 카운트다운이 나옵니다."
+   }
   },
   {
    "id": "yunhouse-venue",
@@ -2015,7 +2283,11 @@
     "ko": "표기식"
    },
    "start": "2026-09-23",
-   "end": "2027-03-01"
+   "end": "2027-03-01",
+   "blurb": {
+    "en": "More than 460 photographs and videos, mainly of Han River light, arranged as a single day from dawn to night.",
+    "ko": "한강 윤슬과 노을을 비롯한 사진과 영상 460여 점을 새벽부터 밤까지 하루의 흐름으로 구성했습니다."
+   }
   },
   {
    "id": "gs-yongsan-walls",
@@ -2038,7 +2310,11 @@
     "ko": "브래드 월스"
    },
    "start": "2026-09-11",
-   "end": "2027-03-01"
+   "end": "2027-03-01",
+   "blurb": {
+    "en": "More than 130 large-scale works across six zones show everyday movements such as ballet, artistic swimming and tennis photographed from directly overhead.",
+    "ko": "발레, 아티스틱 스위밍, 테니스 같은 일상의 움직임을 머리 위에서 촬영한 대형 작품 130점 이상을 여섯 개 구역에 선보입니다. 인체가 도형이 되고 사람 사이의 공간이 리듬이 되는 장면을 담았습니다."
+   }
   },
   {
    "id": "coreana-venue",
@@ -2111,7 +2387,11 @@
     "ko": "알렉스 카츠"
    },
    "start": "2027-01-21",
-   "end": "2027-03-06"
+   "end": "2027-03-06",
+   "blurb": {
+    "en": "A solo show by the American painter known for large, flat portraits and landscapes.",
+    "ko": "크고 평면적인 인물화와 풍경화로 알려진 미국 화가의 개인전입니다."
+   }
   },
   {
    "id": "lehmann-binion",
@@ -2133,7 +2413,11 @@
     "ko": "맥아더 비니언"
    },
    "start": "2027-01-14",
-   "end": "2027-03-06"
+   "end": "2027-03-06",
+   "blurb": {
+    "en": "Nine paintings and three works on paper, all from 2026, layer oil stick grids over the artist's old address books and family photographs.",
+    "ko": "2026년에 만든 회화 9점과 종이 작업 3점을 선보입니다. 작가의 옛 주소록과 가족사진 조각 위에 오일스틱으로 격자를 쌓아 올렸습니다."
+   }
   },
   {
    "id": "sangheeut-tree",
@@ -2155,7 +2439,11 @@
     "ko": "강동훈, 김신영, 김주상, 김춘미, 김해미, 김현진, 박민하, 손지형, 원민영, 이빈소연, 이산오, 이안하, 이은새, 이은실, 이지수, 조이솝, 정이지, 정지윤, 최은성, 최윤희, Adytria Negara, Aurora Arazzi, BBK (장종완 x 장준호), Xi Jiu"
    },
    "start": "2026-12-11",
-   "end": "2027-01-02"
+   "end": "2027-01-02",
+   "blurb": {
+    "en": "A year-end group show of 24 artists and teams from Korea and abroad in Haebangchon.",
+    "ko": "국내외 작가 24인(팀)이 참여하는 해방촌의 연말 단체전입니다."
+   }
   },
   {
    "id": "gs-hannam-erem",
@@ -2178,7 +2466,11 @@
     "ko": "티보 에렘"
    },
    "start": "2026-12-11",
-   "end": "2027-05-16"
+   "end": "2027-05-16",
+   "blurb": {
+    "en": "A ticketed show by the French illustrator known for finely detailed drawings of buildings.",
+    "ko": "건물을 세밀하게 그리는 것으로 알려진 프랑스 일러스트레이터의 유료 전시입니다."
+   }
   },
   {
    "id": "gs-east-bluelock",
@@ -2201,7 +2493,11 @@
     "ko": "블루 록(애니메이션)"
    },
    "start": "2026-12-18",
-   "end": "2027-03-17"
+   "end": "2027-03-17",
+   "blurb": {
+    "en": "A ticketed exhibition on the Japanese soccer anime Blue Lock.",
+    "ko": "일본 축구 애니메이션 <블루 록>을 다루는 유료 전시입니다."
+   }
   },
   {
    "id": "gs-east-lookback",
@@ -2224,7 +2520,11 @@
     "ko": "오시야마 키요타카"
    },
    "start": "2026-12-18",
-   "end": "2027-03-17"
+   "end": "2027-03-17",
+   "blurb": {
+    "en": "How director Kiyotaka Oshiyama and his team turned Tatsuki Fujimoto's manga Look Back into an animated film.",
+    "ko": "후지모토 타츠키의 만화 <룩백>이 오시야마 키요타카 감독의 애니메이션이 되기까지의 과정을 보여줍니다."
+   }
   },
   {
    "id": "namseoul-adaptation",
@@ -2247,7 +2547,11 @@
    },
    "start": "2026-12-09",
    "end": "2027-04-11",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "Nineteen works in painting, sculpture, video and an interactive game look at how people and technologies such as AI, robots and gene editing change each other.",
+    "ko": "회화, 조각, 영상, 인터랙티브 게임 등 19점으로 인공지능과 로봇, 유전자 편집 같은 기술과 인간이 서로를 바꾸는 과정을 살펴봅니다."
+   }
   },
   {
    "id": "suma-leeyoungil",
@@ -2270,7 +2574,11 @@
    },
    "start": "2026-11-26",
    "end": "2027-03-07",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "Unreleased works from the artist's Suwon years, representative colored paintings, and about 40 archival items such as catalogs and photographs.",
+    "ko": "수원 시기의 미공개 작품과 대표작, 도록과 신문 기사, 사진 등 아카이브 자료 40여 점을 선보입니다. 근대 채색화 작가로 다시 살펴봅니다."
+   }
   },
   {
    "id": "smp-closeeyes",
@@ -2292,7 +2600,11 @@
     "ko": "김규식, 김근원, 박현진, 성의석, 양승원, 이의록, 정승원"
    },
    "start": "2026-12-18",
-   "end": "2027-04-04"
+   "end": "2027-04-04",
+   "blurb": {
+    "en": "174 works by seven artists ask what a photograph is, from prints made without a camera and a black hole image to generative AI and photos developed with scent.",
+    "ko": "작가 7인의 174점으로 사진이란 무엇인지 묻습니다. 카메라 없이 만든 사진과 블랙홀 이미지, 생성형 AI, 향으로 만든 사진이 나옵니다."
+   }
   },
   {
    "id": "semass-dawood",
@@ -2315,7 +2627,11 @@
    },
    "start": "2026-12-03",
    "end": "2027-02-28",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "About 40 paintings, textiles, films and VR works by the London artist on the sea, migration and climate, with the final part of his 10-film Leviathan Cycle.",
+    "ko": "런던 작가가 바다와 이주, 기후를 다룬 회화, 직물, 영상, VR 등 40여 점을 선보입니다. 10부작 영상 <리바이어던 사이클>의 완결편도 나옵니다."
+   }
   },
   {
    "id": "hakgojae-leejinyong",
@@ -2338,7 +2654,11 @@
    },
    "start": "2026-12-16",
    "end": "2027-01-16",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "Eighty-eight hyperrealistic paintings of worn books, faded light bulbs and old trunks, mixing close observation with memory.",
+    "ko": "표지가 바스러진 책과 빛바랜 전구, 낡은 트렁크를 극사실로 그린 회화 88점을 선보입니다. 관찰에 기억과 상상을 더했습니다."
+   }
   },
   {
    "id": "kumho-drawing",
@@ -2361,7 +2681,11 @@
    },
    "start": "2026-12-18",
    "end": "2027-01-31",
-   "unofficialEn": true
+   "unofficialEn": true,
+   "blurb": {
+    "en": "Seven artists show how drawing now includes erasing, copying and moving images on screen; the last curated show before the museum closes in July 2027.",
+    "ko": "화면에서 지우고 복제하고 옮기는 일까지 드로잉으로 보는 작가 7인의 전시입니다. 2027년 7월 운영을 마치는 금호미술관의 마지막 기획전입니다."
+   }
   },
   {
    "id": "whitecube-almond",
@@ -2383,7 +2707,11 @@
     "ko": "대런 아몬드"
    },
    "start": "2027-01-20",
-   "end": "2027-03-06"
+   "end": "2027-03-06",
+   "blurb": {
+    "en": "New works by the British artist, whose paintings, photographs and sculptures deal with time and memory, 30 years after his first show with the gallery.",
+    "ko": "회화와 사진, 조각으로 시간과 기억을 다뤄 온 영국 작가의 신작전입니다. 이 갤러리에서 첫 전시를 연 지 30년이 되는 해입니다."
+   }
   },
   {
    "id": "chapterii-collection",
@@ -2395,17 +2723,155 @@
    },
    "lat": 37.5617,
    "lng": 126.9236,
-   "url": "https://www.chapterii.org",
+   "url": "https://chapterii.org/exhibitions/90-short-form-bae-yoon-hwan-rosa-loy-koen-van-den/",
    "title": {
-    "en": "Chapter II Collection Exhibition",
-    "ko": "챕터투 소장품전"
+    "en": "Short Form",
+    "ko": "Short Form"
    },
    "artists": {
-    "en": "Collection exhibition",
-    "ko": "소장품전"
+    "en": "Bae Yoon Hwan, Rosa Loy, Koen van den Broek",
+    "ko": "배윤환, 로사 로이, 쿤 판 덴 브룩"
    },
    "start": "2027-01-27",
-   "end": "2027-03-20"
+   "end": "2027-03-20",
+   "blurb": {
+    "en": "A three-person show by painters from Korea, Germany and Belgium.",
+    "ko": "한국과 독일, 벨기에 출신 화가 세 사람의 전시입니다."
+   }
+  },
+  {
+   "id": "craft-equinox",
+   "region": "samcheong",
+   "type": "museum",
+   "venue": {
+    "en": "Seoul Museum of Craft Art",
+    "ko": "서울공예박물관"
+   },
+   "lat": 37.5765,
+   "lng": 126.9836,
+   "url": "https://craftmuseum.seoul.go.kr/main",
+   "title": {
+    "en": "Equinox: Autumn_Spring",
+    "ko": "에퀴녹스: 추분_춘분"
+   },
+   "artists": {
+    "en": "Chang Eungbok",
+    "ko": "장응복"
+   },
+   "start": "2026-09-22",
+   "end": "2027-03-07",
+   "unofficialEn": true,
+   "blurb": {
+    "en": "More than 400 works by a pioneering Korean textile designer, from 100-odd patterns to paper, lighting, furniture and rooms. Free admission.",
+    "ko": "한국 1세대 텍스타일 디자이너의 40년 작업을 400여 점으로 돌아봅니다. 무늬 100여 종이 한지, 조명, 가구, 공간으로 이어집니다. 무료입니다."
+   }
+  },
+  {
+   "id": "craft-andong",
+   "region": "samcheong",
+   "type": "museum",
+   "venue": {
+    "en": "Seoul Museum of Craft Art",
+    "ko": "서울공예박물관"
+   },
+   "lat": 37.5765,
+   "lng": 126.9836,
+   "url": "https://craftmuseum.seoul.go.kr/main",
+   "title": {
+    "en": "Andong Palace: Layers of Time",
+    "ko": "안동별궁, 시간의 겹"
+   },
+   "artists": {
+    "en": "Collection and archival exhibition",
+    "ko": "공예품·자료전"
+   },
+   "start": "2026-04-28",
+   "end": "2027-08-29",
+   "unofficialEn": true,
+   "blurb": {
+    "en": "Textiles and paper crafts tell the story of the royal wedding palace that once stood on the museum's site, from Joseon to the Korean Empire. Free admission.",
+    "ko": "박물관 자리에 있던 안동별궁의 기억을 직물과 종이 공예로 풀어냅니다. 조선에서 대한제국으로 넘어가는 시대를 살펴봅니다. 무료입니다."
+   }
+  },
+  {
+   "id": "soma-landscape",
+   "region": "gangnam",
+   "type": "museum",
+   "venue": {
+    "en": "SOMA Museum of Art, Building 1, Olympic Park",
+    "ko": "소마미술관 1관(올림픽공원)"
+   },
+   "lat": 37.5165,
+   "lng": 127.1195,
+   "url": "https://soma.kspo.or.kr/",
+   "title": {
+    "en": "From Commemoration to Landscape",
+    "ko": "기념에서 풍경으로"
+   },
+   "artists": {
+    "en": "Kim Chung-up, Moon Shin, Choi Jeong Hwa, César, Bertrand Lavier and others",
+    "ko": "김중업, 문신, 박미나, 백금남, 최정화, 세자르 발다치니, 베르트랑 라비에 외"
+   },
+   "start": "2026-10-17",
+   "end": "2027-02-14",
+   "unofficialEn": true,
+   "blurb": {
+    "en": "About 100 drawings, sculptures, films and plans on how the sculpture park built for the 1988 Seoul Olympics became part of the city's landscape.",
+    "ko": "88서울올림픽을 기념해 만든 조각공원이 오늘의 풍경이 되기까지를 드로잉과 입체, 영상, 도면 등 100여 점으로 살펴봅니다."
+   }
+  },
+  {
+   "id": "soma-gardens",
+   "region": "gangnam",
+   "type": "museum",
+   "venue": {
+    "en": "SOMA Museum of Art, Building 2, Olympic Park",
+    "ko": "소마미술관 2관(올림픽공원)"
+   },
+   "lat": 37.5175,
+   "lng": 127.1165,
+   "url": "https://soma.kspo.or.kr/",
+   "title": {
+    "en": "Clusters: Six Gardens",
+    "ko": "군락: 여섯 개의 뜰"
+   },
+   "artists": {
+    "en": "Works from the MMCA Art Bank",
+    "ko": "국립현대미술관 미술은행 소장품"
+   },
+   "start": "2026-10-09",
+   "end": "2027-05-30",
+   "unofficialEn": true,
+   "blurb": {
+    "en": "About 80 sculptures, installations and media works from the national Art Bank collection, arranged as six gardens.",
+    "ko": "국립현대미술관 미술은행과 정부미술은행 소장품 80여 점을 여섯 개의 뜰로 나누어 선보입니다. 조각, 설치, 미디어 작업이 중심입니다."
+   }
+  },
+  {
+   "id": "baik-supermarket",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "BAIK Seoul",
+    "ko": "백아트 서울"
+   },
+   "lat": 37.57915,
+   "lng": 126.98311,
+   "url": "https://baikart.com/good-goods-supermarket/",
+   "title": {
+    "en": "Good Goods Supermarket",
+    "ko": "Good Goods Supermarket"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-12-09",
+   "end": "2027-02-27",
+   "blurb": {
+    "en": "The gallery turns into a supermarket where artists play with everyday goods and how things are made, sold and used.",
+    "ko": "갤러리가 슈퍼마켓으로 변합니다. 작가들이 일상의 물건을 재료 삼아 만들고 사고 쓰는 방식을 다시 봅니다."
+   }
   }
  ]
 }

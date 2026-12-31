@@ -525,6 +525,14 @@
    ],
    "source": "https://sangheeut.net/About-sangheeut",
    "checked": "2026-12-18"
+  },
+  {
+   "venue": "Seoul Museum of Craft Art",
+   "closed": [
+    1
+   ],
+   "source": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=75628",
+   "checked": "2026-12-31"
   }
  ]
 }
