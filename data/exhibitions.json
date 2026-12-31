@@ -548,7 +548,7 @@
    }
   },
   {
-   "id": "whanki-highlights",
+   "id": "whanki-between",
    "region": "pyeongchang",
    "type": "museum",
    "venue": {
@@ -558,16 +558,19 @@
    "lat": 37.5935,
    "lng": 126.967,
    "url": "https://whankimuseum.org",
-   "title": {
-    "en": "WHANKI MUSEUM Highlights II",
-    "ko": "환기미술관 하이라이트 II"
+   "between": true,
+   "headline": {
+    "en": "Reopens Mar. 30, 2027",
+    "ko": "2027년 3월 30일 다시 개관 예정"
    },
-   "artists": {
-    "en": "Kim Whanki",
-    "ko": "김환기"
+   "status": {
+    "en": "Closed until spring",
+    "ko": "봄까지 휴관"
    },
-   "start": null,
-   "end": "2026-12-31"
+   "note": {
+    "en": "The museum is closed between exhibitions. Shows planned for March 30 to Aug. 1, 2027, include unseen drawings by Kim Whanki. Plans may change.",
+    "ko": "전시 준비로 휴관합니다. 2027년 3월 30일부터 8월 1일까지 김환기의 미공개 드로잉 등을 선보일 예정입니다. 일정은 바뀔 수 있습니다."
+   }
   },
   {
    "id": "parkseobo-dodinh",
@@ -1812,7 +1815,11 @@
     "ko": "신석호, 양윤화"
    },
    "start": "2026-11-14",
-   "end": "2027-01-29"
+   "end": "2027-01-29",
+   "blurb": {
+    "en": "Two artists make sculpture with their bodies: one rolls a huge welded steel frame with his own weight, the other lifts and swells colorful chiffon.",
+    "ko": "몸의 움직임으로 조각을 만드는 2인전입니다. 신석호는 체중으로 거대한 철제 구조물을 굴리고, 양윤화는 색색의 쉬폰 천을 들어 올려 부풀립니다."
+   }
   },
   {
    "id": "shinsegaecheongdam-jullien",
@@ -1834,7 +1841,11 @@
     "ko": "장 줄리앙"
    },
    "start": "2026-12-03",
-   "end": "2027-01-05"
+   "end": "2027-01-05",
+   "blurb": {
+    "en": "About 70 paintings and metal sculptures by the French artist, inspired by drawing and making toys with his sons, Lou and Hugo. Free admission.",
+    "ko": "프랑스 작가가 두 아들 루, 휴고와 그림을 그리고 장난감을 만들며 얻은 영감으로 만든 회화와 금속 조각 70여 점을 선보입니다. 무료입니다."
+   }
   },
   {
    "id": "wooson-parkseungmo",
@@ -2110,17 +2121,21 @@
    },
    "lat": 37.5385,
    "lng": 127.004,
-   "url": "http://thisweekendroom.com",
+   "url": "http://thisweekendroom.com/study-of-tomorrows/",
    "title": {
     "en": "Study of Tomorrows",
     "ko": "외피의 발생"
    },
    "artists": {
     "en": "Moon Mean",
-    "ko": "Moon Mean"
+    "ko": "문민"
    },
    "start": "2026-12-03",
-   "end": "2027-01-09"
+   "end": "2027-01-09",
+   "blurb": {
+    "en": "A former tattooist paints on paper he makes by hand from pulp. Some works leave the wall and stand on their own like hollow shells.",
+    "ko": "문신사로 일했던 작가가 종이죽을 직접 반죽해 만든 화면에 그림을 그립니다. 일부 작품은 벽에서 내려와 껍질처럼 홀로 섭니다."
+   }
   },
   {
    "id": "foundry-venue",
