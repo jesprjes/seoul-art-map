@@ -106,6 +106,8 @@ main { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); a
 .region h2 { font-family: var(--display); font-weight: 400; font-size: 26px; margin: 18px 0 2px; display: flex; align-items: baseline; gap: 10px; }
 html[lang="ko"] .region h2 { font-family: "Nanum Gothic", "Apple SD Gothic Neo", sans-serif; font-weight: 600; font-size: 20px; }
 .region h2 small { font-family: var(--body); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.region h2 .alink { text-decoration: none; }
+.region h2 .alink:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .region .area { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
 html[lang="ko"] .region .area { text-transform: none; letter-spacing: 0; }
 .cards { display: grid; gap: 10px; margin-top: 10px; }
@@ -794,7 +796,7 @@ footer .by a { color: inherit; white-space: nowrap; }
         return D(a.end) - D(b.end);
       });
       var sec = document.createElement("section"); sec.className = "region"; sec.id = "r-" + r.id;
-      sec.innerHTML = '<div class="area">' + (r.area === "route" ? t.rt_word : r.area === "seoul" ? t.seoul : t.gyeonggi) + "</div><h2>" + esc(r[L]) + " <small>" + items.length + "</small></h2>";
+      sec.innerHTML = '<div class="area">' + (r.area === "route" ? t.rt_word : r.area === "seoul" ? t.seoul : t.gyeonggi) + "</div><h2>" + areaLink(r, L) + " <small>" + items.length + "</small></h2>";
       var cards = document.createElement("div"); cards.className = "cards";
       items.forEach(function (e) {
         var a = document.createElement("article");
@@ -1053,13 +1055,19 @@ footer .by a { color: inherit; white-space: nowrap; }
     }
   }
 
+  // Neighborhood pages (/hannam/, /ko/hannam/) are built by build.py.
+  function areaLink(r, L) {
+    if (!window.AREA_PAGES || window.AREA_PAGES.indexOf(r.id) < 0 || window.DEFAULT_REGION === r.id) return esc(r[L]);
+    return '<a class="alink" href="' + (window.DATA_BASE || "") + (L === "ko" ? "ko/" : "") + r.id + '/">' + esc(r[L]) + "</a>";
+  }
+
   // ---------- render ----------
   function render() {
     var L = state.lang, t = T[L];
     document.documentElement.lang = L;
-    document.title = L === "ko" ? "서울 전시 지도: 서울 갤러리·미술관 전시 일정 | Seoul Art On View" : "Seoul Art On View: Art Map of Galleries, Museums & Exhibitions";
+    document.title = (window.PAGE && window.PAGE[L].title) || t.title;
     document.getElementById("h-title").textContent = t.title;
-    document.getElementById("h-sub").innerHTML = (t.kname ? '<strong class="kname">' + t.kname + "</strong>" : "") + t.sub;
+    document.getElementById("h-sub").innerHTML = (window.PAGE && window.PAGE[L].sub) || ((t.kname ? '<strong class="kname">' + t.kname + "</strong>" : "") + t.sub);
     document.getElementById("l-en").setAttribute("aria-current", L === "en" ? "true" : "false");
     document.getElementById("l-ko").setAttribute("aria-current", L === "ko" ? "true" : "false");
     document.getElementById("stamp").textContent = t.updated + " " + fmt(D(DATA.updated), L);
@@ -1157,9 +1165,10 @@ footer .by a { color: inherit; white-space: nowrap; }
     ((res[3] && res[3].venues) || []).forEach(function (h) { if (h && h.venue && h.closed) HOURS[h.venue] = h; });
     state.lang = readHash();
     importFromUrl();
+    if (window.DEFAULT_REGION && !state.route && state.mark === "all") state.region = window.DEFAULT_REGION;
     buildMap();
     render();
-    zoomTo(boundsFor("all"), false);
+    zoomTo(boundsFor(state.region), false);
   }).catch(function () {
     document.getElementById("list").innerHTML = '<p class="empty">Could not load exhibition data. Reload the page to try again.</p>';
   });
