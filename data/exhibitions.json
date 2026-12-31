@@ -2538,7 +2538,7 @@
    "lng": 126.9818,
    "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1614453",
    "title": {
-    "en": "Dynamics of Adaptation",
+    "en": "Plastic Dynamics",
     "ko": "적응의 역학"
    },
    "artists": {
@@ -2547,7 +2547,6 @@
    },
    "start": "2026-12-09",
    "end": "2027-04-11",
-   "unofficialEn": true,
    "blurb": {
     "en": "Nineteen works in painting, sculpture, video and an interactive game look at how people and technologies such as AI, robots and gene editing change each other.",
     "ko": "회화, 조각, 영상, 인터랙티브 게임 등 19점으로 인공지능과 로봇, 유전자 편집 같은 기술과 인간이 서로를 바꾸는 과정을 살펴봅니다."
@@ -2627,7 +2626,6 @@
    },
    "start": "2026-12-03",
    "end": "2027-02-28",
-   "unofficialEn": true,
    "blurb": {
     "en": "About 40 paintings, textiles, films and VR works by the London artist on the sea, migration and climate, with the final part of his 10-film Leviathan Cycle.",
     "ko": "런던 작가가 바다와 이주, 기후를 다룬 회화, 직물, 영상, VR 등 40여 점을 선보입니다. 10부작 영상 <리바이어던 사이클>의 완결편도 나옵니다."

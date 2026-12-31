@@ -26,12 +26,13 @@ def fmt(d):
     return dt.strftime("%b. %-d, %Y").replace("May.", "May").replace("Jun.", "June").replace("Jul.", "July").replace("Sep.", "Sept.").replace("Mar.", "March").replace("Apr.", "April")
 
 
-def keep_blurbs():
-    """Descriptions are kept in data/blurbs.json by record id, so an update that
-    drops a record's "blurb" gets it back here. Lists current shows without one."""
-    dp, bp = os.path.join(ROOT, "data/exhibitions.json"), os.path.join(ROOT, "data/blurbs.json")
+def keep_blurbs(folder, indent):
+    """Descriptions are kept in blurbs.json by record id, so an update that drops
+    a record's "blurb" gets it back here. Lists current shows without one."""
+    dp, bp = os.path.join(ROOT, folder, "exhibitions.json"), os.path.join(ROOT, folder, "blurbs.json")
     data = json.load(open(dp, encoding="utf-8"))
     store = json.load(open(bp, encoding="utf-8")) if os.path.exists(bp) else {}
+    today = datetime.date.today().isoformat()
     restored, missing = [], []
     for x in data["exhibitions"]:
         if x.get("between"):
@@ -41,18 +42,19 @@ def keep_blurbs():
         elif x["id"] in store:
             x["blurb"] = store[x["id"]]
             restored.append(x["id"])
-        else:
+        elif x["end"] >= today:
             missing.append(x["id"])
     json.dump(store, open(bp, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
     if restored:
-        json.dump(data, open(dp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        print("Descriptions restored:", ", ".join(restored))
+        json.dump(data, open(dp, "w", encoding="utf-8"), ensure_ascii=False, indent=indent)
+        print(folder, "descriptions restored:", ", ".join(restored))
     if missing:
-        print("Shows without a description (blurb):", ", ".join(missing))
+        print(folder, "shows without a description (blurb):", ", ".join(missing))
 
 
 def main():
-    keep_blurbs()
+    keep_blurbs("data", 1)
+    keep_blurbs("korea/data", 2)
     data = json.load(open(os.path.join(ROOT, "data/exhibitions.json"), encoding="utf-8"))
     tpl = open(os.path.join(ROOT, "template.html"), encoding="utf-8").read()
     updated = data.get("updated") or datetime.date.today().isoformat()
