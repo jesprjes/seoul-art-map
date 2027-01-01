@@ -2285,8 +2285,8 @@
     "en": "Groundseesaw Central (3F Grand Central, 14 Sejong-daero)",
     "ko": "그라운드시소 센트럴(세종대로 14 그랜드센트럴 3층)"
    },
-   "lat": 37.5561,
-   "lng": 126.9753,
+   "lat": 37.5579,
+   "lng": 126.9744,
    "url": "https://groundseesaw.co.kr",
    "title": {
     "en": "Pyo Gi-sik: How Did the Light Fall to Sparkle So Differently",
@@ -3622,9 +3622,9 @@
     "en": "Gana Art Dosan",
     "ko": "가나아트 도산"
    },
-   "lat": null,
-   "lng": null,
-   "url": "https://www.ganaart.com/exhibition/hiroshi-sugito/",
+   "lat": 37.5243,
+   "lng": 127.0352,
+   "url": "https://www.ganaart.com/exhibition/hiroshi-sugito-2/",
    "id": "ganadosan-sugito",
    "title": {
     "en": "placing the apples",
@@ -3637,8 +3637,8 @@
    "start": "2027-01-15",
    "end": "2027-02-21",
    "blurb": {
-    "en": "The opening show of the gallery's Dosan space: spare paintings of small houses, fruit and short lines by a painter trained in nihonga.",
-    "ko": "가나아트 도산의 개관전입니다. 일본화를 배운 작가가 작은 집, 과일, 짧은 선을 간결하게 그린 회화를 선보입니다."
+    "en": "The opening show of the gallery's Dosan space: spare paintings of small houses and fruit. The street address is not posted yet; the pin marks the Dosan Park area.",
+    "ko": "가나아트 도산의 개관전으로, 작은 집과 과일을 간결하게 그린 회화를 선보입니다. 상세 주소는 아직 공개 전이라 지도에는 도산공원 일대로 표시했습니다."
    }
   },
   {
@@ -4076,32 +4076,41 @@
    "region": "hannam",
    "type": "gallery",
    "venue": {
-    "en": "Gana Art Hannam",
-    "ko": "가나아트 한남"
+    "en": "Gana Art Hannam, B1, 54 Jangmun-ro",
+    "ko": "가나아트 한남(장문로 54, 지하 1층)"
    },
-   "lat": 37.5372,
-   "lng": 127.006,
-   "url": null,
+   "lat": 37.5266,
+   "lng": 126.9957,
+   "url": "https://www.ganaart.com/",
    "note": {
     "en": "Last show: Lost Things Wait to Be Found (Oct. 30 – Dec. 1, 2026).",
     "ko": "직전 전시: <유실물은 스스로 발견되지 않는다>(2026.10.30–12.1)"
    }
   },
   {
-   "id": "sarubia-venue",
-   "between": true,
+   "id": "sarubia-moonmilk",
    "region": "samcheong",
    "type": "nonprofit",
    "venue": {
-    "en": "Project Space SARUBIA",
-    "ko": "프로젝트 스페이스 사루비아"
+    "en": "Project Space SARUBIA, B1, 4 Jahamun-ro 16-gil",
+    "ko": "프로젝트 스페이스 사루비아(자하문로16길 4, 지하)"
    },
-   "lat": 37.5818,
-   "lng": 126.9716,
-   "url": "http://www.sarubia.org",
-   "note": {
-    "en": "Last show: 2026 Studio Project 3: Junyeul Ryu × Sunmin Park (Nov. 13 – Dec. 3, 2026).",
-    "ko": "직전 전시: <2026 스튜디오 프로젝트 3: 류준열×박선민>(2026.11.13–12.3)"
+   "lat": 37.5815,
+   "lng": 126.9714,
+   "url": "https://sarubia.org/278",
+   "title": {
+    "en": "Moonmilk",
+    "ko": "달과 우유"
+   },
+   "artists": {
+    "en": "Seeun Kim, Hyunjung Kim",
+    "ko": "김세은, 김현정"
+   },
+   "start": "2026-12-16",
+   "end": "2027-01-07",
+   "blurb": {
+    "en": "15 oil paintings by two painters paired as mentor and mentee. Caves, bones and mushrooms shift between the inside of the body and outer space.",
+    "ko": "멘토와 신진 작가로 만난 두 화가의 유화 15점입니다. 동굴, 뼈, 버섯 같은 형상이 몸속과 우주 풍경을 오갑니다."
    }
   },
   {
