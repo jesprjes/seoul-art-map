@@ -2244,7 +2244,7 @@
    }
   },
   {
-   "id": "cda-venue",
+   "id": "cda-nocturne",
    "region": "seongsu",
    "type": "gallery",
    "venue": {
@@ -2253,11 +2253,20 @@
    },
    "lat": 37.5439,
    "lng": 127.0572,
-   "url": null,
-   "between": true,
-   "note": {
-    "en": "Last show: Becoming (Sept. 18 – Oct. 17, 2026).",
-    "ko": "직전 전시: <Becoming>(2026.9.18–10.17)"
+   "url": "https://www.cdagallery.kr/ko/exhibitions/nocturne-in-black",
+   "title": {
+    "en": "NOCTURNE: In Black",
+    "ko": "NOCTURNE: In Black"
+   },
+   "artists": {
+    "en": "Goyoson, Eunsan Kwon, Chansong Kim and others",
+    "ko": "고요손, 권은산, 김찬송, 송이현진, 오하은, 윤미선, 주유진"
+   },
+   "start": "2026-12-23",
+   "end": "2027-01-23",
+   "blurb": {
+    "en": "A group show by seven artists in Seongsu. Open Wed–Sat, 1–6 p.m.",
+    "ko": "작가 7인이 참여하는 성수동 단체전입니다. 수–토 13:00–18:00에 엽니다."
    }
   },
   {
@@ -4184,18 +4193,18 @@
   {
    "id": "willingndealing-venue",
    "between": true,
-   "region": "samcheong",
+   "region": "hannam",
    "type": "nonprofit",
    "venue": {
-    "en": "Space Willing N Dealing",
-    "ko": "스페이스 윌링앤딜링"
+    "en": "Space Willing N Dealing, 4F, 5 Hoenamu-ro 6-gil (Gyeongnidan)",
+    "ko": "스페이스 윌링앤딜링(회나무로6길 5, 4층, 경리단)"
    },
-   "lat": 37.5805,
-   "lng": 126.9705,
-   "url": null,
+   "lat": 37.5387,
+   "lng": 126.9888,
+   "url": "https://www.willingndealing.org/a-changsungeun2026",
    "note": {
-    "en": "Last show: Take Time to See White (Oct. 29 – Nov. 21, 2026).",
-    "ko": "직전 전시: <Take Time to See White>(2026.10.29–11.21)"
+    "en": "Last show: Chang Seungeun, Take Time to See White (Oct. 29 – Nov. 21, 2026). Tue–Sat 11 a.m.–6 p.m.",
+    "ko": "직전 전시: 장성은 <Take Time to See White>(2026.10.29–11.21). 화–토 11:00–18:00"
    }
   },
   {
@@ -4390,6 +4399,19 @@
     "en": "Last show: Hun Chung Lee, Home + Traces of Journeys (Dec. 3 – 17, 2026). Tue–Sat 11 a.m.–6 p.m. Free admission.",
     "ko": "직전 전시: 이헌정 <집 + 여행의 흔적>(2026.12.3–12.17). 화–토 11:00–18:00, 무료 관람"
    }
+  },
+  {
+   "id": "gananamsan-venue",
+   "between": true,
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Gana Art Namsan, Lobby, Grand Hyatt Seoul, 322 Sowol-ro",
+    "ko": "가나아트 남산(소월로 322, 그랜드 하얏트 서울 로비층)"
+   },
+   "lat": 37.5395,
+   "lng": 126.9978,
+   "url": "https://www.ganaart.com/"
   }
  ]
 }

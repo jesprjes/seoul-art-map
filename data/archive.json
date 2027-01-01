@@ -4722,5 +4722,35 @@
     "ko": "일상에서 만난 자연과 그때의 감정을 색과 선으로 옮긴 회화와 드로잉 26점입니다."
    }
   }
+ },
+ "cda-nocturne": {
+  "map": "seoul",
+  "mod": "2027-01-02",
+  "rec": {
+   "id": "cda-nocturne",
+   "region": "seongsu",
+   "type": "gallery",
+   "venue": {
+    "en": "CDA, 2F, 120 Achasan-ro, Seongsu",
+    "ko": "CDA(아차산로 120, 2층)"
+   },
+   "lat": 37.5439,
+   "lng": 127.0572,
+   "url": "https://www.cdagallery.kr/ko/exhibitions/nocturne-in-black",
+   "title": {
+    "en": "NOCTURNE: In Black",
+    "ko": "NOCTURNE: In Black"
+   },
+   "artists": {
+    "en": "Goyoson, Eunsan Kwon, Chansong Kim and others",
+    "ko": "고요손, 권은산, 김찬송, 송이현진, 오하은, 윤미선, 주유진"
+   },
+   "start": "2026-12-23",
+   "end": "2027-01-23",
+   "blurb": {
+    "en": "A group show by seven artists in Seongsu. Open Wed–Sat, 1–6 p.m.",
+    "ko": "작가 7인이 참여하는 성수동 단체전입니다. 수–토 13:00–18:00에 엽니다."
+   }
+  }
  }
 }

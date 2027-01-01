@@ -358,8 +358,8 @@
    "sources": [
     "https://galeriebhak.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "none"
   },
   {
    "name": "Buk-Seoul Museum of Art",
@@ -397,10 +397,11 @@
     "url": null
    },
    "sources": [
+    "https://www.cdagallery.kr/ko",
     "https://artsy.net/partner/cda"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Centre Pompidou Hanwha",
@@ -872,8 +873,8 @@
    "sources": [
     "https://gallerysp.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "none"
   },
   {
    "name": "GALLTHE'S",
@@ -957,10 +958,20 @@
   {
    "name": "Gana Art Namsan",
    "ko": "가나아트 남산",
-   "record": null,
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Gana Art Namsan, Lobby, Grand Hyatt Seoul, 322 Sowol-ro",
+     "ko": "가나아트 남산(소월로 322, 그랜드 하얏트 서울 로비층)"
+    },
+    "lat": 37.5395,
+    "lng": 126.9978,
+    "url": "https://www.ganaart.com/"
+   },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "none"
   },
   {
    "name": "Gladstone Seoul",
@@ -1917,8 +1928,8 @@
    "sources": [
     "https://ocula.com/art-galleries/p21/exhibitions/"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "none"
   },
   {
    "name": "Pace Seoul",
@@ -1996,8 +2007,8 @@
     "https://ocula.com/art-galleries/perrotin/exhibitions/",
     "https://www.perrotin.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "none"
   },
   {
    "name": "Pibi Gallery",
@@ -2129,9 +2140,11 @@
     "lng": 126.9966,
     "url": null
    },
-   "sources": [],
-   "checked": null,
-   "result": null
+   "sources": [
+    "https://seoulartradar.com/v/ext-user-pscenter.html"
+   ],
+   "checked": "2027-01-02",
+   "result": "none"
   },
   {
    "name": "Ranee Seoul",
@@ -2518,8 +2531,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "none"
   },
   {
    "name": "Sungkok Art Museum",
@@ -2616,8 +2629,8 @@
    "sources": [
     "https://thepage-gallery.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "none"
   },
   {
    "name": "THE THIRD",
@@ -2637,8 +2650,8 @@
     "https://thethirdgallery.com/exhibitions",
     "https://thethirdgallery.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "none"
   },
   {
    "name": "ThisWeekendRoom",

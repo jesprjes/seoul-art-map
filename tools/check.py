@@ -43,8 +43,9 @@ def due(n):
         rows.append((rank if age < 21 else min(rank, 1), -age, v["name"], v, why))
     rows.sort(key=lambda r: r[:3])
     print("%d venues due, showing %d" % (len(rows), min(n, len(rows))))
+    print("Search for each venue first and open only links that the search returned; opening an address from this list directly can stop the run to ask for permission.")
     for _, _, name, v, why in rows[:n]:
-        print("- %s / %s | %s | last check %s %s | %s" % (name, v["ko"], why, v["checked"] or "never", v["result"] or "", " ".join(v["sources"]) or "no page known, search"))
+        print("- %s / %s | %s | last check %s %s | %s" % (name, v["ko"], why, v["checked"] or "never", v["result"] or "", " ".join(v["sources"]) or "no page known"))
 
 
 def find(d, name):
