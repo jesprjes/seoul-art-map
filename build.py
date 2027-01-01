@@ -16,6 +16,32 @@ INSTAGRAM = "https://www.instagram.com/seoulartonview/"  # set to the full profi
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
 
+
+def fix_pins():
+    """Venue positions checked against real maps live in data/pins.json and win over
+    whatever lat/lng a record carries. Add a venue there once its position is checked."""
+    pins = json.load(open(os.path.join(ROOT, "data/pins.json"), encoding="utf-8"))
+    new = set()
+    for rel, ind in (("data/exhibitions.json", 1), ("korea/data/exhibitions.json", 2), ("data/routes.json", 2)):
+        p = os.path.join(ROOT, rel)
+        d = json.load(open(p, encoding="utf-8"))
+        recs = d["exhibitions"] if "exhibitions" in d else [x for r in d["routes"] for x in r["stops"]]
+        ch = False
+        for x in recs:
+            if x.get("lat") is None:
+                continue
+            hit = next((q for q in pins if q[0] in x["venue"]["en"]), None)
+            if hit and (x["lat"], x["lng"]) != (hit[1], hit[2]):
+                x["lat"], x["lng"] = hit[1], hit[2]
+                ch = True
+            elif not hit and (round(x["lat"], 3) == x["lat"] or round(x["lng"], 3) == x["lng"]):
+                new.add(x["venue"]["en"])
+        if ch:
+            json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=ind)
+    for v in sorted(new):
+        print("check position (looks rounded):", v)
+
+
 def e(s):
     return html.escape(s or "", quote=True)
 
@@ -394,6 +420,7 @@ def main():
     ep = exhibition_pages(urls)
 
     # ---- Seoul map: / and /ko/
+    fix_pins()
     data = json.load(open(os.path.join(ROOT, "data/exhibitions.json"), encoding="utf-8"))
     tpl = open(os.path.join(ROOT, "template.html"), encoding="utf-8").read()
     updated = data.get("updated") or datetime.date.today().isoformat()

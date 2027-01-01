@@ -217,8 +217,8 @@
     "en": "PKM Gallery · PKM+",
     "ko": "PKM 갤러리·PKM+"
    },
-   "lat": 37.5823,
-   "lng": 126.9814,
+   "lat": 37.584,
+   "lng": 126.9801,
    "url": "https://pkmgallery.com",
    "title": {
     "en": "Floating I",
@@ -347,8 +347,8 @@
     "en": "Museum Hanmi Samcheong",
     "ko": "뮤지엄한미 삼청"
    },
-   "lat": 37.5845,
-   "lng": 126.981,
+   "lat": 37.5879,
+   "lng": 126.9807,
    "url": "https://museumhanmi.or.kr",
    "title": {
     "en": "The Works: Roger Ballen",
@@ -580,8 +580,8 @@
     "en": "Park Seo-Bo Museum",
     "ko": "박서보미술관"
    },
-   "lat": 37.57,
-   "lng": 126.931,
+   "lat": 37.5715,
+   "lng": 126.9356,
    "url": null,
    "title": {
     "en": "Park Seo-Bo and Huong Dodinh",
@@ -607,8 +607,8 @@
     "en": "Leeum Museum of Art",
     "ko": "리움미술관"
    },
-   "lat": 37.5381,
-   "lng": 126.999,
+   "lat": 37.5379,
+   "lng": 126.9993,
    "url": "https://www.leeumhoam.org",
    "title": {
     "en": "KOO JEONG A: OUSSSMOS",
@@ -633,8 +633,8 @@
     "en": "Lehmann Maupin Seoul",
     "ko": "리만머핀 서울"
    },
-   "lat": 37.5347,
-   "lng": 127.0005,
+   "lat": 37.5349,
+   "lng": 126.9976,
    "url": "https://www.lehmannmaupin.com",
    "title": {
     "en": "In the continuum",
@@ -659,8 +659,8 @@
     "en": "Pace Seoul",
     "ko": "페이스 서울"
    },
-   "lat": 37.5372,
-   "lng": 127.003,
+   "lat": 37.5384,
+   "lng": 127.0014,
    "url": "https://www.pacegallery.com",
    "title": {
     "en": "The Wild Asphalt",
@@ -685,8 +685,8 @@
     "en": "Gladstone Seoul (Hannam)",
     "ko": "글래드스톤 서울(한남)"
    },
-   "lat": 37.5381,
-   "lng": 127.0004,
+   "lat": 37.5382,
+   "lng": 127.0007,
    "url": "https://www.gladstonegallery.com",
    "title": {
     "en": "Floating Islands",
@@ -711,8 +711,8 @@
     "en": "Esther Schipper Seoul",
     "ko": "에스더쉬퍼 서울"
    },
-   "lat": 37.5375,
-   "lng": 127.005,
+   "lat": 37.5436,
+   "lng": 127.0024,
    "url": "https://www.estherschipper.com",
    "title": {
     "en": "Joy / The structure of feeling / Be with me always, take any form",
@@ -789,8 +789,8 @@
     "en": "Perrotin Seoul",
     "ko": "페로탕 서울"
    },
-   "lat": 37.5237,
-   "lng": 127.0365,
+   "lat": 37.523,
+   "lng": 127.0358,
    "url": "https://www.perrotin.com",
    "title": {
     "en": "Paradise Opens Tomorrow",
@@ -895,8 +895,8 @@
     "en": "Space K Seoul",
     "ko": "스페이스K 서울"
    },
-   "lat": 37.566,
-   "lng": 126.828,
+   "lat": 37.561,
+   "lng": 126.831,
    "url": null,
    "title": {
     "en": "Friends and Neighbors",
@@ -922,8 +922,8 @@
     "en": "MMCA Gwacheon, Gallery 2",
     "ko": "국립현대미술관 과천 제2전시실"
    },
-   "lat": 37.4307,
-   "lng": 127.001,
+   "lat": 37.431,
+   "lng": 127.0197,
    "url": "https://www.mmca.go.kr",
    "title": {
     "en": "Georgia O'Keeffe and American Modernism",
@@ -949,8 +949,8 @@
     "en": "K&L Museum",
     "ko": "K&L 뮤지엄"
    },
-   "lat": 37.433,
-   "lng": 126.99,
+   "lat": 37.4544,
+   "lng": 127.0018,
    "url": "https://www.kandlmuseum.com/en/exhibitions/",
    "title": {
     "en": "Wifredo Lam: A New New World",
@@ -975,8 +975,8 @@
     "en": "Hoam Museum of Art, Yongin",
     "ko": "호암미술관(용인)"
    },
-   "lat": 37.293,
-   "lng": 127.207,
+   "lat": 37.2945,
+   "lng": 127.1916,
    "url": "https://www.leeumhoam.org",
    "title": {
     "en": "2026 Art Spectrum",
@@ -1027,8 +1027,8 @@
     "en": "Gyeonggi Museum of Modern Art, Ansan",
     "ko": "경기도미술관(안산)"
    },
-   "lat": 37.322,
-   "lng": 126.815,
+   "lat": 37.3258,
+   "lng": 126.8137,
    "url": "https://gmoma.ggcf.kr",
    "title": {
     "en": "Index Asia",
@@ -1075,8 +1075,8 @@
     "en": "Daelim Museum",
     "ko": "대림미술관"
    },
-   "lat": 37.577,
-   "lng": 126.9715,
+   "lat": 37.5775,
+   "lng": 126.9734,
    "url": null,
    "title": {
     "en": "DCF Collection: Daelim Cultural Foundation Collection",
@@ -1102,8 +1102,8 @@
     "en": "piknic",
     "ko": "피크닉"
    },
-   "lat": 37.5562,
-   "lng": 126.981,
+   "lat": 37.557,
+   "lng": 126.9781,
    "url": null,
    "title": {
     "en": "Deborah Turbeville: Atmosphere",
@@ -1181,8 +1181,8 @@
     "en": "Gallery Baton",
     "ko": "갤러리바톤"
    },
-   "lat": 37.538,
-   "lng": 127.011,
+   "lat": 37.5358,
+   "lng": 126.9984,
    "url": "https://gallerybaton.com",
    "id": "baton-huhdaljae",
    "title": {
@@ -1208,8 +1208,8 @@
     "en": "Gallery Baton",
     "ko": "갤러리바톤"
    },
-   "lat": 37.538,
-   "lng": 127.011,
+   "lat": 37.5358,
+   "lng": 126.9984,
    "url": "https://gallerybaton.com",
    "id": "baton-gillick",
    "title": {
@@ -1235,8 +1235,8 @@
     "en": "SeMA Seo-Seoul Museum of Art",
     "ko": "서울시립 서서울미술관"
    },
-   "lat": 37.471,
-   "lng": 126.896,
+   "lat": 37.4578,
+   "lng": 126.8956,
    "url": "https://sema.seoul.go.kr",
    "title": {
     "en": "2026 New Media Emerging Artists: The Snake That Cannot Shed",
@@ -1288,8 +1288,8 @@
     "en": "Thaddaeus Ropac Seoul Fort Hill",
     "ko": "타데우스 로팍 서울 포트힐"
    },
-   "lat": 37.5385,
-   "lng": 127.0095,
+   "lat": 37.5368,
+   "lng": 127.0127,
    "url": "https://ropac.net",
    "title": {
     "en": "Form Talks",
@@ -1314,8 +1314,8 @@
     "en": "Meyer Riegger Wolff, Hannam",
     "ko": "마이어리거울프(한남)"
    },
-   "lat": 37.537,
-   "lng": 127.004,
+   "lat": 37.5368,
+   "lng": 127.0116,
    "url": null,
    "title": {
     "en": "A Body of Works",
@@ -1340,8 +1340,8 @@
     "en": "Global Sae-A Art Space, S-Tower, Daechi",
     "ko": "글로벌세아 아트스페이스(대치동 S-TOWER)"
    },
-   "lat": 37.506,
-   "lng": 127.064,
+   "lat": 37.5034,
+   "lng": 127.0655,
    "url": null,
    "title": {
     "en": "Modern Painting Highlights: Portrait of an Era",
@@ -1420,8 +1420,8 @@
     "en": "MMCA Gwacheon",
     "ko": "국립현대미술관 과천"
    },
-   "lat": 37.4307,
-   "lng": 127.001,
+   "lat": 37.431,
+   "lng": 127.0197,
    "url": "https://www.mmca.go.kr",
    "title": {
     "en": "40th Anniversary: Imaginations in Light",
@@ -1473,8 +1473,8 @@
     "en": "Chapter II, Yeonnam-dong",
     "ko": "챕터투(연남동)"
    },
-   "lat": 37.5617,
-   "lng": 126.9236,
+   "lat": 37.5603,
+   "lng": 126.9212,
    "url": "https://www.chapterii.org",
    "title": {
     "en": "Unknown",
@@ -1495,8 +1495,8 @@
     "en": "Kimreeaa Gallery, Cheongdam",
     "ko": "김리아갤러리(청담)"
    },
-   "lat": 37.5265,
-   "lng": 127.0445,
+   "lat": 37.5263,
+   "lng": 127.0468,
    "url": "https://www.kimreeaa.com",
    "title": {
     "en": "Things We Brought Home",
@@ -1543,8 +1543,8 @@
     "en": "Lazy Mike, Cheongdam",
     "ko": "Lazy Mike, 청담"
    },
-   "lat": 37.5245,
-   "lng": 127.0475,
+   "lat": 37.5275,
+   "lng": 127.0493,
    "url": "https://lazymike.art",
    "title": {
     "en": "ALONE TOGETHER",
@@ -1751,8 +1751,8 @@
     "en": "SONGEUN",
     "ko": "송은"
    },
-   "lat": 37.5246,
-   "lng": 127.0452,
+   "lat": 37.5242,
+   "lng": 127.044,
    "url": "https://songeun.or.kr",
    "title": {
     "en": "The 26th SONGEUN Art Award",
@@ -1803,8 +1803,8 @@
     "en": "Space ISU, ISU Group building lobby, Banpo",
     "ko": "스페이스 이수(이수그룹 사옥 로비, 반포동)"
    },
-   "lat": 37.502,
-   "lng": 126.9965,
+   "lat": 37.498,
+   "lng": 126.9935,
    "url": "https://www.isu.co.kr/kor/culture/spaceisu.jsp",
    "title": {
     "en": "Loading Zone",
@@ -1855,8 +1855,8 @@
     "en": "Wooson Gallery Seoul",
     "ko": "우손갤러리 서울"
    },
-   "lat": 37.5915,
-   "lng": 127.0035,
+   "lat": 37.5963,
+   "lng": 127.0002,
    "url": "https://www.woosongallery.com",
    "title": {
     "en": "Temple",
@@ -1881,8 +1881,8 @@
     "en": "Seoul Museum of Photography",
     "ko": "서울시립 사진미술관"
    },
-   "lat": 37.6535,
-   "lng": 127.047,
+   "lat": 37.6556,
+   "lng": 127.0489,
    "url": "https://sema.seoul.go.kr",
    "title": {
     "en": "Waves of Diffusion",
@@ -1908,8 +1908,8 @@
     "en": "Duarte Sequeira Seoul, 61-17 Hannam-daero 20-gil",
     "ko": "두아르트 스퀘이라 서울(한남대로20길 61-17)"
    },
-   "lat": 37.5352,
-   "lng": 127.006,
+   "lat": 37.5354,
+   "lng": 127.0102,
    "url": "https://duartesequeira.com",
    "title": {
     "en": "Fool",
@@ -1934,8 +1934,8 @@
     "en": "Whitestone Gallery Seoul, 70 Sowol-ro",
     "ko": "화이트스톤갤러리 서울(소월로 70)"
    },
-   "lat": 37.541,
-   "lng": 126.996,
+   "lat": 37.5542,
+   "lng": 126.9781,
    "url": "https://www.whitestone-gallery.com",
    "title": {
     "en": "Me,eyewater,The cat,and etc...",
@@ -1960,7 +1960,7 @@
     "ko": "대안공간 루프(청계천로 172-1, 3층)"
    },
    "lat": 37.5682,
-   "lng": 126.9988,
+   "lng": 126.9967,
    "url": "http://altspaceloop.com",
    "id": "loop-jangjia",
    "title": {
@@ -1987,8 +1987,8 @@
     "en": "Ranee Seoul, UN Village",
     "ko": "라니서울(유엔빌리지)"
    },
-   "lat": 37.5355,
-   "lng": 127.0115,
+   "lat": 37.5364,
+   "lng": 127.0128,
    "url": "https://raneeseoul.com",
    "between": true,
    "note": {
@@ -2008,8 +2008,8 @@
     "en": "Amado Art Space",
     "ko": "아마도예술공간"
    },
-   "lat": 37.5352,
-   "lng": 126.9985,
+   "lat": 37.5378,
+   "lng": 127.0019,
    "url": "https://amadoart.org",
    "between": true,
    "note": {
@@ -2025,8 +2025,8 @@
     "en": "Gallery Royal, Royal&Co House B1, Nonhyeon",
     "ko": "갤러리로얄(로얄앤코하우스 B1, 논현로 709)"
    },
-   "lat": 37.5197,
-   "lng": 127.0315,
+   "lat": 37.5152,
+   "lng": 127.0298,
    "url": "https://royallounge.iroyalbath.com/gallery/current_exh",
    "title": {
     "en": "Unintended House",
@@ -2051,8 +2051,8 @@
     "en": "GALLTHE'S, Gourmet 494 Hannam",
     "ko": "갤더스(고메이494 한남, 한남대로 91)"
    },
-   "lat": 37.5345,
-   "lng": 127.0078,
+   "lat": 37.5364,
+   "lng": 127.005,
    "url": null,
    "between": true,
    "note": {
@@ -2085,8 +2085,8 @@
     "en": "MODA Gallery, 3F–4F, 132 Noksapyeong-daero",
     "ko": "모다갤러리(녹사평대로 132, 3·4층)"
    },
-   "lat": 37.537,
-   "lng": 126.987,
+   "lat": 37.5306,
+   "lng": 126.9912,
    "url": null,
    "between": true,
    "note": {
@@ -2102,8 +2102,8 @@
     "en": "Working With Friend (WWF), 162 Hannam-daero",
     "ko": "워킹위드프렌드(한남대로 162)"
    },
-   "lat": 37.5398,
-   "lng": 127.003,
+   "lat": 37.5424,
+   "lng": 127.0025,
    "url": "https://wwf.kr",
    "between": true,
    "note": {
@@ -2119,8 +2119,8 @@
     "en": "ThisWeekendRoom, 30 Hannam-daero 42-gil",
     "ko": "디스위켄드룸(한남대로42길 30)"
    },
-   "lat": 37.5385,
-   "lng": 127.004,
+   "lat": 37.5434,
+   "lng": 127.0031,
    "url": "http://thisweekendroom.com/study-of-tomorrows/",
    "title": {
     "en": "Study of Tomorrows",
@@ -2145,7 +2145,7 @@
     "en": "FOUNDRY SEOUL, 223 Itaewon-ro",
     "ko": "파운드리 서울(이태원로 223)"
    },
-   "lat": 37.5368,
+   "lat": 37.5354,
    "lng": 126.9985,
    "url": "https://foundryseoul.net",
    "between": true,
@@ -2162,8 +2162,8 @@
     "en": "Whistle, 12 Hoenamu-ro 13-gil (Gyeongnidan)",
     "ko": "휘슬(회나무로13길 12, 경리단)"
    },
-   "lat": 37.5385,
-   "lng": 126.9905,
+   "lat": 37.5399,
+   "lng": 126.9897,
    "url": "https://whistlewhistle.kr",
    "title": {
     "en": "Hovering",
@@ -2217,8 +2217,8 @@
     "en": "New Spring Project, 1F, 22 Itaewon-ro 45-gil",
     "ko": "뉴스프링프로젝트(이태원로45길 22, 1층)"
    },
-   "lat": 37.5375,
-   "lng": 126.9995,
+   "lat": 37.5365,
+   "lng": 126.9984,
    "url": null,
    "between": true,
    "note": {
@@ -2234,8 +2234,8 @@
     "en": "Hyundai Card Storage, Itaewon",
     "ko": "현대카드 스토리지(이태원)"
    },
-   "lat": 37.5367,
-   "lng": 127.0003,
+   "lat": 37.5368,
+   "lng": 127.0009,
    "url": "https://dive.hyundaicard.com/web/storage/spaceMain.hdc",
    "between": true,
    "note": {
@@ -2251,8 +2251,8 @@
     "en": "CDA, 2F, 120 Achasan-ro, Seongsu",
     "ko": "CDA(아차산로 120, 2층)"
    },
-   "lat": 37.5442,
-   "lng": 127.0562,
+   "lat": 37.5439,
+   "lng": 127.0572,
    "url": null,
    "between": true,
    "note": {
@@ -2285,8 +2285,8 @@
     "en": "Groundseesaw Central (3F Grand Central, 14 Sejong-daero)",
     "ko": "그라운드시소 센트럴(세종대로 14 그랜드센트럴 3층)"
    },
-   "lat": 37.556,
-   "lng": 126.972,
+   "lat": 37.5561,
+   "lng": 126.9753,
    "url": "https://groundseesaw.co.kr",
    "title": {
     "en": "Pyo Gi-sik: How Did the Light Fall to Sparkle So Differently",
@@ -2339,8 +2339,8 @@
     "en": "Coreana Museum of Art (827 Eonju-ro, Gangnam-gu)",
     "ko": "코리아나미술관(강남구 언주로 827)"
    },
-   "lat": 37.5218,
-   "lng": 127.0235,
+   "lat": 37.524,
+   "lng": 127.0328,
    "url": "http://www.spacec.co.kr/gallery/gallery2",
    "between": true,
    "note": {
@@ -2356,8 +2356,8 @@
     "en": "Gallery SP, 30 Hoenamu-ro 44ga-gil",
     "ko": "갤러리 SP(회나무로44가길 30)"
    },
-   "lat": 37.5375,
-   "lng": 126.9965,
+   "lat": 37.5383,
+   "lng": 126.9943,
    "url": "https://gallerysp.com",
    "between": true,
    "note": {
@@ -2373,8 +2373,8 @@
     "en": "Kim Se-Choong Museum, Hyochang-dong",
     "ko": "김세중미술관(효창원로70길 35)"
    },
-   "lat": 37.5412,
-   "lng": 126.9612,
+   "lat": 37.542,
+   "lng": 126.9639,
    "url": "http://www.kimsechoong.com",
    "between": true,
    "note": {
@@ -2390,8 +2390,8 @@
     "en": "Gladstone Seoul (Hannam)",
     "ko": "글래드스톤 서울(한남)"
    },
-   "lat": 37.5381,
-   "lng": 127.0004,
+   "lat": 37.5382,
+   "lng": 127.0007,
    "url": "https://www.gladstonegallery.com",
    "title": {
     "en": "Alex Katz",
@@ -2416,8 +2416,8 @@
     "en": "Lehmann Maupin Seoul",
     "ko": "리만머핀 서울"
    },
-   "lat": 37.5347,
-   "lng": 127.0005,
+   "lat": 37.5349,
+   "lng": 126.9976,
    "url": "https://www.lehmannmaupin.com",
    "title": {
     "en": "DNA:Intimate:Structures",
@@ -2442,8 +2442,8 @@
     "en": "sangheeut, 30 Sinheung-ro (Haebangchon)",
     "ko": "상히읗(신흥로 30, 해방촌)"
    },
-   "lat": 37.5418,
-   "lng": 126.9893,
+   "lat": 37.541,
+   "lng": 126.9872,
    "url": "https://sangheeut.net",
    "title": {
     "en": "Tree",
@@ -2468,8 +2468,8 @@
     "en": "Groundseesaw Hannam (B1 Nine One Hannam, 91 Hannam-daero)",
     "ko": "그라운드시소 한남(한남대로 91 나인원 한남 지하)"
    },
-   "lat": 37.5345,
-   "lng": 127.0078,
+   "lat": 37.5364,
+   "lng": 127.005,
    "url": "https://groundseesaw.co.kr",
    "title": {
     "en": "Thibaud Herem: A Magical Day",
@@ -2575,8 +2575,8 @@
     "en": "Suwon Museum of Art",
     "ko": "수원시립미술관"
    },
-   "lat": 37.2817,
-   "lng": 127.0175,
+   "lat": 37.2827,
+   "lng": 127.0159,
    "url": "https://suma.suwon.go.kr",
    "title": {
     "en": "Lee Young-il",
@@ -2602,8 +2602,8 @@
     "en": "Seoul Museum of Photography",
     "ko": "서울시립 사진미술관"
    },
-   "lat": 37.6535,
-   "lng": 127.047,
+   "lat": 37.6556,
+   "lng": 127.0489,
    "url": "https://sema.seoul.go.kr",
    "title": {
     "en": "When We Close Our Eyes",
@@ -2628,8 +2628,8 @@
     "en": "SeMA Seo-Seoul Museum of Art",
     "ko": "서울시립 서서울미술관"
    },
-   "lat": 37.471,
-   "lng": 126.896,
+   "lat": 37.4578,
+   "lng": 126.8956,
    "url": "https://sema.seoul.go.kr",
    "title": {
     "en": "Shezad Dawood: Memories of the Future",
@@ -2708,8 +2708,8 @@
     "en": "White Cube Seoul",
     "ko": "화이트 큐브 서울"
    },
-   "lat": 37.5235,
-   "lng": 127.0362,
+   "lat": 37.5227,
+   "lng": 127.0363,
    "url": "https://www.whitecube.com/locations/white-cube-seoul",
    "title": {
     "en": "Day by Day",
@@ -2734,8 +2734,8 @@
     "en": "Chapter II, Yeonnam-dong",
     "ko": "챕터투(연남동)"
    },
-   "lat": 37.5617,
-   "lng": 126.9236,
+   "lat": 37.5603,
+   "lng": 126.9212,
    "url": "https://chapterii.org/exhibitions/90-short-form-bae-yoon-hwan-rosa-loy-koen-van-den/",
    "title": {
     "en": "Short Form",
