@@ -4197,6 +4197,182 @@
     "en": "Last show: Take Time to See White (Oct. 29 – Nov. 21, 2026).",
     "ko": "직전 전시: <Take Time to See White>(2026.10.29–11.21)"
    }
+  },
+  {
+   "id": "pnc-jisujang",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "PNC Gallery, 42 Palpan-gil",
+    "ko": "피앤씨갤러리(팔판길 42)"
+   },
+   "lat": 37.5836,
+   "lng": 126.9814,
+   "url": null,
+   "title": {
+    "en": "Things that are not bodies",
+    "ko": "몸이 아닌 것들"
+   },
+   "artists": {
+    "en": "Jisu Jang",
+    "ko": "장지수"
+   },
+   "start": "2026-12-03",
+   "end": "2027-01-28",
+   "blurb": {
+    "en": "About 60 paintings, drawings, ceramics and installations on anger passed between mother and daughter, starting from the artist's memory of her mother's yellowed hands and feet.",
+    "ko": "어머니와 딸 사이에서 되풀이되는 분노를 다룬 회화, 드로잉, 도자, 설치 60여 점입니다. 어린 시절 본 어머니의 노란 손과 발에서 출발했습니다."
+   }
+  },
+  {
+   "id": "pageroom8-wayu",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "PAGEROOM8, 3F, 18 Ogin-gil",
+    "ko": "페이지룸8(옥인길 18)"
+   },
+   "lat": 37.5807,
+   "lng": 126.9676,
+   "url": "https://www.pageroom8.com/",
+   "title": {
+    "en": "WAYU: Landscapes of the Mind",
+    "ko": "와유: 마음은 풍경 속을 노닌다"
+   },
+   "artists": {
+    "en": "Donghyun Son, Eunsil Lee, Haena Jung",
+    "ko": "손동현, 이은실, 정해나"
+   },
+   "start": "2026-12-05",
+   "end": "2027-01-09",
+   "blurb": {
+    "en": "31 works by three painters who use traditional Korean materials, shown in a converted apartment building in Seochon, near the mountain that Jeong Seon painted.",
+    "ko": "한국화 작가 3인의 작품 31점을 선보입니다. 겸재 정선이 그린 인왕산 가까이, 다세대 주택을 고친 옥인동 공간에서 열립니다."
+   }
+  },
+  {
+   "id": "joeun-choi",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Gallery Joeun, 3 Itaewon-ro 55ga-gil",
+    "ko": "갤러리조은(이태원로55가길 3)"
+   },
+   "lat": 37.538,
+   "lng": 127.0006,
+   "url": null,
+   "title": {
+    "en": "From Here to There",
+    "ko": "From Here to There"
+   },
+   "artists": {
+    "en": "Choi Myung Ae",
+    "ko": "최명애"
+   },
+   "start": "2026-12-17",
+   "end": "2027-01-09",
+   "blurb": {
+    "en": "26 paintings and drawings that turn everyday encounters with nature into color and line.",
+    "ko": "일상에서 만난 자연과 그때의 감정을 색과 선으로 옮긴 회화와 드로잉 26점입니다."
+   }
+  },
+  {
+   "id": "leeahn-venue",
+   "between": true,
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Leeahn Gallery Seoul, 9 Jahamun-ro 12-gil",
+    "ko": "리안갤러리 서울(자하문로12길 9)"
+   },
+   "lat": 37.5798,
+   "lng": 126.9719,
+   "url": "http://www.leeahngallery.com/"
+  },
+  {
+   "id": "jasonhaam-venue",
+   "between": true,
+   "region": "seongbuk",
+   "type": "gallery",
+   "venue": {
+    "en": "Jason Haam, 73 Seongbuk-ro 31-gil",
+    "ko": "제이슨함(성북로31길 73)"
+   },
+   "lat": 37.5944,
+   "lng": 126.9884,
+   "url": "https://www.jasonhaam.com/exhibitions",
+   "note": {
+    "en": "Last show: Mike Lee, Idyll by the Tide (Aug. 29 – Nov. 1, 2026).",
+    "ko": "직전 전시: 마이크 리 <Idyll by the Tide>(2026.8.29–11.1)"
+   }
+  },
+  {
+   "id": "leeeugean-venue",
+   "between": true,
+   "region": "cheongdam",
+   "type": "gallery",
+   "venue": {
+    "en": "Lee Eugean Gallery, 17 Apgujeong-ro 77-gil",
+    "ko": "이유진갤러리(압구정로77길 17)"
+   },
+   "lat": 37.5263,
+   "lng": 127.0477,
+   "url": "https://leeeugeangallery.com/",
+   "note": {
+    "en": "Last show: WonGi Sul, Good Painting is not Always a Good Painting (Oct. 7 – Nov. 7, 2026).",
+    "ko": "직전 전시: 설원기 <Good Painting is not Always a Good Painting>(2026.10.7–11.7)"
+   }
+  },
+  {
+   "id": "choiandchoi-venue",
+   "between": true,
+   "region": "yeonhui",
+   "type": "gallery",
+   "venue": {
+    "en": "CHOI&CHOI Gallery Seoul, 48-10 Yeonhui-ro 11ga-gil",
+    "ko": "초이앤초이 갤러리 서울(연희로11가길 48-10)"
+   },
+   "lat": 37.5669,
+   "lng": 126.9275,
+   "url": "https://www.choiandchoi.com/exhibitions/",
+   "note": {
+    "en": "Last show: A Garden of Earthly Delights (Nov. 14 – Dec. 19, 2026).",
+    "ko": "직전 전시: <정원으로의 회귀>(2026.11.14–12.19)"
+   }
+  },
+  {
+   "id": "hermes-venue",
+   "between": true,
+   "region": "cheongdam",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Atelier Hermès, Maison Hermès Dosan Park B1, 7 Dosan-daero 45-gil",
+    "ko": "아틀리에 에르메스(메종 에르메스 도산 파크 지하 1층, 도산대로45길 7)"
+   },
+   "lat": 37.5227,
+   "lng": 127.0353,
+   "url": "https://www.hermes.com/kr/ko/content/266171-maison-dosan-park/",
+   "note": {
+    "en": "Closed for renovation. Reopens in May 2027 with a solo show by Cha Jeamin, winner of the 21st Hermès Foundation Missulsang.",
+    "ko": "리노베이션으로 휴관 중. 2027년 5월 제21회 에르메스 재단 미술상 수상자 차재민 개인전으로 재개관"
+   }
+  },
+  {
+   "id": "nuhwa-venue",
+   "between": true,
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Nuhwa Contemporary, 90 Hoenamu-ro (Gyeongnidan)",
+    "ko": "누화 컨템포러리(회나무로 90, 경리단)"
+   },
+   "lat": 37.5408,
+   "lng": 126.9962,
+   "url": "https://nuhwacontemporary.com/en/exhibitions",
+   "note": {
+    "en": "Last show: Basel Abbas and Ruanne Abou-Rahme, Until We Became Fire and Fire Us (Sept. 1 – Nov. 29, 2026). Tue–Sun 10 a.m.–6 p.m.",
+    "ko": "직전 전시: 바셀 압바스 & 루안 아부라흐메 <우리가 불이 되고 불이 우리가 될 때까지>(2026.9.1–11.29). 화–일 10:00–18:00"
+   }
   }
  ]
 }

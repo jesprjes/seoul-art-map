@@ -4632,5 +4632,95 @@
     "ko": "멘토와 신진 작가로 만난 두 화가의 유화 15점입니다. 동굴, 뼈, 버섯 같은 형상이 몸속과 우주 풍경을 오갑니다."
    }
   }
+ },
+ "pnc-jisujang": {
+  "map": "seoul",
+  "mod": "2027-01-02",
+  "rec": {
+   "id": "pnc-jisujang",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "PNC Gallery, 42 Palpan-gil",
+    "ko": "피앤씨갤러리(팔판길 42)"
+   },
+   "lat": 37.5836,
+   "lng": 126.9814,
+   "url": null,
+   "title": {
+    "en": "Things that are not bodies",
+    "ko": "몸이 아닌 것들"
+   },
+   "artists": {
+    "en": "Jisu Jang",
+    "ko": "장지수"
+   },
+   "start": "2026-12-03",
+   "end": "2027-01-28",
+   "blurb": {
+    "en": "About 60 paintings, drawings, ceramics and installations on anger passed between mother and daughter, starting from the artist's memory of her mother's yellowed hands and feet.",
+    "ko": "어머니와 딸 사이에서 되풀이되는 분노를 다룬 회화, 드로잉, 도자, 설치 60여 점입니다. 어린 시절 본 어머니의 노란 손과 발에서 출발했습니다."
+   }
+  }
+ },
+ "pageroom8-wayu": {
+  "map": "seoul",
+  "mod": "2027-01-02",
+  "rec": {
+   "id": "pageroom8-wayu",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "PAGEROOM8, 3F, 18 Ogin-gil",
+    "ko": "페이지룸8(옥인길 18)"
+   },
+   "lat": 37.5807,
+   "lng": 126.9676,
+   "url": "https://www.pageroom8.com/",
+   "title": {
+    "en": "WAYU: Landscapes of the Mind",
+    "ko": "와유: 마음은 풍경 속을 노닌다"
+   },
+   "artists": {
+    "en": "Donghyun Son, Eunsil Lee, Haena Jung",
+    "ko": "손동현, 이은실, 정해나"
+   },
+   "start": "2026-12-05",
+   "end": "2027-01-09",
+   "blurb": {
+    "en": "31 works by three painters who use traditional Korean materials, shown in a converted apartment building in Seochon, near the mountain that Jeong Seon painted.",
+    "ko": "한국화 작가 3인의 작품 31점을 선보입니다. 겸재 정선이 그린 인왕산 가까이, 다세대 주택을 고친 옥인동 공간에서 열립니다."
+   }
+  }
+ },
+ "joeun-choi": {
+  "map": "seoul",
+  "mod": "2027-01-02",
+  "rec": {
+   "id": "joeun-choi",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Gallery Joeun, 3 Itaewon-ro 55ga-gil",
+    "ko": "갤러리조은(이태원로55가길 3)"
+   },
+   "lat": 37.538,
+   "lng": 127.0006,
+   "url": null,
+   "title": {
+    "en": "From Here to There",
+    "ko": "From Here to There"
+   },
+   "artists": {
+    "en": "Choi Myung Ae",
+    "ko": "최명애"
+   },
+   "start": "2026-12-17",
+   "end": "2027-01-09",
+   "blurb": {
+    "en": "26 paintings and drawings that turn everyday encounters with nature into color and line.",
+    "ko": "일상에서 만난 자연과 그때의 감정을 색과 선으로 옮긴 회화와 드로잉 26점입니다."
+   }
+  }
  }
 }

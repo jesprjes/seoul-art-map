@@ -6,7 +6,7 @@
   python3 tools/check.py source NAME URL      put a working program page first in a venue's sources
   python3 tools/check.py audit                test the data and the built pages; exit code 1 on errors
 """
-import datetime, json, os, re, sys
+import datetime, json, os, re, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).date()
 T = today.isoformat()
@@ -84,6 +84,14 @@ def audit():
     for v in load("data/venues.json")["venues"]:
         if v["record"] and v["name"] not in shows: err.append(v["name"] + " is on the venue list but not on the map")
         if v["record"] and (not v["checked"] or (today - datetime.date.fromisoformat(v["checked"])).days > 35): warn.append(v["name"] + " not checked for over a month")
+    # Venues never leave the map or the venue list, and the out-of-scope list never changes, unless the owner asked for it.
+    if os.environ.get("OWNER_APPROVED") != "1":
+        def before(p): return json.loads(subprocess.check_output(["git", "-C", ROOT, "show", "origin/main:" + p]))
+        for p in ("data/exhibitions.json", "korea/data/exhibitions.json"):
+            now = {key(x) for x in load(p)["exhibitions"]}
+            for k in sorted({key(x) for x in before(p)["exhibitions"]} - now): err.append(k + " was removed from " + p + ": put it back")
+        for k in sorted({v["name"] for v in before("data/venues.json")["venues"]} - {v["name"] for v in load("data/venues.json")["venues"]}): err.append(k + " was removed from data/venues.json: put it back")
+        if before("data/excluded.json") != load("data/excluded.json"): err.append("data/excluded.json was changed: restore it")
     upd = load("data/exhibitions.json")["updated"]
     for p in ("index.html", "ko/index.html", "korea/index.html", "korea/ko/index.html", "sitemap.xml"):
         if not os.path.exists(os.path.join(ROOT, p)): err.append(p + " missing")
