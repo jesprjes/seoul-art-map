@@ -3320,36 +3320,6 @@
    }
   }
  },
- "lkif-breslin": {
-  "map": "seoul",
-  "mod": "2026-12-31",
-  "rec": {
-   "id": "lkif-breslin",
-   "region": "cheongdam",
-   "type": "gallery",
-   "venue": {
-    "en": "LKIF Gallery, 3-11 Samseong-ro 149-gil",
-    "ko": "LKIF 갤러리(삼성로149길 3-11)"
-   },
-   "lat": 37.5227,
-   "lng": 127.0473,
-   "url": "https://lets-keep-it-fresh-gallery.com/Work",
-   "title": {
-    "en": "The Other Side of Here",
-    "ko": "The Other Side of Here"
-   },
-   "artists": {
-    "en": "Sinéad Breslin",
-    "ko": "시네이드 브레슬린"
-   },
-   "start": "2026-12-16",
-   "end": "2027-01-16",
-   "blurb": {
-    "en": "Solo show in Cheongdam by a painter born in Limerick, Ireland, in 1986.",
-    "ko": "1986년 아일랜드 리머릭에서 태어난 화가의 개인전입니다. 청담동에서 열립니다."
-   }
-  }
- },
  "pageroom8-wayu": {
   "map": "seoul",
   "mod": "2026-12-31",
@@ -3377,36 +3347,6 @@
    "blurb": {
     "en": "31 works by three painters who use traditional Korean materials, shown in a converted apartment building in Seochon, near the mountain that Jeong Seon painted.",
     "ko": "한국화 작가 3인의 작품 31점을 선보입니다. 겸재 정선이 그린 인왕산 가까이, 다세대 주택을 고친 옥인동 공간에서 열립니다."
-   }
-  }
- },
- "grappe-poetics": {
-  "map": "seoul",
-  "mod": "2026-12-31",
-  "rec": {
-   "id": "grappe-poetics",
-   "region": "cheongdam",
-   "type": "gallery",
-   "venue": {
-    "en": "Gallery Grappe, 10 Samseong-ro 149-gil",
-    "ko": "갤러리 그라프(삼성로149길 10)"
-   },
-   "lat": 37.5235,
-   "lng": 127.0467,
-   "url": null,
-   "title": {
-    "en": "The Poetics of Play",
-    "ko": "유희의 시학"
-   },
-   "artists": {
-    "en": "Damien Cabanes, Zhu Jinshi",
-    "ko": "다미앙 카반, 주진스"
-   },
-   "start": "2026-12-04",
-   "end": "2027-02-10",
-   "blurb": {
-    "en": "Large paintings by the French artist Damien Cabanes meet the Chinese artist Zhu Jinshi's works, built up in very thick layers of paint. Free admission.",
-    "ko": "프랑스 작가 다미앙 카반의 대형 회화와 물감을 아주 두껍게 쌓은 중국 작가 주진스의 작품을 함께 선보입니다. 무료입니다."
    }
   }
  },
@@ -3468,36 +3408,6 @@
    "blurb": {
     "en": "Three solo shows by artists who work outside Seoul. One presents 100 paintings of places tied to civilian killings during the Korean War.",
     "ko": "서울 밖에서 활동하는 작가 3인의 개인전을 함께 엽니다. 권승찬은 한국전쟁기 민간인 학살과 얽힌 풍경을 그린 회화 100점을 선보입니다."
-   }
-  }
- },
- "gallery508-parksaengkwang": {
-  "map": "seoul",
-  "mod": "2026-12-31",
-  "rec": {
-   "id": "gallery508-parksaengkwang",
-   "region": "cheongdam",
-   "type": "gallery",
-   "venue": {
-    "en": "Gallery 508, 14 Dosan-daero 67-gil",
-    "ko": "갤러리508(도산대로67길 14)"
-   },
-   "lat": 37.5249,
-   "lng": 127.0445,
-   "url": null,
-   "title": {
-    "en": "Memory of Color",
-    "ko": "색채의 기억"
-   },
-   "artists": {
-    "en": "Park Saeng-kwang",
-    "ko": "박생광"
-   },
-   "start": "2026-12-01",
-   "end": "2027-01-30",
-   "blurb": {
-    "en": "Paintings by a master of Korean color (1904–1985), who drew on Buddhist art, shaman rituals, folk painting and the bright patterns of temple roofs.",
-    "ko": "불교미술과 무속, 민화, 단청에서 소재를 얻어 강렬한 오방색으로 그린 채색화가 박생광(1904–1985)의 개인전입니다."
    }
   }
  },
@@ -3650,36 +3560,6 @@
    "blurb": {
     "en": "About 20 paintings, videos, weavings and installations that start from nature and daily life in warm climates. Free admission.",
     "ko": "중남미와 동남아시아, 한국 작가 8명이 자연과 일상에서 출발한 회화, 영상, 직조, 설치 20여 점을 선보입니다. 무료입니다."
-   }
-  }
- },
- "planet-hongsejin": {
-  "map": "seoul",
-  "mod": "2026-12-31",
-  "rec": {
-   "id": "planet-hongsejin",
-   "region": "cheongdam",
-   "type": "gallery",
-   "venue": {
-    "en": "Gallery Planet, 14 Apgujeong-ro 71-gil",
-    "ko": "갤러리 플래닛(압구정로71길 14)"
-   },
-   "lat": 37.5275,
-   "lng": 127.0459,
-   "url": null,
-   "title": {
-    "en": "Multiple Focus",
-    "ko": "멀티플 포커스"
-   },
-   "artists": {
-    "en": "Hong Sejin",
-    "ko": "홍세진"
-   },
-   "start": "2026-12-09",
-   "end": "2027-01-08",
-   "blurb": {
-    "en": "17 new works, some in oil on stainless steel, mix shapes that recall buildings, machine parts and plants, so no single point stays in focus. Free admission.",
-    "ko": "건축물과 기계 부품, 식물을 떠올리게 하는 형상을 겹친 신작 17점입니다. 스테인리스 스틸에 유화로 색을 입힌 작품도 있습니다. 무료입니다."
    }
   }
  },

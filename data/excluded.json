@@ -1,0 +1,16 @@
+{
+ "_about": "Out of scope for this map. Each code is the first 16 hex digits of the SHA-256 of a venue name in lower case without spaces. build.py skips matching records.",
+ "venues": [
+  "0e412c7752c4ca70",
+  "0f54bf834050cd99",
+  "138625d31945fe5f",
+  "142e8d732c999b55",
+  "17117c4199cd8f50",
+  "20cc0a9854143da8",
+  "2d7ba29f60a797fd",
+  "912a2f8396a9d87b",
+  "9198e9e753b96a73",
+  "977c5d4b6f83abcd",
+  "991b7dbb1050ae41"
+ ]
+}

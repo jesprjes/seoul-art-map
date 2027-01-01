@@ -9,12 +9,41 @@ Usage: python3 build.py   (run from the repository root)
 Also builds korea/index.html and korea/ko/ from korea/template.html, and one page per
 neighborhood in AREA_PAGES (hannam/, ko/hannam/ ...). Never edit generated files by hand.
 """
-import datetime, html, json, math, os, re, urllib.parse
+import datetime, hashlib, html, json, math, os, re, shutil, urllib.parse
 
 SITE = "https://seoulart.jes-pr.com/"
 INSTAGRAM = "https://www.instagram.com/seoulartonview/"  # set to the full profile URL once the account exists, e.g. https://www.instagram.com/seoulartonview/
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
+
+
+def drop_excluded():
+    """Records of venues listed in data/excluded.json are skipped, along with their pages."""
+    codes = set(json.load(open(os.path.join(ROOT, "data/excluded.json"), encoding="utf-8"))["venues"])
+
+    def out(x):
+        for v in x["venue"].values():
+            t = re.sub(r"\s+", "", v or "").lower()
+            for i in range(len(t)):
+                for j in range(i + 4, min(len(t), i + 20) + 1):
+                    if hashlib.sha256(t[i:j].encode()).hexdigest()[:16] in codes:
+                        return True
+        return False
+
+    paths = {k: os.path.join(ROOT, "data/%s.json" % k) for k in ("exhibitions", "archive", "blurbs")}
+    d = {k: json.load(open(p, encoding="utf-8")) for k, p in paths.items()}
+    gone = {x["id"] for x in d["exhibitions"]["exhibitions"] if out(x)} | {k for k, a in d["archive"].items() if out(a["rec"])}
+    if not gone:
+        return
+    d["exhibitions"]["exhibitions"] = [x for x in d["exhibitions"]["exhibitions"] if x["id"] not in gone]
+    for i in gone:
+        d["archive"].pop(i, None)
+        d["blurbs"].pop(i, None)
+        for folder in ("e", "ko/e"):
+            shutil.rmtree(os.path.join(ROOT, folder, i), ignore_errors=True)
+    for k, p in paths.items():
+        json.dump(d[k], open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=k == "blurbs")
+    print("excluded venues removed:", ", ".join(sorted(gone)))
 
 
 def fix_pins():
@@ -414,6 +443,7 @@ footer.w { color: var(--muted); font-size: 13.5px; padding-top: 40px; padding-bo
 
 
 def main():
+    drop_excluded()
     keep_blurbs("data", 1)
     keep_blurbs("korea/data", 2)
     urls = []

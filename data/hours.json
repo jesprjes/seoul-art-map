@@ -565,24 +565,6 @@
    ],
    "source": "https://www.sac.or.kr/site/main/show/show_view?SN=77679",
    "checked": "2026-12-31"
-  },
-  {
-   "venue": "Gallery Grappe, 10 Samseong-ro 149-gil",
-   "closed": [
-    0,
-    1
-   ],
-   "source": "https://culture.seoul.go.kr",
-   "checked": "2026-12-31"
-  },
-  {
-   "venue": "Gallery Planet, 14 Apgujeong-ro 71-gil",
-   "closed": [
-    0,
-    1
-   ],
-   "source": "https://culture.seoul.go.kr",
-   "checked": "2026-12-31"
   }
  ]
 }
