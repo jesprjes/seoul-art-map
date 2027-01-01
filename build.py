@@ -32,6 +32,12 @@ def drop_excluded():
 
     paths = {k: os.path.join(ROOT, "data/%s.json" % k) for k in ("exhibitions", "archive", "blurbs")}
     d = {k: json.load(open(p, encoding="utf-8")) for k, p in paths.items()}
+    vp = os.path.join(ROOT, "data/venues.json")
+    v = json.load(open(vp, encoding="utf-8"))
+    stay = [r for r in v["venues"] if not out({"venue": {"en": r["name"], "ko": r["ko"]}})]
+    if len(stay) != len(v["venues"]):
+        v["venues"] = stay
+        json.dump(v, open(vp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     gone = {x["id"] for x in d["exhibitions"]["exhibitions"] if out(x)} | {k for k, a in d["archive"].items() if out(a["rec"])}
     if not gone:
         return
@@ -83,6 +89,23 @@ def keep_venues(folder, indent):
         r["note"] = {"en": "Last show: %s%s (%s)." % (who["en"] + ", " if who["en"] else "", x["title"]["en"].rstrip(","), de),
                      "ko": "직전 전시: %s<%s>(%s)" % (who["ko"] + " " if who["ko"] else "", x["title"].get("ko") or x["title"]["en"], dk)}
         keep.append(r)
+    if folder == "data":   # the venue list: new venues join it, and a venue missing from the map comes back
+        vp = os.path.join(ROOT, "data/venues.json")
+        v = json.load(open(vp, encoding="utf-8"))
+        listed = {r["name"]: r for r in v["venues"]}
+        for x in keep:
+            k = venue_key(x)
+            if k not in listed or not listed[k]["record"]:
+                r = listed.setdefault(k, {"name": k, "ko": short_venue(x, "ko"), "record": None, "sources": [x["url"]] if x.get("url") else [], "checked": None, "result": None})
+                r["record"] = {f: x.get(f) for f in ("region", "type", "venue", "lat", "lng", "url")}
+        on = {venue_key(x) for x in keep}
+        for k, r in sorted(listed.items()):
+            if k not in on and r["record"]:
+                i = re.sub(r"[^a-z0-9]+", "", k.lower()) + "-venue"
+                keep.append(dict({"id": i if i not in ids else i + "-b", "between": True}, **r["record"]))
+                print("back on the map:", k)
+        v["venues"] = sorted(listed.values(), key=lambda r: r["name"].lower())
+        json.dump(v, open(vp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if keep != xs:
         d["exhibitions"] = keep
         json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=indent)

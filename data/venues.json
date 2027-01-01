@@ -1,0 +1,2721 @@
+{
+ "_about": "Every venue this map follows. build.py keeps each one on the map (as \"between shows\" when nothing is on) and adds new venues here by itself. \"record\" is null until the venue's address is confirmed. tools/check.py picks which venues are due for a check and records the result.",
+ "venues": [
+  {
+   "name": "ALT.1",
+   "ko": "더현대 서울 ALT.1",
+   "record": {
+    "region": "west",
+    "type": "museum",
+    "venue": {
+     "en": "ALT.1, The Hyundai Seoul",
+     "ko": "더현대 서울 ALT.1"
+    },
+    "lat": 37.5259,
+    "lng": 126.9284,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Alternative Space LOOP",
+   "ko": "대안공간 루프",
+   "record": {
+    "region": "euljiro",
+    "type": "nonprofit",
+    "venue": {
+     "en": "Alternative Space LOOP (3F, 172-1 Cheonggyecheon-ro)",
+     "ko": "대안공간 루프(청계천로 172-1, 3층)"
+    },
+    "lat": 37.5682,
+    "lng": 126.9967,
+    "url": "http://altspaceloop.com"
+   },
+   "sources": [
+    "http://altspaceloop.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Amado Art Space",
+   "ko": "아마도예술공간",
+   "record": {
+    "region": "hannam",
+    "type": "nonprofit",
+    "venue": {
+     "en": "Amado Art Space",
+     "ko": "아마도예술공간"
+    },
+    "lat": 37.5378,
+    "lng": 127.0019,
+    "url": "https://amadoart.org"
+   },
+   "sources": [
+    "https://amadoart.org"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Amorepacific Museum of Art",
+   "ko": "아모레퍼시픽미술관",
+   "record": {
+    "region": "hannam",
+    "type": "museum",
+    "venue": {
+     "en": "Amorepacific Museum of Art (APMA)",
+     "ko": "아모레퍼시픽미술관"
+    },
+    "lat": 37.529,
+    "lng": 126.9693,
+    "url": "https://apma.amorepacific.com"
+   },
+   "sources": [
+    "https://apma.amorepacific.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Arario Gallery Seoul",
+   "ko": "아라리오갤러리 서울",
+   "record": {
+    "region": "samcheong",
+    "type": "gallery",
+    "venue": {
+     "en": "Arario Gallery Seoul",
+     "ko": "아라리오갤러리 서울"
+    },
+    "lat": 37.5779,
+    "lng": 126.9885,
+    "url": "https://www.arariogallery.com"
+   },
+   "sources": [
+    "https://www.arariogallery.com/exhibitions/",
+    "https://www.arariogallery.com"
+   ],
+   "checked": "2027-01-02",
+   "result": "show"
+  },
+  {
+   "name": "Arario Museum in Space",
+   "ko": "아라리오뮤지엄 인 스페이스",
+   "record": {
+    "region": "samcheong",
+    "type": "museum",
+    "venue": {
+     "en": "Arario Museum in Space",
+     "ko": "아라리오뮤지엄 인 스페이스"
+    },
+    "lat": 37.5777,
+    "lng": 126.9885,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Arko Art Center",
+   "ko": "아르코미술관",
+   "record": {
+    "region": "north",
+    "type": "nonprofit",
+    "venue": {
+     "en": "Arko Art Center",
+     "ko": "아르코미술관"
+    },
+    "lat": 37.5805,
+    "lng": 127.0033,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Art Center Nabi",
+   "ko": "아트센터 나비",
+   "record": {
+    "region": "samcheong",
+    "type": "nonprofit",
+    "venue": {
+     "en": "Art Center Nabi",
+     "ko": "아트센터 나비"
+    },
+    "lat": 37.5776,
+    "lng": 126.9817,
+    "url": "https://nabi.or.kr"
+   },
+   "sources": [
+    "https://nabi.or.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Art Chosun Space",
+   "ko": "아트조선스페이스",
+   "record": {
+    "region": "central",
+    "type": "museum",
+    "venue": {
+     "en": "Art Chosun Space",
+     "ko": "아트조선스페이스"
+    },
+    "lat": 37.568,
+    "lng": 126.9764,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Art Sonje Center",
+   "ko": "아트선재센터 스페이스 2",
+   "record": {
+    "region": "samcheong",
+    "type": "museum",
+    "venue": {
+     "en": "Art Sonje Center",
+     "ko": "아트선재센터"
+    },
+    "lat": 37.5795,
+    "lng": 126.9819,
+    "url": "https://artsonje.org"
+   },
+   "sources": [
+    "https://artsonje.org"
+   ],
+   "checked": "2027-01-02",
+   "result": "none"
+  },
+  {
+   "name": "Art Space 3",
+   "ko": "아트스페이스3",
+   "record": {
+    "region": "samcheong",
+    "type": "gallery",
+    "venue": {
+     "en": "Art Space 3",
+     "ko": "아트스페이스3"
+    },
+    "lat": 37.5785,
+    "lng": 126.9733,
+    "url": "https://artspace3.com"
+   },
+   "sources": [
+    "https://artspace3.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Artside Temporary",
+   "ko": "아트사이드 템포러리",
+   "record": {
+    "region": "samcheong",
+    "type": "gallery",
+    "venue": {
+     "en": "Artside Temporary (Artside Gallery), Tongui-dong",
+     "ko": "아트사이드 템포러리(아트사이드 갤러리), 통의동"
+    },
+    "lat": 37.5783,
+    "lng": 126.973,
+    "url": "https://artside.org"
+   },
+   "sources": [
+    "https://artside.org"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Atelier Aki",
+   "ko": "아뜰리에 아키",
+   "record": {
+    "region": "seongsu",
+    "type": "gallery",
+    "venue": {
+     "en": "Atelier Aki",
+     "ko": "아뜰리에 아키"
+    },
+    "lat": 37.5465,
+    "lng": 127.041,
+    "url": "http://www.atelieraki.com"
+   },
+   "sources": [
+    "http://www.atelieraki.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Atelier Hermès",
+   "ko": "아틀리에 에르메스",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Audio Visual Pavilion",
+   "ko": "시청각",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Azulejo Gallery",
+   "ko": "아줄레주 갤러리",
+   "record": {
+    "region": "west",
+    "type": "gallery",
+    "venue": {
+     "en": "Azulejo Gallery, Sinchon",
+     "ko": "아줄레주 갤러리, 신촌"
+    },
+    "lat": 37.5553,
+    "lng": 126.93,
+    "url": "http://azulejogallery.com"
+   },
+   "sources": [
+    "https://azulejogallery.com",
+    "http://azulejogallery.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "BAIK Seoul",
+   "ko": "백아트 서울",
+   "record": {
+    "region": "samcheong",
+    "type": "gallery",
+    "venue": {
+     "en": "BAIK Seoul",
+     "ko": "백아트 서울"
+    },
+    "lat": 37.579,
+    "lng": 126.9829,
+    "url": "https://baikart.com/good-goods-supermarket/"
+   },
+   "sources": [
+    "https://baikart.com/good-goods-supermarket/"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Barakat Contemporary",
+   "ko": "바라캇 컨템포러리",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "BB&M",
+   "ko": "BB&M",
+   "record": {
+    "region": "seongbuk",
+    "type": "gallery",
+    "venue": {
+     "en": "BB&M, Seongbuk-dong",
+     "ko": "BB&M(성북동)"
+    },
+    "lat": 37.5933,
+    "lng": 126.9954,
+    "url": "https://www.gallerybbm.com"
+   },
+   "sources": [
+    "https://www.gallerybbm.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "BHAK",
+   "ko": "갤러리박 BHAK",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "BHAK, 19 Hannam-daero 40-gil",
+     "ko": "갤러리박 BHAK(한남대로40길 19)"
+    },
+    "lat": 37.5451,
+    "lng": 127.0031,
+    "url": "https://galeriebhak.com"
+   },
+   "sources": [
+    "https://galeriebhak.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Buk-Seoul Museum of Art",
+   "ko": "서울시립 북서울미술관",
+   "record": {
+    "region": "north",
+    "type": "museum",
+    "venue": {
+     "en": "Buk-Seoul Museum of Art (SeMA)",
+     "ko": "서울시립 북서울미술관"
+    },
+    "lat": 37.6408,
+    "lng": 127.0668,
+    "url": "https://sema.seoul.go.kr"
+   },
+   "sources": [
+    "https://sema.seoul.go.kr",
+    "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1512457"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "CDA",
+   "ko": "CDA",
+   "record": {
+    "region": "seongsu",
+    "type": "gallery",
+    "venue": {
+     "en": "CDA, 2F, 120 Achasan-ro, Seongsu",
+     "ko": "CDA(아차산로 120, 2층)"
+    },
+    "lat": 37.5439,
+    "lng": 127.0572,
+    "url": null
+   },
+   "sources": [
+    "https://artsy.net/partner/cda"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Centre Pompidou Hanwha",
+   "ko": "퐁피두센터 한화 제1전시실",
+   "record": {
+    "region": "west",
+    "type": "museum",
+    "venue": {
+     "en": "Centre Pompidou Hanwha, Gallery 1",
+     "ko": "퐁피두센터 한화 제1전시실"
+    },
+    "lat": 37.5199,
+    "lng": 126.9403,
+    "url": null
+   },
+   "sources": [
+    "https://www.centrepompidou-hanwha.kr/"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Chapter II",
+   "ko": "챕터투",
+   "record": {
+    "region": "yeonhui",
+    "type": "gallery",
+    "venue": {
+     "en": "Chapter II, Yeonnam-dong",
+     "ko": "챕터투(연남동)"
+    },
+    "lat": 37.5603,
+    "lng": 126.9212,
+    "url": "https://www.chapterii.org"
+   },
+   "sources": [
+    "https://www.chapterii.org",
+    "https://chapterii.org/exhibitions/90-short-form-bae-yoon-hwan-rosa-loy-koen-van-den/"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Choi & Choi Gallery",
+   "ko": "초이앤초이 갤러리",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Coreana Museum of Art",
+   "ko": "코리아나미술관",
+   "record": {
+    "region": "gangnam",
+    "type": "museum",
+    "venue": {
+     "en": "Coreana Museum of Art (827 Eonju-ro, Gangnam-gu)",
+     "ko": "코리아나미술관(강남구 언주로 827)"
+    },
+    "lat": 37.524,
+    "lng": 127.0328,
+    "url": "http://www.spacec.co.kr/gallery/gallery2"
+   },
+   "sources": [
+    "http://www.spacec.co.kr/gallery/gallery2"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "COSO",
+   "ko": "을지로 코소",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Culture Station Seoul 284",
+   "ko": "문화역서울284",
+   "record": {
+    "region": "central",
+    "type": "nonprofit",
+    "venue": {
+     "en": "Culture Station Seoul 284",
+     "ko": "문화역서울284"
+    },
+    "lat": 37.5559,
+    "lng": 126.9723,
+    "url": null
+   },
+   "sources": [
+    "https://www.seoul284.org/program/view/category/319/state/5/menu/328"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "D Museum",
+   "ko": "디뮤지엄",
+   "record": {
+    "region": "seongsu",
+    "type": "museum",
+    "venue": {
+     "en": "D Museum, Seoul Forest",
+     "ko": "디뮤지엄(서울숲)"
+    },
+    "lat": 37.5438,
+    "lng": 127.0442,
+    "url": "https://daelimmuseum.org/exhibition/current/PRG202612040001"
+   },
+   "sources": [
+    "https://daelimmuseum.org/exhibition/current/PRG202612040001"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Daelim Museum",
+   "ko": "대림미술관",
+   "record": {
+    "region": "samcheong",
+    "type": "museum",
+    "venue": {
+     "en": "Daelim Museum",
+     "ko": "대림미술관"
+    },
+    "lat": 37.5775,
+    "lng": 126.9734,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Dongdaemun Design Plaza",
+   "ko": "동대문디자인플라자",
+   "record": {
+    "region": "central",
+    "type": "museum",
+    "venue": {
+     "en": "Dongdaemun Design Plaza (DDP), Museum Hall 1",
+     "ko": "동대문디자인플라자(DDP) 뮤지엄 전시 1관"
+    },
+    "lat": 37.5665,
+    "lng": 127.0092,
+    "url": "https://ddp.or.kr"
+   },
+   "sources": [
+    "https://ddp.or.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Doosan Gallery",
+   "ko": "두산아트센터 두산갤러리",
+   "record": {
+    "region": "north",
+    "type": "nonprofit",
+    "venue": {
+     "en": "Doosan Gallery, Doosan Art Center",
+     "ko": "두산아트센터 두산갤러리"
+    },
+    "lat": 37.5718,
+    "lng": 127.001,
+    "url": "https://www.doosangallery.com"
+   },
+   "sources": [
+    "https://doosangallery.com/kr/exhibitions/current",
+    "https://doosangallery.com/kr/exhibitions/upcoming",
+    "https://www.doosangallery.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "drawingRoom",
+   "ko": "드로잉룸",
+   "record": {
+    "region": "samcheong",
+    "type": "gallery",
+    "venue": {
+     "en": "drawingRoom, Seochon",
+     "ko": "드로잉룸, 서촌"
+    },
+    "lat": 37.5795,
+    "lng": 126.9685,
+    "url": "https://www.drawingroom.kr"
+   },
+   "sources": [
+    "https://www.drawingroom.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Duarte Sequeira Seoul",
+   "ko": "두아르트 스퀘이라 서울",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Duarte Sequeira Seoul, 61-17 Hannam-daero 20-gil",
+     "ko": "두아르트 스퀘이라 서울(한남대로20길 61-17)"
+    },
+    "lat": 37.5354,
+    "lng": 127.0102,
+    "url": "https://duartesequeira.com"
+   },
+   "sources": [
+    "https://duartesequeira.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Duson Gallery",
+   "ko": "두손갤러리",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Esther Schipper Seoul",
+   "ko": "에스더쉬퍼 서울",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Esther Schipper Seoul",
+     "ko": "에스더쉬퍼 서울"
+    },
+    "lat": 37.5436,
+    "lng": 127.0024,
+    "url": "https://www.estherschipper.com"
+   },
+   "sources": [
+    "https://www.estherschipper.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "FOUNDRY SEOUL",
+   "ko": "파운드리 서울",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "FOUNDRY SEOUL, 223 Itaewon-ro",
+     "ko": "파운드리 서울(이태원로 223)"
+    },
+    "lat": 37.5354,
+    "lng": 126.9985,
+    "url": "https://foundryseoul.net"
+   },
+   "sources": [
+    "https://foundryseoul.net"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Futura Seoul",
+   "ko": "푸투라서울",
+   "record": {
+    "region": "samcheong",
+    "type": "museum",
+    "venue": {
+     "en": "Futura Seoul",
+     "ko": "푸투라서울"
+    },
+    "lat": 37.5823,
+    "lng": 126.9847,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Gallery Baton",
+   "ko": "갤러리바톤",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Gallery Baton",
+     "ko": "갤러리바톤"
+    },
+    "lat": 37.5358,
+    "lng": 126.9984,
+    "url": "https://gallerybaton.com"
+   },
+   "sources": [
+    "https://gallerybaton.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Gallery Chosun",
+   "ko": "갤러리조선",
+   "record": {
+    "region": "samcheong",
+    "type": "gallery",
+    "venue": {
+     "en": "Gallery Chosun",
+     "ko": "갤러리조선"
+    },
+    "lat": 37.579,
+    "lng": 126.9817,
+    "url": "https://gallerychosun.com"
+   },
+   "sources": [
+    "https://gallerychosun.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Gallery Hyundai",
+   "ko": "갤러리현대",
+   "record": {
+    "region": "samcheong",
+    "type": "gallery",
+    "venue": {
+     "en": "Gallery Hyundai",
+     "ko": "갤러리현대"
+    },
+    "lat": 37.5773,
+    "lng": 126.9799,
+    "url": "https://www.galleryhyundai.com"
+   },
+   "sources": [
+    "https://www.galleryhyundai.com"
+   ],
+   "checked": "2027-01-02",
+   "result": "none"
+  },
+  {
+   "name": "Gallery JJ",
+   "ko": "갤러리JJ",
+   "record": {
+    "region": "gangnam",
+    "type": "gallery",
+    "venue": {
+     "en": "Gallery JJ, Sinsa",
+     "ko": "갤러리JJ(신사)"
+    },
+    "lat": 37.5232,
+    "lng": 127.0291,
+    "url": "https://www.galleryjj.org"
+   },
+   "sources": [
+    "https://www.galleryjj.org"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Gallery Royal",
+   "ko": "갤러리로얄",
+   "record": {
+    "region": "gangnam",
+    "type": "gallery",
+    "venue": {
+     "en": "Gallery Royal, Royal&Co House B1, Nonhyeon",
+     "ko": "갤러리로얄(로얄앤코하우스 B1, 논현로 709)"
+    },
+    "lat": 37.5152,
+    "lng": 127.0298,
+    "url": "https://royallounge.iroyalbath.com/gallery/current_exh"
+   },
+   "sources": [
+    "https://royallounge.iroyalbath.com/gallery/current_exh"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Gallery Sejul",
+   "ko": "갤러리세줄",
+   "record": {
+    "region": "pyeongchang",
+    "type": "gallery",
+    "venue": {
+     "en": "Gallery Sejul",
+     "ko": "갤러리세줄"
+    },
+    "lat": 37.6127,
+    "lng": 126.9768,
+    "url": "https://www.sejul.com"
+   },
+   "sources": [
+    "https://www.sejul.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Gallery SP",
+   "ko": "갤러리 SP",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Gallery SP, 30 Hoenamu-ro 44ga-gil",
+     "ko": "갤러리 SP(회나무로44가길 30)"
+    },
+    "lat": 37.5383,
+    "lng": 126.9943,
+    "url": "https://gallerysp.com"
+   },
+   "sources": [
+    "https://gallerysp.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "GALLTHE'S",
+   "ko": "갤더스",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "GALLTHE'S, Gourmet 494 Hannam",
+     "ko": "갤더스(고메이494 한남, 한남대로 91)"
+    },
+    "lat": 37.5364,
+    "lng": 127.005,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Gana Art Center",
+   "ko": "가나아트센터",
+   "record": {
+    "region": "pyeongchang",
+    "type": "gallery",
+    "venue": {
+     "en": "Gana Art Center, Pyeongchang",
+     "ko": "가나아트센터(평창동)"
+    },
+    "lat": 37.6125,
+    "lng": 126.9765,
+    "url": "https://www.ganaart.com/"
+   },
+   "sources": [
+    "https://www.ganaart.com/"
+   ],
+   "checked": "2027-01-02",
+   "result": "show"
+  },
+  {
+   "name": "Gana Art Dosan",
+   "ko": "가나아트 도산",
+   "record": {
+    "region": "cheongdam",
+    "type": "gallery",
+    "venue": {
+     "en": "Gana Art Dosan",
+     "ko": "가나아트 도산"
+    },
+    "lat": 37.5243,
+    "lng": 127.0352,
+    "url": "https://www.ganaart.com/exhibition/hiroshi-sugito-2/"
+   },
+   "sources": [
+    "https://www.ganaart.com/",
+    "https://www.ganaart.com/exhibition/hiroshi-sugito-2/"
+   ],
+   "checked": "2027-01-02",
+   "result": "show"
+  },
+  {
+   "name": "Gana Art Hannam",
+   "ko": "가나아트 한남",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Gana Art Hannam, B1, 54 Jangmun-ro",
+     "ko": "가나아트 한남(장문로 54, 지하 1층)"
+    },
+    "lat": 37.5266,
+    "lng": 126.9957,
+    "url": "https://www.ganaart.com/"
+   },
+   "sources": [
+    "https://www.ganaart.com/"
+   ],
+   "checked": "2027-01-02",
+   "result": "none"
+  },
+  {
+   "name": "Gana Art Namsan",
+   "ko": "가나아트 남산",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Gladstone Seoul",
+   "ko": "글래드스톤 서울",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Gladstone Seoul (Hannam)",
+     "ko": "글래드스톤 서울(한남)"
+    },
+    "lat": 37.5382,
+    "lng": 127.0007,
+    "url": "https://www.gladstonegallery.com"
+   },
+   "sources": [
+    "https://www.gladstonegallery.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Global Sae-A Art Space",
+   "ko": "글로벌세아 아트스페이스",
+   "record": {
+    "region": "gangnam",
+    "type": "museum",
+    "venue": {
+     "en": "Global Sae-A Art Space, S-Tower, Daechi",
+     "ko": "글로벌세아 아트스페이스(대치동 S-TOWER)"
+    },
+    "lat": 37.5034,
+    "lng": 127.0655,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Groundseesaw Central",
+   "ko": "그라운드시소 센트럴",
+   "record": {
+    "region": "central",
+    "type": "gallery",
+    "venue": {
+     "en": "Groundseesaw Central (3F Grand Central, 14 Sejong-daero)",
+     "ko": "그라운드시소 센트럴(세종대로 14 그랜드센트럴 3층)"
+    },
+    "lat": 37.5579,
+    "lng": 126.9744,
+    "url": "https://groundseesaw.co.kr"
+   },
+   "sources": [
+    "https://groundseesaw.co.kr"
+   ],
+   "checked": "2027-01-02",
+   "result": "show"
+  },
+  {
+   "name": "Groundseesaw East",
+   "ko": "그라운드시소 이스트",
+   "record": {
+    "region": "seongsu",
+    "type": "gallery",
+    "venue": {
+     "en": "Groundseesaw East (2F East Pole, 402 Achasan-ro, Gwangjin-gu)",
+     "ko": "그라운드시소 이스트(광진구 아차산로 402 이스트폴 2층)"
+    },
+    "lat": 37.5368,
+    "lng": 127.0874,
+    "url": "https://groundseesaw.co.kr"
+   },
+   "sources": [
+    "https://groundseesaw.co.kr"
+   ],
+   "checked": "2027-01-02",
+   "result": "show"
+  },
+  {
+   "name": "Groundseesaw Hannam",
+   "ko": "그라운드시소 한남",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Groundseesaw Hannam (B1 Nine One Hannam, 91 Hannam-daero)",
+     "ko": "그라운드시소 한남(한남대로 91 나인원 한남 지하)"
+    },
+    "lat": 37.5364,
+    "lng": 127.005,
+    "url": "https://groundseesaw.co.kr"
+   },
+   "sources": [
+    "https://groundseesaw.co.kr"
+   ],
+   "checked": "2027-01-02",
+   "result": "show"
+  },
+  {
+   "name": "Groundseesaw Yongsan",
+   "ko": "그라운드시소 용산",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Groundseesaw Yongsan (8F Living Park, I'Park Mall, 55 Hangang-daero 23-gil)",
+     "ko": "그라운드시소 용산(한강대로23길 55 아이파크몰 리빙파크 8층)"
+    },
+    "lat": 37.5299,
+    "lng": 126.9648,
+    "url": "https://groundseesaw.co.kr"
+   },
+   "sources": [
+    "https://groundseesaw.co.kr"
+   ],
+   "checked": "2027-01-02",
+   "result": "show"
+  },
+  {
+   "name": "Gyeonggi Museum of Modern Art",
+   "ko": "경기도미술관",
+   "record": {
+    "region": "southgg",
+    "type": "museum",
+    "venue": {
+     "en": "Gyeonggi Museum of Modern Art, Ansan",
+     "ko": "경기도미술관(안산)"
+    },
+    "lat": 37.3258,
+    "lng": 126.8137,
+    "url": "https://gmoma.ggcf.kr"
+   },
+   "sources": [
+    "https://gmoma.ggcf.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Hakgojae Gallery",
+   "ko": "학고재",
+   "record": {
+    "region": "samcheong",
+    "type": "gallery",
+    "venue": {
+     "en": "Hakgojae Gallery",
+     "ko": "학고재"
+    },
+    "lat": 37.5803,
+    "lng": 126.9803,
+    "url": "https://www.hakgojae.com"
+   },
+   "sources": [
+    "https://www.hakgojae.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Hangaram Art Museum",
+   "ko": "예술의전당 한가람미술관 1층",
+   "record": {
+    "region": "seocho",
+    "type": "museum",
+    "venue": {
+     "en": "Hangaram Art Museum, Seoul Arts Center (1F)",
+     "ko": "예술의전당 한가람미술관 1층"
+    },
+    "lat": 37.4802,
+    "lng": 127.0141,
+    "url": "https://www.sac.or.kr/site/main/board/pressrelease/319536"
+   },
+   "sources": [
+    "https://www.sac.or.kr/site/main/board/pressrelease/319536"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Hangaram Design Museum",
+   "ko": "예술의전당 한가람디자인미술관",
+   "record": {
+    "region": "seocho",
+    "type": "museum",
+    "venue": {
+     "en": "Hangaram Design Museum, Seoul Arts Center",
+     "ko": "예술의전당 한가람디자인미술관"
+    },
+    "lat": 37.4798,
+    "lng": 127.0126,
+    "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77679"
+   },
+   "sources": [
+    "https://www.sac.or.kr/site/main/show/show_view?SN=77679"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "HITE Collection",
+   "ko": "하이트컬렉션",
+   "record": {
+    "region": "cheongdam",
+    "type": "nonprofit",
+    "venue": {
+     "en": "HITE Collection",
+     "ko": "하이트컬렉션"
+    },
+    "lat": 37.5225,
+    "lng": 127.0555,
+    "url": "https://www.hitecollection.com"
+   },
+   "sources": [
+    "https://www.hitecollection.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Hoam Museum of Art",
+   "ko": "호암미술관",
+   "record": {
+    "region": "southgg",
+    "type": "museum",
+    "venue": {
+     "en": "Hoam Museum of Art, Yongin",
+     "ko": "호암미술관(용인)"
+    },
+    "lat": 37.2945,
+    "lng": 127.1916,
+    "url": "https://www.leeumhoam.org"
+   },
+   "sources": [
+    "https://www.leeumhoam.org"
+   ],
+   "checked": "2027-01-02",
+   "result": "none"
+  },
+  {
+   "name": "Horim Museum",
+   "ko": "호림박물관 신사분관",
+   "record": {
+    "region": "gangnam",
+    "type": "museum",
+    "venue": {
+     "en": "Horim Museum, Sinsa",
+     "ko": "호림박물관 신사분관"
+    },
+    "lat": 37.5226,
+    "lng": 127.0363,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "House of Shinsegae",
+   "ko": "하우스오브신세계",
+   "record": {
+    "region": "central",
+    "type": "gallery",
+    "venue": {
+     "en": "House of Shinsegae, The Heritage 5F, Shinsegae Main Store, Myeongdong",
+     "ko": "하우스오브신세계(신세계백화점 본점 더 헤리티지 5층)"
+    },
+    "lat": 37.5606,
+    "lng": 126.9808,
+    "url": "https://deptmapp.shinsegae.com/culture/gallery/exhibition/list.do"
+   },
+   "sources": [
+    "https://deptmapp.shinsegae.com/culture/gallery/exhibition/list.do"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Hyundai Card Storage",
+   "ko": "현대카드 스토리지",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Hyundai Card Storage, Itaewon",
+     "ko": "현대카드 스토리지(이태원)"
+    },
+    "lat": 37.5368,
+    "lng": 127.0009,
+    "url": "https://dive.hyundaicard.com/web/storage/spaceMain.hdc"
+   },
+   "sources": [
+    "https://dive.hyundaicard.com/web/storage/spaceMain.hdc"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "IAH",
+   "ko": "이아",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Ilmin Museum of Art",
+   "ko": "일민미술관",
+   "record": {
+    "region": "central",
+    "type": "museum",
+    "venue": {
+     "en": "Ilmin Museum of Art",
+     "ko": "일민미술관"
+    },
+    "lat": 37.5701,
+    "lng": 126.9772,
+    "url": "https://ilmin.org"
+   },
+   "sources": [
+    "https://ilmin.org"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Jason Haam",
+   "ko": "제이슨함",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Johyun Gallery Seoul",
+   "ko": "조현화랑 서울",
+   "record": {
+    "region": "central",
+    "type": "gallery",
+    "venue": {
+     "en": "Johyun Gallery Seoul, The Shilla Seoul arcade (B1)",
+     "ko": "조현화랑 서울, 신라호텔 아케이드(지하 1층)"
+    },
+    "lat": 37.5557,
+    "lng": 127.0053,
+    "url": "https://www.johyungallery.com/exhibitions/206-almost/overview/"
+   },
+   "sources": [
+    "https://www.johyungallery.com/exhibitions/location/6/",
+    "https://www.johyungallery.com/exhibitions/206-almost/overview/"
+   ],
+   "checked": "2027-01-02",
+   "result": "show"
+  },
+  {
+   "name": "K&L Museum",
+   "ko": "K&L 뮤지엄",
+   "record": {
+    "region": "gwacheon",
+    "type": "museum",
+    "venue": {
+     "en": "K&L Museum",
+     "ko": "K&L 뮤지엄"
+    },
+    "lat": 37.4544,
+    "lng": 127.0018,
+    "url": "https://www.kandlmuseum.com/en/exhibitions/"
+   },
+   "sources": [
+    "https://www.kandlmuseum.com/en/exhibitions/"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Kansong Art Museum",
+   "ko": "간송미술관",
+   "record": {
+    "region": "seongbuk",
+    "type": "museum",
+    "venue": {
+     "en": "Kansong Art Museum",
+     "ko": "간송미술관"
+    },
+    "lat": 37.5935,
+    "lng": 126.9969,
+    "url": "https://kansong.org"
+   },
+   "sources": [
+    "https://kansong.org"
+   ],
+   "checked": "2027-01-02",
+   "result": "none"
+  },
+  {
+   "name": "KF Gallery",
+   "ko": "KF갤러리",
+   "record": {
+    "region": "euljiro",
+    "type": "nonprofit",
+    "venue": {
+     "en": "KF Gallery, Korea Foundation, 26 Eulji-ro 5-gil",
+     "ko": "KF갤러리(을지로5길 26)"
+    },
+    "lat": 37.5674,
+    "lng": 126.9851,
+    "url": "https://www.kf.or.kr"
+   },
+   "sources": [
+    "https://www.kf.or.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Kim Chong Yung Museum",
+   "ko": "김종영미술관",
+   "record": {
+    "region": "pyeongchang",
+    "type": "museum",
+    "venue": {
+     "en": "Kim Chong Yung Museum",
+     "ko": "김종영미술관"
+    },
+    "lat": 37.613,
+    "lng": 126.9775,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Kim Se-Choong Museum",
+   "ko": "김세중미술관",
+   "record": {
+    "region": "west",
+    "type": "museum",
+    "venue": {
+     "en": "Kim Se-Choong Museum, Hyochang-dong",
+     "ko": "김세중미술관(효창원로70길 35)"
+    },
+    "lat": 37.542,
+    "lng": 126.9639,
+    "url": "http://www.kimsechoong.com"
+   },
+   "sources": [
+    "http://www.kimsechoong.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Kim Tschang-Yeul's house and studio",
+   "ko": "김창열 화가의 집",
+   "record": {
+    "region": "pyeongchang",
+    "type": "museum",
+    "venue": {
+     "en": "Kim Tschang-Yeul's house and studio, 74 Pyeongchang 7-gil",
+     "ko": "김창열 화가의 집(평창7길 74)"
+    },
+    "lat": 37.6161,
+    "lng": 126.9787,
+    "url": "https://jfac.or.kr/site/main/content/kimty01"
+   },
+   "sources": [
+    "https://jfac.or.kr/site/main/content/kimty01"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Kimreeaa Gallery",
+   "ko": "김리아갤러리",
+   "record": {
+    "region": "cheongdam",
+    "type": "gallery",
+    "venue": {
+     "en": "Kimreeaa Gallery, Cheongdam",
+     "ko": "김리아갤러리(청담)"
+    },
+    "lat": 37.5263,
+    "lng": 127.0468,
+    "url": "https://www.kimreeaa.com"
+   },
+   "sources": [
+    "https://www.kimreeaa.com"
+   ],
+   "checked": "2027-01-02",
+   "result": "none"
+  },
+  {
+   "name": "Kukje Gallery",
+   "ko": "국제갤러리 한옥",
+   "record": {
+    "region": "samcheong",
+    "type": "gallery",
+    "venue": {
+     "en": "Kukje Gallery, Hanok",
+     "ko": "국제갤러리 한옥"
+    },
+    "lat": 37.5806,
+    "lng": 126.9806,
+    "url": "https://www.kukjegallery.com"
+   },
+   "sources": [
+    "https://www.kukjegallery.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Kumho Museum of Art",
+   "ko": "금호미술관",
+   "record": {
+    "region": "samcheong",
+    "type": "museum",
+    "venue": {
+     "en": "Kumho Museum of Art",
+     "ko": "금호미술관"
+    },
+    "lat": 37.5775,
+    "lng": 126.9799,
+    "url": "https://www.kumhomuseum.com"
+   },
+   "sources": [
+    "https://www.kumhomuseum.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Lazy Mike",
+   "ko": "Lazy Mike",
+   "record": {
+    "region": "cheongdam",
+    "type": "gallery",
+    "venue": {
+     "en": "Lazy Mike, Cheongdam",
+     "ko": "Lazy Mike, 청담"
+    },
+    "lat": 37.5275,
+    "lng": 127.0493,
+    "url": "https://lazymike.art"
+   },
+   "sources": [
+    "https://lazymike.art/exhibitions",
+    "https://lazymike.art"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Lee Eugean Gallery",
+   "ko": "이유진갤러리",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Leeahn Gallery Seoul",
+   "ko": "리안갤러리 서울",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Leeum Museum of Art",
+   "ko": "리움미술관",
+   "record": {
+    "region": "hannam",
+    "type": "museum",
+    "venue": {
+     "en": "Leeum Museum of Art",
+     "ko": "리움미술관"
+    },
+    "lat": 37.5379,
+    "lng": 126.9993,
+    "url": "https://www.leeumhoam.org"
+   },
+   "sources": [
+    "https://www.leeumhoam.org"
+   ],
+   "checked": "2027-01-02",
+   "result": "none"
+  },
+  {
+   "name": "Lehmann Maupin Seoul",
+   "ko": "리만머핀 서울",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Lehmann Maupin Seoul",
+     "ko": "리만머핀 서울"
+    },
+    "lat": 37.5349,
+    "lng": 126.9976,
+    "url": "https://www.lehmannmaupin.com"
+   },
+   "sources": [
+    "https://www.lehmannmaupin.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Locus Solus",
+   "ko": "로쿠스 솔루스",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Lotte Museum of Art",
+   "ko": "롯데뮤지엄",
+   "record": {
+    "region": "gangnam",
+    "type": "museum",
+    "venue": {
+     "en": "Lotte Museum of Art, Lotte World Tower, Jamsil",
+     "ko": "롯데뮤지엄, 롯데월드타워, 잠실"
+    },
+    "lat": 37.5126,
+    "lng": 127.1025,
+    "url": "https://www.lottemuseum.com"
+   },
+   "sources": [
+    "https://www.lottemuseum.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "MASSIMODECARLO Seoul",
+   "ko": "마시모데카를로 서울",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Meyer Riegger Wolff",
+   "ko": "마이어리거울프",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Meyer Riegger Wolff, Hannam",
+     "ko": "마이어리거울프(한남)"
+    },
+    "lat": 37.5368,
+    "lng": 127.0116,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "MMCA Deoksugung",
+   "ko": "국립현대미술관 덕수궁",
+   "record": {
+    "region": "central",
+    "type": "museum",
+    "venue": {
+     "en": "MMCA Deoksugung",
+     "ko": "국립현대미술관 덕수궁"
+    },
+    "lat": 37.5659,
+    "lng": 126.9737,
+    "url": "https://www.mmca.go.kr"
+   },
+   "sources": [
+    "https://www.mmca.go.kr/exhibitions/progressList.do",
+    "https://www.mmca.go.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "MMCA Gwacheon",
+   "ko": "국립현대미술관 과천 제2전시실",
+   "record": {
+    "region": "gwacheon",
+    "type": "museum",
+    "venue": {
+     "en": "MMCA Gwacheon, Gallery 2",
+     "ko": "국립현대미술관 과천 제2전시실"
+    },
+    "lat": 37.431,
+    "lng": 127.0197,
+    "url": "https://www.mmca.go.kr"
+   },
+   "sources": [
+    "https://www.mmca.go.kr/exhibitions/progressList.do",
+    "https://www.mmca.go.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "MMCA Seoul",
+   "ko": "국립현대미술관 서울",
+   "record": {
+    "region": "samcheong",
+    "type": "museum",
+    "venue": {
+     "en": "MMCA Seoul",
+     "ko": "국립현대미술관 서울"
+    },
+    "lat": 37.5796,
+    "lng": 126.9804,
+    "url": "https://www.mmca.go.kr"
+   },
+   "sources": [
+    "https://www.mmca.go.kr/exhibitions/progressList.do",
+    "https://www.mmca.go.kr",
+    "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhId=202603300002070"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "MODA Gallery",
+   "ko": "모다갤러리",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "MODA Gallery, 3F–4F, 132 Noksapyeong-daero",
+     "ko": "모다갤러리(녹사평대로 132, 3·4층)"
+    },
+    "lat": 37.5306,
+    "lng": 126.9912,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Museum Hanmi Samcheong",
+   "ko": "뮤지엄한미 삼청",
+   "record": {
+    "region": "samcheong",
+    "type": "museum",
+    "venue": {
+     "en": "Museum Hanmi Samcheong",
+     "ko": "뮤지엄한미 삼청"
+    },
+    "lat": 37.5879,
+    "lng": 126.9807,
+    "url": "https://museumhanmi.or.kr"
+   },
+   "sources": [
+    "https://museumhanmi.or.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Museumhead",
+   "ko": "뮤지엄헤드",
+   "record": {
+    "region": "samcheong",
+    "type": "nonprofit",
+    "venue": {
+     "en": "Museumhead, 84-3 Gyedong-gil",
+     "ko": "뮤지엄헤드(계동길 84-3)"
+    },
+    "lat": 37.5812,
+    "lng": 126.987,
+    "url": "http://museumhead.com/"
+   },
+   "sources": [
+    "http://museumhead.com/"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "N/A",
+   "ko": "N/A 갤러리",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Nam June Paik Art Center",
+   "ko": "백남준아트센터",
+   "record": {
+    "region": "southgg",
+    "type": "museum",
+    "venue": {
+     "en": "Nam June Paik Art Center, Yongin",
+     "ko": "백남준아트센터(용인)"
+    },
+    "lat": 37.2691,
+    "lng": 127.1106,
+    "url": "https://njp.ggcf.kr"
+   },
+   "sources": [
+    "https://njp.ggcf.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Nam-Seoul Museum of Art",
+   "ko": "서울시립 남서울미술관",
+   "record": {
+    "region": "south",
+    "type": "museum",
+    "venue": {
+     "en": "Nam-Seoul Museum of Art (SeMA)",
+     "ko": "서울시립 남서울미술관"
+    },
+    "lat": 37.4761,
+    "lng": 126.9796,
+    "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1614453"
+   },
+   "sources": [
+    "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1614453"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "National Museum of Korea",
+   "ko": "국립중앙박물관 특별전시실 1",
+   "record": {
+    "region": "hannam",
+    "type": "museum",
+    "venue": {
+     "en": "National Museum of Korea, Special Exhibition Gallery 1",
+     "ko": "국립중앙박물관 특별전시실 1"
+    },
+    "lat": 37.5239,
+    "lng": 126.9803,
+    "url": "https://www.museum.go.kr"
+   },
+   "sources": [
+    "https://www.museum.go.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "New Spring Project",
+   "ko": "뉴스프링프로젝트",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "New Spring Project, 1F, 22 Itaewon-ro 45-gil",
+     "ko": "뉴스프링프로젝트(이태원로45길 22, 1층)"
+    },
+    "lat": 37.5365,
+    "lng": 126.9984,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "OCI Museum of Art",
+   "ko": "OCI미술관",
+   "record": {
+    "region": "central",
+    "type": "museum",
+    "venue": {
+     "en": "OCI Museum of Art",
+     "ko": "OCI미술관"
+    },
+    "lat": 37.5735,
+    "lng": 126.983,
+    "url": "https://www.ocimuseum.org/"
+   },
+   "sources": [
+    "https://www.ocimuseum.org/"
+   ],
+   "checked": "2027-01-02",
+   "result": "show"
+  },
+  {
+   "name": "P21",
+   "ko": "P21",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "P21",
+     "ko": "P21"
+    },
+    "lat": 37.539,
+    "lng": 126.992,
+    "url": null
+   },
+   "sources": [
+    "https://ocula.com/art-galleries/p21/exhibitions/"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Pace Seoul",
+   "ko": "페이스 서울",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Pace Seoul",
+     "ko": "페이스 서울"
+    },
+    "lat": 37.5384,
+    "lng": 127.0014,
+    "url": "https://www.pacegallery.com"
+   },
+   "sources": [
+    "https://www.pacegallery.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Park Seo-Bo Museum",
+   "ko": "박서보미술관",
+   "record": {
+    "region": "yeonhui",
+    "type": "museum",
+    "venue": {
+     "en": "Park Seo-Bo Museum",
+     "ko": "박서보미술관"
+    },
+    "lat": 37.5715,
+    "lng": 126.9356,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Perrotin Seoul",
+   "ko": "페로탕 서울",
+   "record": {
+    "region": "cheongdam",
+    "type": "gallery",
+    "venue": {
+     "en": "Perrotin Seoul",
+     "ko": "페로탕 서울"
+    },
+    "lat": 37.523,
+    "lng": 127.0358,
+    "url": "https://www.perrotin.com"
+   },
+   "sources": [
+    "https://ocula.com/art-galleries/perrotin/exhibitions/",
+    "https://www.perrotin.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Pibi Gallery",
+   "ko": "피비갤러리",
+   "record": {
+    "region": "samcheong",
+    "type": "gallery",
+    "venue": {
+     "en": "Pibi Gallery",
+     "ko": "피비갤러리"
+    },
+    "lat": 37.5815,
+    "lng": 126.9818,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "piknic",
+   "ko": "피크닉",
+   "record": {
+    "region": "central",
+    "type": "museum",
+    "venue": {
+     "en": "piknic",
+     "ko": "피크닉"
+    },
+    "lat": 37.557,
+    "lng": 126.9781,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "PKM Gallery",
+   "ko": "PKM 갤러리",
+   "record": {
+    "region": "samcheong",
+    "type": "gallery",
+    "venue": {
+     "en": "PKM Gallery · PKM+",
+     "ko": "PKM 갤러리·PKM+"
+    },
+    "lat": 37.584,
+    "lng": 126.9801,
+    "url": "https://pkmgallery.com"
+   },
+   "sources": [
+    "https://ocula.com/art-galleries/pkm-gallery/exhibitions/",
+    "https://pkmgallery.com"
+   ],
+   "checked": "2027-01-02",
+   "result": "none"
+  },
+  {
+   "name": "Primary Practice",
+   "ko": "프라이머리 프랙티스",
+   "record": {
+    "region": "pyeongchang",
+    "type": "nonprofit",
+    "venue": {
+     "en": "Primary Practice, Buam-dong",
+     "ko": "프라이머리 프랙티스(부암동)"
+    },
+    "lat": 37.5935,
+    "lng": 126.964,
+    "url": "https://www.primarypractice.kr"
+   },
+   "sources": [
+    "https://www.primarypractice.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Project Space SARUBIA",
+   "ko": "프로젝트 스페이스 사루비아",
+   "record": {
+    "region": "samcheong",
+    "type": "nonprofit",
+    "venue": {
+     "en": "Project Space SARUBIA, B1, 4 Jahamun-ro 16-gil",
+     "ko": "프로젝트 스페이스 사루비아(자하문로16길 4, 지하)"
+    },
+    "lat": 37.5815,
+    "lng": 126.9714,
+    "url": "https://sarubia.org/278"
+   },
+   "sources": [
+    "https://sarubia.org/278",
+    "https://sarubia.org/277"
+   ],
+   "checked": "2027-01-02",
+   "result": "show"
+  },
+  {
+   "name": "PS CENTER",
+   "ko": "PS CENTER",
+   "record": {
+    "region": "euljiro",
+    "type": "nonprofit",
+    "venue": {
+     "en": "PS CENTER, Euljiro (3F, 18 Changgyeonggung-ro 5da-gil)",
+     "ko": "PS CENTER(을지예술센터, 창경궁로5다길 18, 3층)"
+    },
+    "lat": 37.5677,
+    "lng": 126.9966,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Ranee Seoul",
+   "ko": "라니서울",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Ranee Seoul, UN Village",
+     "ko": "라니서울(유엔빌리지)"
+    },
+    "lat": 37.5364,
+    "lng": 127.0128,
+    "url": "https://raneeseoul.com",
+    "appointment": {
+     "en": "House gallery; past shows required booking via Naver. Confirm before visiting.",
+     "ko": "주택형 하우스 갤러리, 이전 전시는 네이버 예약제. 방문 전 확인 필요"
+    }
+   },
+   "sources": [
+    "https://raneeseoul.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Sangeop Hwarang Euljiro",
+   "ko": "상업화랑 을지로",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "sangheeut",
+   "ko": "상히읗",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "sangheeut, 30 Sinheung-ro (Haebangchon)",
+     "ko": "상히읗(신흥로 30, 해방촌)"
+    },
+    "lat": 37.541,
+    "lng": 126.9872,
+    "url": "https://sangheeut.net"
+   },
+   "sources": [
+    "https://sangheeut.net"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Savina Museum of Contemporary Art",
+   "ko": "사비나미술관",
+   "record": {
+    "region": "north",
+    "type": "museum",
+    "venue": {
+     "en": "Savina Museum of Contemporary Art, Eunpyeong",
+     "ko": "사비나미술관"
+    },
+    "lat": 37.6301,
+    "lng": 126.9292,
+    "url": "https://savinamuseum.com/"
+   },
+   "sources": [
+    "https://savinamuseum.com/"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Sehwa Museum of Art",
+   "ko": "세화미술관",
+   "record": {
+    "region": "central",
+    "type": "museum",
+    "venue": {
+     "en": "Sehwa Museum of Art",
+     "ko": "세화미술관"
+    },
+    "lat": 37.5694,
+    "lng": 126.9729,
+    "url": null
+   },
+   "sources": [
+    "https://sehwamuseum.org/"
+   ],
+   "checked": "2027-01-02",
+   "result": "none"
+  },
+  {
+   "name": "Sejong Museum of Art",
+   "ko": "세종문화회관 세종미술관",
+   "record": {
+    "region": "central",
+    "type": "museum",
+    "venue": {
+     "en": "Sejong Museum of Art, Sejong Center",
+     "ko": "세종문화회관 세종미술관"
+    },
+    "lat": 37.5725,
+    "lng": 126.9756,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "SeMA Art Archives",
+   "ko": "서울시립 미술아카이브",
+   "record": {
+    "region": "pyeongchang",
+    "type": "museum",
+    "venue": {
+     "en": "SeMA Art Archives, Pyeongchang",
+     "ko": "서울시립 미술아카이브"
+    },
+    "lat": 37.608,
+    "lng": 126.9721,
+    "url": "https://sema.seoul.go.kr"
+   },
+   "sources": [
+    "https://sema.seoul.go.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "SeMA Seo-Seoul Museum of Art",
+   "ko": "서울시립 서서울미술관",
+   "record": {
+    "region": "west",
+    "type": "museum",
+    "venue": {
+     "en": "SeMA Seo-Seoul Museum of Art",
+     "ko": "서울시립 서서울미술관"
+    },
+    "lat": 37.4578,
+    "lng": 126.8956,
+    "url": "https://sema.seoul.go.kr"
+   },
+   "sources": [
+    "https://sema.seoul.go.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Seongbuk Museum of Art",
+   "ko": "성북구립미술관",
+   "record": {
+    "region": "seongbuk",
+    "type": "museum",
+    "venue": {
+     "en": "Seongbuk Museum of Art",
+     "ko": "성북구립미술관"
+    },
+    "lat": 37.5948,
+    "lng": 126.9949,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Seoul Hall of Urbanism & Architecture",
+   "ko": "서울도시건축전시관",
+   "record": {
+    "region": "central",
+    "type": "museum",
+    "venue": {
+     "en": "Seoul Hall of Urbanism & Architecture",
+     "ko": "서울도시건축전시관"
+    },
+    "lat": 37.5669,
+    "lng": 126.9767,
+    "url": "https://sca.seoul.go.kr"
+   },
+   "sources": [
+    "https://sca.seoul.go.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Seoul Museum of Art",
+   "ko": "서울시립미술관 서소문본관",
+   "record": {
+    "region": "central",
+    "type": "museum",
+    "venue": {
+     "en": "Seoul Museum of Art (SeMA), Seosomun",
+     "ko": "서울시립미술관 서소문본관"
+    },
+    "lat": 37.5642,
+    "lng": 126.9738,
+    "url": "https://sema.seoul.go.kr"
+   },
+   "sources": [
+    "https://sema.seoul.go.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Seoul Museum of Craft Art",
+   "ko": "서울공예박물관",
+   "record": {
+    "region": "samcheong",
+    "type": "museum",
+    "venue": {
+     "en": "Seoul Museum of Craft Art",
+     "ko": "서울공예박물관"
+    },
+    "lat": 37.5765,
+    "lng": 126.9836,
+    "url": "https://craftmuseum.seoul.go.kr/main"
+   },
+   "sources": [
+    "https://craftmuseum.seoul.go.kr/main",
+    "https://craftmuseum.seoul.go.kr/exhibit/plan/view/199"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Seoul Museum of Photography",
+   "ko": "서울시립 사진미술관",
+   "record": {
+    "region": "north",
+    "type": "museum",
+    "venue": {
+     "en": "Seoul Museum of Photography",
+     "ko": "서울시립 사진미술관"
+    },
+    "lat": 37.6556,
+    "lng": 127.0489,
+    "url": "https://sema.seoul.go.kr"
+   },
+   "sources": [
+    "https://sema.seoul.go.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Shinsegae Gallery",
+   "ko": "신세계갤러리 본점",
+   "record": {
+    "region": "central",
+    "type": "gallery",
+    "venue": {
+     "en": "Shinsegae Gallery, Shinsegae Department Store Main Store, Myeongdong",
+     "ko": "신세계갤러리 본점(신세계백화점 본점, 명동)"
+    },
+    "lat": 37.5609,
+    "lng": 126.981,
+    "url": "https://deptmapp.shinsegae.com/culture/gallery/exhibition/list.do"
+   },
+   "sources": [
+    "https://deptmapp.shinsegae.com/culture/gallery/exhibition/list.do"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Shinsegae Gallery Cheongdam",
+   "ko": "신세계갤러리 청담",
+   "record": {
+    "region": "cheongdam",
+    "type": "gallery",
+    "venue": {
+     "en": "Shinsegae Gallery Cheongdam, Boon the Shop Cheongdam",
+     "ko": "신세계갤러리 청담(분더샵 청담)"
+    },
+    "lat": 37.5259,
+    "lng": 127.0419,
+    "url": "https://deptmapp.shinsegae.com/culture/gallery/exhibition/list.do"
+   },
+   "sources": [
+    "https://deptmapp.shinsegae.com/culture/gallery/exhibition/list.do"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "SOMA Museum of Art",
+   "ko": "소마미술관 1관",
+   "record": {
+    "region": "gangnam",
+    "type": "museum",
+    "venue": {
+     "en": "SOMA Museum of Art, Building 1, Olympic Park",
+     "ko": "소마미술관 1관(올림픽공원)"
+    },
+    "lat": 37.5171,
+    "lng": 127.1182,
+    "url": "https://soma.kspo.or.kr/"
+   },
+   "sources": [
+    "https://soma.kspo.or.kr/"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "SONGEUN",
+   "ko": "송은",
+   "record": {
+    "region": "cheongdam",
+    "type": "nonprofit",
+    "venue": {
+     "en": "SONGEUN",
+     "ko": "송은"
+    },
+    "lat": 37.5242,
+    "lng": 127.044,
+    "url": "https://songeun.or.kr"
+   },
+   "sources": [
+    "https://songeun.or.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Space ISU",
+   "ko": "스페이스 이수",
+   "record": {
+    "region": "seocho",
+    "type": "nonprofit",
+    "venue": {
+     "en": "Space ISU, ISU Group building lobby, Banpo",
+     "ko": "스페이스 이수(이수그룹 사옥 로비, 반포동)"
+    },
+    "lat": 37.498,
+    "lng": 126.9935,
+    "url": "https://www.isu.co.kr/kor/culture/spaceisu.jsp"
+   },
+   "sources": [
+    "https://isu.co.kr/kor/culture/spaceisu.jsp",
+    "https://www.isu.co.kr/kor/culture/spaceisu.jsp"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Space K Seoul",
+   "ko": "스페이스K 서울",
+   "record": {
+    "region": "west",
+    "type": "museum",
+    "venue": {
+     "en": "Space K Seoul",
+     "ko": "스페이스K 서울"
+    },
+    "lat": 37.561,
+    "lng": 126.831,
+    "url": null
+   },
+   "sources": [
+    "https://www.spacek.co.kr/"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Space Willing N Dealing",
+   "ko": "스페이스 윌링앤딜링",
+   "record": {
+    "region": "samcheong",
+    "type": "nonprofit",
+    "venue": {
+     "en": "Space Willing N Dealing",
+     "ko": "스페이스 윌링앤딜링"
+    },
+    "lat": 37.5805,
+    "lng": 126.9705,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Sungkok Art Museum",
+   "ko": "성곡미술관",
+   "record": {
+    "region": "central",
+    "type": "museum",
+    "venue": {
+     "en": "Sungkok Art Museum",
+     "ko": "성곡미술관"
+    },
+    "lat": 37.5713,
+    "lng": 126.9677,
+    "url": null
+   },
+   "sources": [],
+   "checked": "2027-01-02",
+   "result": "show"
+  },
+  {
+   "name": "Suwon Museum of Art",
+   "ko": "수원시립미술관",
+   "record": {
+    "region": "southgg",
+    "type": "museum",
+    "venue": {
+     "en": "Suwon Museum of Art",
+     "ko": "수원시립미술관"
+    },
+    "lat": 37.2827,
+    "lng": 127.0159,
+    "url": "https://suma.suwon.go.kr"
+   },
+   "sources": [
+    "https://suma.suwon.go.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Tang Contemporary Art Seoul",
+   "ko": "탕컨템포러리아트 서울",
+   "record": {
+    "region": "cheongdam",
+    "type": "gallery",
+    "venue": {
+     "en": "Tang Contemporary Art Seoul, B2, 6 Apgujeong-ro 75-gil",
+     "ko": "탕컨템포러리아트 서울(압구정로75길 6, 지하 2층)"
+    },
+    "lat": 37.5261,
+    "lng": 127.047,
+    "url": "https://www.tangcontemporary.com/exhibitions-en"
+   },
+   "sources": [
+    "https://www.tangcontemporary.com/exhibitions-en"
+   ],
+   "checked": "2027-01-02",
+   "result": "none"
+  },
+  {
+   "name": "Thaddaeus Ropac Seoul Fort Hill",
+   "ko": "타데우스 로팍 서울 포트힐",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Thaddaeus Ropac Seoul Fort Hill",
+     "ko": "타데우스 로팍 서울 포트힐"
+    },
+    "lat": 37.5368,
+    "lng": 127.0127,
+    "url": "https://ropac.net"
+   },
+   "sources": [
+    "https://ropac.net"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "The Page Gallery",
+   "ko": "더페이지갤러리",
+   "record": {
+    "region": "seongsu",
+    "type": "gallery",
+    "venue": {
+     "en": "The Page Gallery, Galleria Foret, 32-14 Seoulsup 2-gil",
+     "ko": "더페이지갤러리(갤러리아 포레, 서울숲2길 32-14)"
+    },
+    "lat": 37.5455,
+    "lng": 127.043,
+    "url": "https://thepage-gallery.com"
+   },
+   "sources": [
+    "https://thepage-gallery.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "THE THIRD",
+   "ko": "더 써드",
+   "record": {
+    "region": "seongsu",
+    "type": "gallery",
+    "venue": {
+     "en": "THE THIRD, Seongsu",
+     "ko": "더 써드, 성수"
+    },
+    "lat": 37.5448,
+    "lng": 127.0436,
+    "url": "https://thethirdgallery.com"
+   },
+   "sources": [
+    "https://thethirdgallery.com/exhibitions",
+    "https://thethirdgallery.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "ThisWeekendRoom",
+   "ko": "디스위켄드룸",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "ThisWeekendRoom, 30 Hannam-daero 42-gil",
+     "ko": "디스위켄드룸(한남대로42길 30)"
+    },
+    "lat": 37.5434,
+    "lng": 127.0031,
+    "url": "http://thisweekendroom.com/study-of-tomorrows/"
+   },
+   "sources": [
+    "http://thisweekendroom.com/study-of-tomorrows/"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Total Museum of Contemporary Art",
+   "ko": "토탈미술관",
+   "record": {
+    "region": "pyeongchang",
+    "type": "museum",
+    "venue": {
+     "en": "Total Museum of Contemporary Art",
+     "ko": "토탈미술관"
+    },
+    "lat": 37.6121,
+    "lng": 126.9757,
+    "url": null
+   },
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Whanki Museum",
+   "ko": "환기미술관",
+   "record": {
+    "region": "pyeongchang",
+    "type": "museum",
+    "venue": {
+     "en": "Whanki Museum",
+     "ko": "환기미술관"
+    },
+    "lat": 37.5943,
+    "lng": 126.966,
+    "url": "https://whankimuseum.org"
+   },
+   "sources": [
+    "https://whankimuseum.org"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Whistle",
+   "ko": "휘슬",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Whistle, 12 Hoenamu-ro 13-gil (Gyeongnidan)",
+     "ko": "휘슬(회나무로13길 12, 경리단)"
+    },
+    "lat": 37.5399,
+    "lng": 126.9897,
+    "url": "https://whistlewhistle.kr"
+   },
+   "sources": [
+    "https://whistlewhistle.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "White Cube Seoul",
+   "ko": "화이트 큐브 서울",
+   "record": {
+    "region": "cheongdam",
+    "type": "gallery",
+    "venue": {
+     "en": "White Cube Seoul",
+     "ko": "화이트 큐브 서울"
+    },
+    "lat": 37.5227,
+    "lng": 127.0363,
+    "url": "https://www.whitecube.com/locations/white-cube-seoul"
+   },
+   "sources": [
+    "https://www.whitecube.com/locations/white-cube-seoul"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Whitestone Gallery Seoul",
+   "ko": "화이트스톤갤러리 서울",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Whitestone Gallery Seoul, 70 Sowol-ro",
+     "ko": "화이트스톤갤러리 서울(소월로 70)"
+    },
+    "lat": 37.5542,
+    "lng": 126.9781,
+    "url": "https://www.whitestone-gallery.com"
+   },
+   "sources": [
+    "https://www.whitestone-gallery.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Wooson Gallery Seoul",
+   "ko": "우손갤러리 서울",
+   "record": {
+    "region": "seongbuk",
+    "type": "gallery",
+    "venue": {
+     "en": "Wooson Gallery Seoul",
+     "ko": "우손갤러리 서울"
+    },
+    "lat": 37.5963,
+    "lng": 127.0002,
+    "url": "https://www.woosongallery.com"
+   },
+   "sources": [
+    "https://www.woosongallery.com"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Working With Friend",
+   "ko": "워킹위드프렌드",
+   "record": {
+    "region": "hannam",
+    "type": "gallery",
+    "venue": {
+     "en": "Working With Friend (WWF), 162 Hannam-daero",
+     "ko": "워킹위드프렌드(한남대로 162)"
+    },
+    "lat": 37.5424,
+    "lng": 127.0025,
+    "url": "https://wwf.kr"
+   },
+   "sources": [
+    "https://wwf.kr"
+   ],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "xlarge",
+   "ko": "엑스라지",
+   "record": {
+    "region": "samcheong",
+    "type": "gallery",
+    "venue": {
+     "en": "xlarge",
+     "ko": "엑스라지"
+    },
+    "lat": null,
+    "lng": null,
+    "url": "https://xlargegallery.com",
+    "appointment": {
+     "en": "Samcheong area. Wed–Sat, 12–6 p.m., 30-minute slots booked through xlargegallery.com; no same-day bookings. The exact address is sent after the booking is confirmed.",
+     "ko": "삼청동 일대. 수–토 12:00–18:00, 30분 단위 예약(xlargegallery.com), 당일 예약 불가. 정확한 주소는 예약 확정 후 안내"
+    }
+   },
+   "sources": [
+    "https://xlargegallery.com/exhibitions",
+    "https://xlargegallery.com"
+   ],
+   "checked": "2027-01-02",
+   "result": "none"
+  },
+  {
+   "name": "YPC SPACE",
+   "ko": "YPC 스페이스",
+   "record": null,
+   "sources": [],
+   "checked": null,
+   "result": null
+  },
+  {
+   "name": "Yun Hyong-keun House",
+   "ko": "윤형근의 집",
+   "record": {
+    "region": "west",
+    "type": "museum",
+    "venue": {
+     "en": "Yun Hyong-keun House, 19-17 Wausan-ro 21-gil, Seogyo-dong",
+     "ko": "윤형근의 집(와우산로21길 19-17, 서교동)"
+    },
+    "lat": 37.5517,
+    "lng": 126.9227,
+    "url": "https://www.yunhyongkeun.org/yun-hyong-keun-house",
+    "appointment": {
+     "en": "Book ahead.",
+     "ko": "사전 예약 필수"
+    }
+   },
+   "sources": [
+    "https://www.yunhyongkeun.org/yun-hyong-keun-house"
+   ],
+   "checked": null,
+   "result": null
+  }
+ ]
+}
