@@ -146,7 +146,7 @@ def kdate(d):
 def static_list(regions, shows, L, link=None, ep=None):
     """The exhibition list as plain HTML, so that search engines read it without scripts."""
     parts = []
-    for r in regions:
+    for r in sorted(regions, key=lambda r: (r["id"] == "onrequest", r[L].lower())):   # A to Z, 가나다
         items = [x for x in shows if x["region"] == r["id"]]
         if not items:
             continue

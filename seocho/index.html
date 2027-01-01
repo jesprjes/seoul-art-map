@@ -558,6 +558,9 @@ footer .by a { color: inherit; white-space: nowrap; }
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function proj(lng, lat) { var p = MAP.proj; return [(lng - p.lon0) * p.k * p.s, (p.lat1 - lat) * p.s]; }
+  // Areas run A to Z in English and 가나다 in Korean; "location on request" stays last.
+  function byName(list, L, name) { return list.slice().sort(function (a, b) { return (a.id === "onrequest") - (b.id === "onrequest") || name(a).localeCompare(name(b), L); }); }
+  function regionsAZ(L) { return byName(DATA.regions, L, function (r) { return r[L]; }); }
   function regionById(id) { for (var i = 0; i < DATA.regions.length; i++) if (DATA.regions[i].id === id) return DATA.regions[i]; }
 
   function active() {
@@ -759,7 +762,7 @@ footer .by a { color: inherit; white-space: nowrap; }
     fr.appendChild(opt(t.seoul, cnt(function (e) { return regionById(e.region).area === "seoul"; }), state.region === "seoul" && !state.route, pickRegion("seoul")));
     fr.appendChild(opt(t.gyeonggi, cnt(function (e) { return regionById(e.region).area === "gyeonggi"; }), state.region === "gyeonggi" && !state.route, pickRegion("gyeonggi")));
     fr.appendChild(optSep());
-    DATA.regions.forEach(function (r) {
+    regionsAZ(L).forEach(function (r) {
       var n = cnt(function (e) { return e.region === r.id; });
       if (!n && state.region !== r.id) return;
       fr.appendChild(opt(r[L], n, state.region === r.id && !state.route, pickRegion(r.id)));
@@ -798,7 +801,7 @@ footer .by a { color: inherit; white-space: nowrap; }
     var mr = myRoute();
     fo.appendChild(opt(t.rt_none, null, !state.route, function () { if (state.route) setRoute(state.route); }));
     fo.appendChild(optSep());
-    (mr ? ROUTES.concat([mr]) : ROUTES).forEach(function (r) {
+    byName(ROUTES, L, function (r) { return r.short[L]; }).concat(mr ? [mr] : []).forEach(function (r) {
       fo.appendChild(opt(r.short[L], r.stops.length, state.route === r.id, function () { if (state.route !== r.id) setRoute(r.id); }));
     });
     var cr = state.route ? routeById(state.route) : null;
@@ -890,7 +893,7 @@ footer .by a { color: inherit; white-space: nowrap; }
     }
     var order = { closing: 0, new: 1, on: 2, soon: 3, between: 4 };
     var FT = state.route ? routeById(state.route) : null, RT = activeRoute(), legSeen = {};
-    var groups = FT ? [{ id: "route", area: "route", en: RT.title.en, ko: RT.title.ko }] : DATA.regions;
+    var groups = FT ? [{ id: "route", area: "route", en: RT.title.en, ko: RT.title.ko }] : regionsAZ(L);
     groups.forEach(function (r) {
       var items = FT ? shown.slice() : shown.filter(function (e) { return e.region === r.id; });
       if (!items.length) return;

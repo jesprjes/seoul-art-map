@@ -447,6 +447,9 @@ footer .by a { color: inherit; white-space: nowrap; }
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function proj(lng, lat) { var p = MAP.proj; return [(lng - p.lon0) * p.k * p.s, (p.lat1 - lat) * p.s]; }
+  // Areas run A to Z in English and 가나다 in Korean.
+  function byName(list, L, name) { return list.slice().sort(function (a, b) { return (a.id === "onrequest") - (b.id === "onrequest") || name(a).localeCompare(name(b), L); }); }
+  function regionsAZ(L) { return byName(DATA.regions, L, function (r) { return r[L]; }); }
   function regionById(id) { for (var i = 0; i < DATA.regions.length; i++) if (DATA.regions[i].id === id) return DATA.regions[i]; }
 
   function active() {
@@ -541,7 +544,7 @@ footer .by a { color: inherit; white-space: nowrap; }
       fr.appendChild(opt(a[1], cnt(function (e) { return regionById(e.region).area === a[0]; }), state.region === a[0], function () { setRegion(a[0]); }));
     });
     fr.appendChild(optSep());
-    DATA.regions.forEach(function (r) {
+    regionsAZ(L).forEach(function (r) {
       var n = cnt(function (e) { return e.region === r.id; });
       if (!n && state.region !== r.id) return;
       fr.appendChild(opt(r[L], n, state.region === r.id, function () { setRegion(r.id); }));
@@ -622,7 +625,7 @@ footer .by a { color: inherit; white-space: nowrap; }
     el.innerHTML = "";
     if (!shown.length) { el.innerHTML = '<p class="empty">' + t.none + "</p>"; return; }
     var order = { closing: 0, new: 1, on: 2, soon: 3, between: 4 };
-    DATA.regions.forEach(function (r) {
+    regionsAZ(L).forEach(function (r) {
       var items = shown.filter(function (e) { return e.region === r.id; });
       if (!items.length) return;
       items.sort(function (a, b) {
