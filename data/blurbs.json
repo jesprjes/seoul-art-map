@@ -11,6 +11,10 @@
   "en": "New works look at people driven to tragedy by Korean historical and social circumstances.",
   "ko": "한국의 역사와 사회적 상황이 비극으로 내몬 사람들을 다루는 작업을 선보입니다."
  },
+ "arario-sim": {
+  "en": "Three floors of the gallery become a hotel whose guests are people's secrets, laid out like a digestive tract from front desk to lounge.",
+  "ko": "갤러리 세 개 층을 사람들의 비밀이 투숙하는 호텔로 바꿉니다. 프런트에서 라운지까지 소화기관처럼 이어지는 구조입니다."
+ },
  "arariomuseum-parkwunggyu": {
   "en": "Ink paintings and a folding screen turn unpleasant things, such as slugs and hair from a drain, into strange bodies. In the basement of a landmark 1970s brick building.",
   "ko": "민달팽이나 배수구의 머리카락처럼 불쾌한 대상을 낯선 몸으로 바꿔 그린 회화와 병풍을 선보입니다. 옛 공간 사옥의 지하 전시실에서 열립니다."
@@ -107,6 +111,18 @@
   "en": "Mixed-media installations using mirrors, light, sound, water and books to explore presence through relationships among people, other life, and time.",
   "ko": "거울, 빛, 소리, 물, 책을 활용한 혼합매체 설치 작업으로, 사람과 다른 생명, 시간이 맺는 관계를 통해 존재의 의미를 탐구합니다. 거울 미로와 스케치북 수백 권을 투사한 대형 화면 등이 놓입니다."
  },
+ "gana-changmaria": {
+  "en": "About 20 paintings and sculptures. In one series the artist breaks a moon jar and sets the pieces inside another jar.",
+  "ko": "회화와 조각 약 20점입니다. 달항아리를 깨뜨린 뒤 그 조각을 다른 항아리 안에 넣은 연작이 포함됩니다."
+ },
+ "gana-mountain": {
+  "en": "Seven modern Korean painters from different generations paint mountains, including a 1964 work by Yoo Youngkuk.",
+  "ko": "세대가 다른 한국 근현대 작가 7인이 그린 산을 모았습니다. 유영국의 1964년 작이 포함됩니다."
+ },
+ "ganadosan-sugito": {
+  "en": "The opening show of the gallery's Dosan space: spare paintings of small houses, fruit and short lines by a painter trained in nihonga.",
+  "ko": "가나아트 도산의 개관전입니다. 일본화를 배운 작가가 작은 집, 과일, 짧은 선을 간결하게 그린 회화를 선보입니다."
+ },
  "gladstone-katz": {
   "en": "A solo show by the American painter known for large, flat portraits and landscapes.",
   "ko": "크고 평면적인 인물화와 풍경화로 알려진 미국 화가의 개인전입니다."
@@ -163,9 +179,13 @@
   "en": "About 20 landscape paintings, drawings, and paper collages of lakes, trees, houses, and hills in smooth oil surfaces and warm pastel tones.",
   "ko": "호수, 나무, 집, 언덕 등을 단순한 형태와 따뜻한 파스텔 톤으로 그린 풍경화와 드로잉, 종이 콜라주 약 20점을 선보입니다."
  },
- "joeun-choi": {
-  "en": "26 paintings and drawings that turn everyday encounters with nature into color and line.",
-  "ko": "일상에서 만난 자연과 그때의 감정을 색과 선으로 옮긴 회화와 드로잉 26점입니다."
+ "johyun-almost": {
+  "en": "Porcelain jars that rework Joseon white ware meet works in charcoal. In joint pieces, one artist brushes charcoal onto the other's porcelain.",
+  "ko": "조선백자를 다시 해석한 도자와 숯 작업을 함께 보여줍니다. 권대섭의 백자 위에 이배가 숯을 칠한 협업작도 있습니다."
+ },
+ "kansong-sangseo": {
+  "en": "Paulownia box inscriptions recording how works were acquired and appraised, shown with 51 items of Joseon painting, calligraphy and modern art.",
+  "ko": "오동나무 상자에 먹으로 쓴 상서(箱書)로 소장품의 입수와 감정, 보존 내력을 살펴봅니다. 상서와 김홍도, 김정희 등의 작품 51건을 선보입니다."
  },
  "kcy-oh": {
   "en": "A sculptor asks what makes something a work of art, and how people and things change between here and there, now and later.",
@@ -275,13 +295,13 @@
   "en": "85 works by 49 artists from Kunsthaus Zürich, grouped by how art responded to upheavals such as the French Revolution and the discovery of X-rays.",
   "ko": "스위스 쿤스트하우스 취리히 소장품 85점을 국내에서 처음 선보입니다. 프랑스 혁명과 X선 발견 같은 격변기에 예술이 보인 반응을 주제별로 구성했습니다."
  },
+ "oci-yun": {
+  "en": "Solo show by a Korean sculptor, the museum's first exhibition of 2027.",
+  "ko": "조각가 윤성필의 개인전입니다. OCI미술관의 2027년 첫 전시입니다."
+ },
  "pace-evelyn": {
   "en": "Nine oil paintings and recent works on paper on London city life, drawing on glass reflections, graffiti and light on concrete.",
   "ko": "런던의 도시 생활을 주제로 한 유화 9점과 최근 종이 작업을 선보이는 한국 첫 개인전입니다. 유리 건물의 반사와 그래피티, 콘크리트 위 석양빛에서 추상을 끌어냅니다."
- },
- "pageroom8-wayu": {
-  "en": "31 works by three painters who use traditional Korean materials, shown in a converted apartment building in Seochon, near the mountain that Jeong Seon painted.",
-  "ko": "한국화 작가 3인의 작품 31점을 선보입니다. 겸재 정선이 그린 인왕산 가까이, 다세대 주택을 고친 옥인동 공간에서 열립니다."
  },
  "parkseobo-dodinh": {
   "en": "42 paintings by two artists from different eras, shown across three floors around the themes of emptying out and layered time and material.",
@@ -298,10 +318,6 @@
  "pkm-jeong": {
   "en": "More than 30 new works, from abstraction to figuration, including large paintings and shaped panels, explore the self as it changes with relationships.",
   "ko": "추상과 구상을 오가는 신작 30여 점을 선보입니다. 대형 회화와 변형 패널 작업을 통해 관계에 따라 변하는 자아를 다룹니다."
- },
- "pnc-jisujang": {
-  "en": "About 60 paintings, drawings, ceramics and installations on anger passed between mother and daughter, starting from the artist's memory of her mother's yellowed hands and feet.",
-  "ko": "어머니와 딸 사이에서 되풀이되는 분노를 다룬 회화, 드로잉, 도자, 설치 60여 점입니다. 어린 시절 본 어머니의 노란 손과 발에서 출발했습니다."
  },
  "pompidou-anadol": {
   "en": "Room-size moving images made by AI from more than two million photographs taken by the Hubble telescope, the space station and a Mars orbiter.",
@@ -434,6 +450,10 @@
  "suma-leeyoungil": {
   "en": "Unreleased works from the artist's Suwon years, representative colored paintings, and about 40 archival items such as catalogs and photographs.",
   "ko": "수원 시기의 미공개 작품과 대표작, 도록과 신문 기사, 사진 등 아카이브 자료 40여 점을 선보입니다. 근대 채색화 작가로 다시 살펴봅니다."
+ },
+ "sungkok-arkoleap": {
+  "en": "Artists based outside Seoul show painting, sculpture and installation on loss and memory, part of a program shared by four museums.",
+  "ko": "서울 밖에서 활동하는 작가들이 상실과 기억을 다룬 회화, 조각, 설치를 선보입니다. 미술관 네 곳이 함께 여는 전시입니다."
  },
  "total-yearzero": {
   "en": "More than 60 artists in 42 stories across eight zones, covering 120 years from the 1903 migration to Hawaii to today, for the museum's 50th anniversary.",

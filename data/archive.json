@@ -3290,66 +3290,6 @@
    }
   }
  },
- "pnc-jisujang": {
-  "map": "seoul",
-  "mod": "2026-12-31",
-  "rec": {
-   "id": "pnc-jisujang",
-   "region": "samcheong",
-   "type": "gallery",
-   "venue": {
-    "en": "PNC Gallery, 42 Palpan-gil",
-    "ko": "피앤씨갤러리(팔판길 42)"
-   },
-   "lat": 37.5836,
-   "lng": 126.9814,
-   "url": null,
-   "title": {
-    "en": "Things that are not bodies",
-    "ko": "몸이 아닌 것들"
-   },
-   "artists": {
-    "en": "Jisu Jang",
-    "ko": "장지수"
-   },
-   "start": "2026-12-03",
-   "end": "2027-01-28",
-   "blurb": {
-    "en": "About 60 paintings, drawings, ceramics and installations on anger passed between mother and daughter, starting from the artist's memory of her mother's yellowed hands and feet.",
-    "ko": "어머니와 딸 사이에서 되풀이되는 분노를 다룬 회화, 드로잉, 도자, 설치 60여 점입니다. 어린 시절 본 어머니의 노란 손과 발에서 출발했습니다."
-   }
-  }
- },
- "pageroom8-wayu": {
-  "map": "seoul",
-  "mod": "2026-12-31",
-  "rec": {
-   "id": "pageroom8-wayu",
-   "region": "samcheong",
-   "type": "gallery",
-   "venue": {
-    "en": "PAGEROOM8, 3F, 18 Ogin-gil",
-    "ko": "페이지룸8(옥인길 18)"
-   },
-   "lat": 37.5807,
-   "lng": 126.9676,
-   "url": "https://www.pageroom8.com/",
-   "title": {
-    "en": "WAYU: Landscapes of the Mind",
-    "ko": "와유: 마음은 풍경 속을 노닌다"
-   },
-   "artists": {
-    "en": "Donghyun Son, Eunsil Lee, Haena Jung",
-    "ko": "손동현, 이은실, 정해나"
-   },
-   "start": "2026-12-05",
-   "end": "2027-01-09",
-   "blurb": {
-    "en": "31 works by three painters who use traditional Korean materials, shown in a converted apartment building in Seochon, near the mountain that Jeong Seon painted.",
-    "ko": "한국화 작가 3인의 작품 31점을 선보입니다. 겸재 정선이 그린 인왕산 가까이, 다세대 주택을 고친 옥인동 공간에서 열립니다."
-   }
-  }
- },
  "pompidou-anadol": {
   "map": "seoul",
   "mod": "2026-12-31",
@@ -3560,36 +3500,6 @@
    "blurb": {
     "en": "About 20 paintings, videos, weavings and installations that start from nature and daily life in warm climates. Free admission.",
     "ko": "중남미와 동남아시아, 한국 작가 8명이 자연과 일상에서 출발한 회화, 영상, 직조, 설치 20여 점을 선보입니다. 무료입니다."
-   }
-  }
- },
- "joeun-choi": {
-  "map": "seoul",
-  "mod": "2026-12-31",
-  "rec": {
-   "id": "joeun-choi",
-   "region": "hannam",
-   "type": "gallery",
-   "venue": {
-    "en": "Gallery Joeun, 3 Itaewon-ro 55ga-gil",
-    "ko": "갤러리조은(이태원로55가길 3)"
-   },
-   "lat": 37.538,
-   "lng": 127.0006,
-   "url": null,
-   "title": {
-    "en": "From Here to There",
-    "ko": "From Here to There"
-   },
-   "artists": {
-    "en": "Choi Myung Ae",
-    "ko": "최명애"
-   },
-   "start": "2026-12-17",
-   "end": "2027-01-09",
-   "blurb": {
-    "en": "26 paintings and drawings that turn everyday encounters with nature into color and line.",
-    "ko": "일상에서 만난 자연과 그때의 감정을 색과 선으로 옮긴 회화와 드로잉 26점입니다."
    }
   }
  },
@@ -4479,6 +4389,217 @@
    "blurb": {
     "en": "27 paintings, sculptures, photographs, videos and calligraphy from the collection, with space for visitors to write their own readings.",
     "ko": "소장품 가운데 회화와 조각, 사진, 영상, 서예 27점을 골랐습니다. 관람객이 직접 해석을 써서 나눌 수 있습니다."
+   }
+  }
+ },
+ "arario-sim": {
+  "map": "seoul",
+  "mod": "2027-01-02",
+  "rec": {
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Arario Gallery Seoul",
+    "ko": "아라리오갤러리 서울"
+   },
+   "lat": 37.5779,
+   "lng": 126.9885,
+   "url": "https://www.arariogallery.com",
+   "id": "arario-sim",
+   "title": {
+    "en": "The Ugly Hotel: Sounds Through the Keyhole",
+    "ko": "The Ugly Hotel: Sounds Through the Keyhole"
+   },
+   "artists": {
+    "en": "Sim Raejung",
+    "ko": "심래정"
+   },
+   "start": "2027-01-07",
+   "end": "2027-02-27",
+   "blurb": {
+    "en": "Three floors of the gallery become a hotel whose guests are people's secrets, laid out like a digestive tract from front desk to lounge.",
+    "ko": "갤러리 세 개 층을 사람들의 비밀이 투숙하는 호텔로 바꿉니다. 프런트에서 라운지까지 소화기관처럼 이어지는 구조입니다."
+   }
+  }
+ },
+ "johyun-almost": {
+  "map": "seoul",
+  "mod": "2027-01-02",
+  "rec": {
+   "region": "central",
+   "type": "gallery",
+   "venue": {
+    "en": "Johyun Gallery Seoul, The Shilla Seoul arcade (B1)",
+    "ko": "조현화랑 서울, 신라호텔 아케이드(지하 1층)"
+   },
+   "lat": 37.5557,
+   "lng": 127.0053,
+   "url": "https://www.johyungallery.com/exhibitions/206-almost/overview/",
+   "id": "johyun-almost",
+   "title": {
+    "en": "Almost",
+    "ko": "충분히 가까운"
+   },
+   "artists": {
+    "en": "Kwon Dae-sup, Lee Bae",
+    "ko": "권대섭, 이배"
+   },
+   "start": "2026-12-22",
+   "end": "2027-02-21",
+   "blurb": {
+    "en": "Porcelain jars that rework Joseon white ware meet works in charcoal. In joint pieces, one artist brushes charcoal onto the other's porcelain.",
+    "ko": "조선백자를 다시 해석한 도자와 숯 작업을 함께 보여줍니다. 권대섭의 백자 위에 이배가 숯을 칠한 협업작도 있습니다."
+   }
+  }
+ },
+ "oci-yun": {
+  "map": "seoul",
+  "mod": "2027-01-02",
+  "rec": {
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "OCI Museum of Art",
+    "ko": "OCI미술관"
+   },
+   "lat": 37.5735,
+   "lng": 126.983,
+   "url": "https://www.ocimuseum.org/",
+   "id": "oci-yun",
+   "title": {
+    "en": "Avant-Classic",
+    "ko": "아방클래식"
+   },
+   "artists": {
+    "en": "Yun Sungfeel",
+    "ko": "윤성필"
+   },
+   "start": "2027-01-14",
+   "end": "2027-03-20",
+   "blurb": {
+    "en": "Solo show by a Korean sculptor, the museum's first exhibition of 2027.",
+    "ko": "조각가 윤성필의 개인전입니다. OCI미술관의 2027년 첫 전시입니다."
+   },
+   "unofficialEn": true
+  }
+ },
+ "sungkok-arkoleap": {
+  "map": "seoul",
+  "mod": "2027-01-02",
+  "rec": {
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "Sungkok Art Museum",
+    "ko": "성곡미술관"
+   },
+   "lat": 37.5713,
+   "lng": 126.9677,
+   "url": null,
+   "id": "sungkok-arkoleap",
+   "title": {
+    "en": "2026 ARKO LEAP",
+    "ko": "2026 ARKO LEAP"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-12-29",
+   "end": "2027-01-24",
+   "blurb": {
+    "en": "Artists based outside Seoul show painting, sculpture and installation on loss and memory, part of a program shared by four museums.",
+    "ko": "서울 밖에서 활동하는 작가들이 상실과 기억을 다룬 회화, 조각, 설치를 선보입니다. 미술관 네 곳이 함께 여는 전시입니다."
+   }
+  }
+ },
+ "gana-mountain": {
+  "map": "seoul",
+  "mod": "2027-01-02",
+  "rec": {
+   "region": "pyeongchang",
+   "type": "gallery",
+   "venue": {
+    "en": "Gana Art Center, Pyeongchang",
+    "ko": "가나아트센터(평창동)"
+   },
+   "lat": 37.6125,
+   "lng": 126.9765,
+   "url": "https://www.ganaart.com/",
+   "id": "gana-mountain",
+   "title": {
+    "en": "And Still, the Mountain Stands",
+    "ko": "산은 움직이지 않고"
+   },
+   "artists": {
+    "en": "Kim Whanki, Yoo Youngkuk, Hwang Jai-Hyoung and others",
+    "ko": "김환기, 유영국, 이성자, 윤명로, 황재형, 오치균, 이명복"
+   },
+   "start": "2026-12-03",
+   "end": "2027-01-10",
+   "blurb": {
+    "en": "Seven modern Korean painters from different generations paint mountains, including a 1964 work by Yoo Youngkuk.",
+    "ko": "세대가 다른 한국 근현대 작가 7인이 그린 산을 모았습니다. 유영국의 1964년 작이 포함됩니다."
+   }
+  }
+ },
+ "gana-changmaria": {
+  "map": "seoul",
+  "mod": "2027-01-02",
+  "rec": {
+   "region": "pyeongchang",
+   "type": "gallery",
+   "venue": {
+    "en": "Gana Art Center, Space 97, Pyeongchang",
+    "ko": "가나아트센터 스페이스97(평창동)"
+   },
+   "lat": 37.6125,
+   "lng": 126.9765,
+   "url": "https://www.ganaart.com/",
+   "id": "gana-changmaria",
+   "title": {
+    "en": "When Even Dust Shines",
+    "ko": "When Even Dust Shines"
+   },
+   "artists": {
+    "en": "Maria Chang",
+    "ko": "장마리아"
+   },
+   "start": "2026-12-11",
+   "end": "2027-01-10",
+   "blurb": {
+    "en": "About 20 paintings and sculptures. In one series the artist breaks a moon jar and sets the pieces inside another jar.",
+    "ko": "회화와 조각 약 20점입니다. 달항아리를 깨뜨린 뒤 그 조각을 다른 항아리 안에 넣은 연작이 포함됩니다."
+   }
+  }
+ },
+ "ganadosan-sugito": {
+  "map": "seoul",
+  "mod": "2027-01-02",
+  "rec": {
+   "region": "cheongdam",
+   "type": "gallery",
+   "venue": {
+    "en": "Gana Art Dosan",
+    "ko": "가나아트 도산"
+   },
+   "lat": null,
+   "lng": null,
+   "url": "https://www.ganaart.com/exhibition/hiroshi-sugito/",
+   "id": "ganadosan-sugito",
+   "title": {
+    "en": "placing the apples",
+    "ko": "placing the apples"
+   },
+   "artists": {
+    "en": "Hiroshi Sugito",
+    "ko": "스기토 히로시"
+   },
+   "start": "2027-01-15",
+   "end": "2027-02-21",
+   "blurb": {
+    "en": "The opening show of the gallery's Dosan space: spare paintings of small houses, fruit and short lines by a painter trained in nihonga.",
+    "ko": "가나아트 도산의 개관전입니다. 일본화를 배운 작가가 작은 집, 과일, 짧은 선을 간결하게 그린 회화를 선보입니다."
    }
   }
  }

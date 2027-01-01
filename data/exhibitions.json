@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-02",
  "regions": [
   {
    "id": "samcheong",
@@ -3274,58 +3274,6 @@
    }
   },
   {
-   "id": "pnc-jisujang",
-   "region": "samcheong",
-   "type": "gallery",
-   "venue": {
-    "en": "PNC Gallery, 42 Palpan-gil",
-    "ko": "피앤씨갤러리(팔판길 42)"
-   },
-   "lat": 37.5836,
-   "lng": 126.9814,
-   "url": null,
-   "title": {
-    "en": "Things that are not bodies",
-    "ko": "몸이 아닌 것들"
-   },
-   "artists": {
-    "en": "Jisu Jang",
-    "ko": "장지수"
-   },
-   "start": "2026-12-03",
-   "end": "2027-01-28",
-   "blurb": {
-    "en": "About 60 paintings, drawings, ceramics and installations on anger passed between mother and daughter, starting from the artist's memory of her mother's yellowed hands and feet.",
-    "ko": "어머니와 딸 사이에서 되풀이되는 분노를 다룬 회화, 드로잉, 도자, 설치 60여 점입니다. 어린 시절 본 어머니의 노란 손과 발에서 출발했습니다."
-   }
-  },
-  {
-   "id": "pageroom8-wayu",
-   "region": "samcheong",
-   "type": "gallery",
-   "venue": {
-    "en": "PAGEROOM8, 3F, 18 Ogin-gil",
-    "ko": "페이지룸8(옥인길 18)"
-   },
-   "lat": 37.5807,
-   "lng": 126.9676,
-   "url": "https://www.pageroom8.com/",
-   "title": {
-    "en": "WAYU: Landscapes of the Mind",
-    "ko": "와유: 마음은 풍경 속을 노닌다"
-   },
-   "artists": {
-    "en": "Donghyun Son, Eunsil Lee, Haena Jung",
-    "ko": "손동현, 이은실, 정해나"
-   },
-   "start": "2026-12-05",
-   "end": "2027-01-09",
-   "blurb": {
-    "en": "31 works by three painters who use traditional Korean materials, shown in a converted apartment building in Seochon, near the mountain that Jeong Seon painted.",
-    "ko": "한국화 작가 3인의 작품 31점을 선보입니다. 겸재 정선이 그린 인왕산 가까이, 다세대 주택을 고친 옥인동 공간에서 열립니다."
-   }
-  },
-  {
    "id": "pompidou-anadol",
    "region": "west",
    "type": "museum",
@@ -3511,29 +3459,734 @@
    }
   },
   {
-   "id": "joeun-choi",
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Arario Gallery Seoul",
+    "ko": "아라리오갤러리 서울"
+   },
+   "lat": 37.5779,
+   "lng": 126.9885,
+   "url": "https://www.arariogallery.com",
+   "id": "arario-sim",
+   "title": {
+    "en": "The Ugly Hotel: Sounds Through the Keyhole",
+    "ko": "The Ugly Hotel: Sounds Through the Keyhole"
+   },
+   "artists": {
+    "en": "Sim Raejung",
+    "ko": "심래정"
+   },
+   "start": "2027-01-07",
+   "end": "2027-02-27",
+   "blurb": {
+    "en": "Three floors of the gallery become a hotel whose guests are people's secrets, laid out like a digestive tract from front desk to lounge.",
+    "ko": "갤러리 세 개 층을 사람들의 비밀이 투숙하는 호텔로 바꿉니다. 프런트에서 라운지까지 소화기관처럼 이어지는 구조입니다."
+   }
+  },
+  {
+   "region": "central",
+   "type": "gallery",
+   "venue": {
+    "en": "Johyun Gallery Seoul, The Shilla Seoul arcade (B1)",
+    "ko": "조현화랑 서울, 신라호텔 아케이드(지하 1층)"
+   },
+   "lat": 37.5557,
+   "lng": 127.0053,
+   "url": "https://www.johyungallery.com/exhibitions/206-almost/overview/",
+   "id": "johyun-almost",
+   "title": {
+    "en": "Almost",
+    "ko": "충분히 가까운"
+   },
+   "artists": {
+    "en": "Kwon Dae-sup, Lee Bae",
+    "ko": "권대섭, 이배"
+   },
+   "start": "2026-12-22",
+   "end": "2027-02-21",
+   "blurb": {
+    "en": "Porcelain jars that rework Joseon white ware meet works in charcoal. In joint pieces, one artist brushes charcoal onto the other's porcelain.",
+    "ko": "조선백자를 다시 해석한 도자와 숯 작업을 함께 보여줍니다. 권대섭의 백자 위에 이배가 숯을 칠한 협업작도 있습니다."
+   }
+  },
+  {
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "OCI Museum of Art",
+    "ko": "OCI미술관"
+   },
+   "lat": 37.5735,
+   "lng": 126.983,
+   "url": "https://www.ocimuseum.org/",
+   "id": "oci-yun",
+   "title": {
+    "en": "Avant-Classic",
+    "ko": "아방클래식"
+   },
+   "artists": {
+    "en": "Yun Sungfeel",
+    "ko": "윤성필"
+   },
+   "start": "2027-01-14",
+   "end": "2027-03-20",
+   "blurb": {
+    "en": "Solo show by a Korean sculptor, the museum's first exhibition of 2027.",
+    "ko": "조각가 윤성필의 개인전입니다. OCI미술관의 2027년 첫 전시입니다."
+   },
+   "unofficialEn": true
+  },
+  {
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "Sungkok Art Museum",
+    "ko": "성곡미술관"
+   },
+   "lat": 37.5713,
+   "lng": 126.9677,
+   "url": null,
+   "id": "sungkok-arkoleap",
+   "title": {
+    "en": "2026 ARKO LEAP",
+    "ko": "2026 ARKO LEAP"
+   },
+   "artists": {
+    "en": "Group exhibition",
+    "ko": "단체전"
+   },
+   "start": "2026-12-29",
+   "end": "2027-01-24",
+   "blurb": {
+    "en": "Artists based outside Seoul show painting, sculpture and installation on loss and memory, part of a program shared by four museums.",
+    "ko": "서울 밖에서 활동하는 작가들이 상실과 기억을 다룬 회화, 조각, 설치를 선보입니다. 미술관 네 곳이 함께 여는 전시입니다."
+   }
+  },
+  {
+   "region": "pyeongchang",
+   "type": "gallery",
+   "venue": {
+    "en": "Gana Art Center, Pyeongchang",
+    "ko": "가나아트센터(평창동)"
+   },
+   "lat": 37.6125,
+   "lng": 126.9765,
+   "url": "https://www.ganaart.com/",
+   "id": "gana-mountain",
+   "title": {
+    "en": "And Still, the Mountain Stands",
+    "ko": "산은 움직이지 않고"
+   },
+   "artists": {
+    "en": "Kim Whanki, Yoo Youngkuk, Hwang Jai-Hyoung and others",
+    "ko": "김환기, 유영국, 이성자, 윤명로, 황재형, 오치균, 이명복"
+   },
+   "start": "2026-12-03",
+   "end": "2027-01-10",
+   "blurb": {
+    "en": "Seven modern Korean painters from different generations paint mountains, including a 1964 work by Yoo Youngkuk.",
+    "ko": "세대가 다른 한국 근현대 작가 7인이 그린 산을 모았습니다. 유영국의 1964년 작이 포함됩니다."
+   }
+  },
+  {
+   "region": "pyeongchang",
+   "type": "gallery",
+   "venue": {
+    "en": "Gana Art Center, Space 97, Pyeongchang",
+    "ko": "가나아트센터 스페이스97(평창동)"
+   },
+   "lat": 37.6125,
+   "lng": 126.9765,
+   "url": "https://www.ganaart.com/",
+   "id": "gana-changmaria",
+   "title": {
+    "en": "When Even Dust Shines",
+    "ko": "When Even Dust Shines"
+   },
+   "artists": {
+    "en": "Maria Chang",
+    "ko": "장마리아"
+   },
+   "start": "2026-12-11",
+   "end": "2027-01-10",
+   "blurb": {
+    "en": "About 20 paintings and sculptures. In one series the artist breaks a moon jar and sets the pieces inside another jar.",
+    "ko": "회화와 조각 약 20점입니다. 달항아리를 깨뜨린 뒤 그 조각을 다른 항아리 안에 넣은 연작이 포함됩니다."
+   }
+  },
+  {
+   "region": "cheongdam",
+   "type": "gallery",
+   "venue": {
+    "en": "Gana Art Dosan",
+    "ko": "가나아트 도산"
+   },
+   "lat": null,
+   "lng": null,
+   "url": "https://www.ganaart.com/exhibition/hiroshi-sugito/",
+   "id": "ganadosan-sugito",
+   "title": {
+    "en": "placing the apples",
+    "ko": "placing the apples"
+   },
+   "artists": {
+    "en": "Hiroshi Sugito",
+    "ko": "스기토 히로시"
+   },
+   "start": "2027-01-15",
+   "end": "2027-02-21",
+   "blurb": {
+    "en": "The opening show of the gallery's Dosan space: spare paintings of small houses, fruit and short lines by a painter trained in nihonga.",
+    "ko": "가나아트 도산의 개관전입니다. 일본화를 배운 작가가 작은 집, 과일, 짧은 선을 간결하게 그린 회화를 선보입니다."
+   }
+  },
+  {
+   "id": "pkm-venue",
+   "between": true,
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "PKM Gallery · PKM+",
+    "ko": "PKM 갤러리·PKM+"
+   },
+   "lat": 37.584,
+   "lng": 126.9801,
+   "url": "https://pkmgallery.com",
+   "note": {
+    "en": "Last show: Young Do Jeong, Floating I (Nov. 13 – Dec. 30, 2026).",
+    "ko": "직전 전시: 정영도 <Floating I>(2026.11.13–12.30)"
+   }
+  },
+  {
+   "id": "artsonje-venue",
+   "between": true,
+   "region": "samcheong",
+   "type": "museum",
+   "venue": {
+    "en": "Art Sonje Center",
+    "ko": "아트선재센터"
+   },
+   "lat": 37.5795,
+   "lng": 126.9819,
+   "url": "https://artsonje.org",
+   "note": {
+    "en": "Last show: Meiro Koizumi, The Fire, an Archive (Oct. 27 – Dec. 27, 2026). Next: a Francis Alÿs solo show (March 5 – June 20, 2027).",
+    "ko": "직전 전시: 고이즈미 메이로 <불, 어느 아카이브>(2026.10.27–12.27). 다음 전시: 프란시스 알리스 개인전(2027.3.5–6.20)"
+   }
+  },
+  {
+   "id": "sehwa-venue",
+   "between": true,
+   "region": "central",
+   "type": "museum",
+   "venue": {
+    "en": "Sehwa Museum of Art",
+    "ko": "세화미술관"
+   },
+   "lat": 37.5694,
+   "lng": 126.9729,
+   "url": null,
+   "note": {
+    "en": "Last show: Georg Baselitz (Aug. 13 – Dec. 27, 2026). Next: a group show of Korean artists for the museum's 10th anniversary, opening in March 2027.",
+    "ko": "직전 전시: <게오르그 바젤리츠>(2026.8.13–12.27). 다음 전시: 개관 10주년 한국 작가 기획전(2027년 3월 개막)"
+   }
+  },
+  {
+   "id": "leeum-venue",
+   "between": true,
+   "region": "hannam",
+   "type": "museum",
+   "venue": {
+    "en": "Leeum Museum of Art",
+    "ko": "리움미술관"
+   },
+   "lat": 37.5379,
+   "lng": 126.9993,
+   "url": "https://www.leeumhoam.org",
+   "note": {
+    "en": "Last show: KOO JEONG A: OUSSSMOS (Sept. 5 – Dec. 27, 2026). Next: Gabriel Orozco: Time Carver and a Kwon Young-woo solo show, both from March 2, 2027.",
+    "ko": "직전 전시: <구정아: 우스모스>(2026.9.5–12.27). 다음 전시: 가브리엘 오로즈코 개인전, 권영우 개인전(2027.3.2 개막)"
+   }
+  },
+  {
+   "id": "perrotin-venue",
+   "between": true,
+   "region": "cheongdam",
+   "type": "gallery",
+   "venue": {
+    "en": "Perrotin Seoul",
+    "ko": "페로탕 서울"
+   },
+   "lat": 37.523,
+   "lng": 127.0358,
+   "url": "https://www.perrotin.com",
+   "note": {
+    "en": "Last show: Mehdi Ghadyanloo, Paradise Opens Tomorrow (Nov. 5 – Dec. 24, 2026).",
+    "ko": "직전 전시: 메흐디 가디안루 <Paradise Opens Tomorrow>(2026.11.5–12.24)"
+   }
+  },
+  {
+   "id": "spacek-venue",
+   "between": true,
+   "region": "west",
+   "type": "museum",
+   "venue": {
+    "en": "Space K Seoul",
+    "ko": "스페이스K 서울"
+   },
+   "lat": 37.561,
+   "lng": 126.831,
+   "url": null,
+   "note": {
+    "en": "Last show: KAWS, Friends and Neighbors (July 23 – Dec. 27, 2026).",
+    "ko": "직전 전시: 카우스 <친구, 그리고 이웃>(2026.7.23–12.27)"
+   }
+  },
+  {
+   "id": "hoam-venue",
+   "between": true,
+   "region": "southgg",
+   "type": "museum",
+   "venue": {
+    "en": "Hoam Museum of Art, Yongin",
+    "ko": "호암미술관(용인)"
+   },
+   "lat": 37.2945,
+   "lng": 127.1916,
+   "url": "https://www.leeumhoam.org",
+   "note": {
+    "en": "Last show: 2026 Art Spectrum (through Dec. 27, 2026). Next: a buncheong ware exhibition (March 16 – June 13, 2027).",
+    "ko": "직전 전시: 2026 아트스펙트럼(~2026.12.27). 다음 전시: 분청사기전(2027.3.16–6.13)"
+   }
+  },
+  {
+   "id": "hyundai-venue",
+   "between": true,
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Gallery Hyundai",
+    "ko": "갤러리현대"
+   },
+   "lat": 37.5773,
+   "lng": 126.9799,
+   "url": "https://www.galleryhyundai.com",
+   "note": {
+    "en": "Last show: Park Minjoon, IMAGINATIO (Nov. 11 – Dec. 27, 2026). Next: In Women's Hands: Stitching Blessings (Feb. 12 – March 27, 2027) and Song Jungin (Feb. 17 – March 28, 2027).",
+    "ko": "직전 전시: 박민준 <IMAGINATIO>(2026.11.11–12.27). 다음 전시: <여성의 손끝, 복을 수놓다>(2027.2.12–3.27), 송정인 개인전(2027.2.17–3.28)"
+   }
+  },
+  {
+   "id": "xlarge-venue",
+   "between": true,
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "xlarge",
+    "ko": "엑스라지"
+   },
+   "lat": null,
+   "lng": null,
+   "url": "https://xlargegallery.com",
+   "appointment": {
+    "en": "Samcheong area. Wed–Sat, 12–6 p.m., 30-minute slots booked through xlargegallery.com; no same-day bookings. The exact address is sent after the booking is confirmed.",
+    "ko": "삼청동 일대. 수–토 12:00–18:00, 30분 단위 예약(xlargegallery.com), 당일 예약 불가. 정확한 주소는 예약 확정 후 안내"
+   },
+   "note": {
+    "en": "Last show: Hong Seung-Hye, Seven Episodes for Voice (Nov. 11 – Dec. 24, 2026).",
+    "ko": "직전 전시: 홍승혜 <목소리를 위한 7개의 에피소드>(2026.11.11–12.24)"
+   }
+  },
+  {
+   "id": "kimreeaa-venue",
+   "between": true,
+   "region": "cheongdam",
+   "type": "gallery",
+   "venue": {
+    "en": "Kimreeaa Gallery, Cheongdam",
+    "ko": "김리아갤러리(청담)"
+   },
+   "lat": 37.5263,
+   "lng": 127.0468,
+   "url": "https://www.kimreeaa.com",
+   "note": {
+    "en": "Last show: Lee Jieun, Kim Gideon, Things We Brought Home (Nov. 26 – Dec. 23, 2026).",
+    "ko": "직전 전시: Lee Jieun, Kim Gideon <Things We Brought Home>(2026.11.26–12.23)"
+   }
+  },
+  {
+   "id": "artside-venue",
+   "between": true,
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Artside Temporary (Artside Gallery), Tongui-dong",
+    "ko": "아트사이드 템포러리(아트사이드 갤러리), 통의동"
+   },
+   "lat": 37.5783,
+   "lng": 126.973,
+   "url": "https://artside.org",
+   "note": {
+    "en": "Last show: Kang Jun-seok, Towards Purification (through Dec. 26, 2026).",
+    "ko": "직전 전시: 강준석 <Towards Purification>(~2026.12.26)"
+   }
+  },
+  {
+   "id": "seongbuk-venue",
+   "between": true,
+   "region": "seongbuk",
+   "type": "museum",
+   "venue": {
+    "en": "Seongbuk Museum of Art",
+    "ko": "성북구립미술관"
+   },
+   "lat": 37.5948,
+   "lng": 126.9949,
+   "url": null,
+   "note": {
+    "en": "Last show: Suh Se Ok and Do Ho Suh: To Caress (Oct. 20 – Dec. 20, 2026).",
+    "ko": "직전 전시: <서세옥·서도호: 어루만지다(撫)>(2026.10.20–12.20)"
+   }
+  },
+  {
+   "id": "aki-venue",
+   "between": true,
+   "region": "seongsu",
+   "type": "gallery",
+   "venue": {
+    "en": "Atelier Aki",
+    "ko": "아뜰리에 아키"
+   },
+   "lat": 37.5465,
+   "lng": 127.041,
+   "url": "http://www.atelieraki.com",
+   "note": {
+    "en": "Last show: Between Forms (Nov. 5 – Dec. 19, 2026).",
+    "ko": "직전 전시: <형태의 사이>(2026.11.5–12.19)"
+   }
+  },
+  {
+   "id": "azulejo-venue",
+   "between": true,
+   "region": "west",
+   "type": "gallery",
+   "venue": {
+    "en": "Azulejo Gallery, Sinchon",
+    "ko": "아줄레주 갤러리, 신촌"
+   },
+   "lat": 37.5553,
+   "lng": 126.93,
+   "url": "http://azulejogallery.com",
+   "note": {
+    "en": "Last show: Lee Saetbyeol, Jung Jiyoon, Over-immersion (Nov. 19 – Dec. 15, 2026).",
+    "ko": "직전 전시: 이샛별, 정지윤 <과몰입 주의: Over-immersion>(2026.11.19–12.15)"
+   }
+  },
+  {
+   "id": "hite-venue",
+   "between": true,
+   "region": "cheongdam",
+   "type": "nonprofit",
+   "venue": {
+    "en": "HITE Collection",
+    "ko": "하이트컬렉션"
+   },
+   "lat": 37.5225,
+   "lng": 127.0555,
+   "url": "https://www.hitecollection.com",
+   "note": {
+    "en": "Last show: Sollee Kim, Seoyoung, Siyoung Song, Daul Rheem, Janjaa, Close to Far (Oct. 24 – Dec. 19, 2026).",
+    "ko": "직전 전시: 김솔이, 서영, 송시영, 임다울, 잔쟈 <모든 먼 것은 닫혀 있다>(2026.10.24–12.19)"
+   }
+  },
+  {
+   "id": "chosun-venue",
+   "between": true,
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Gallery Chosun",
+    "ko": "갤러리조선"
+   },
+   "lat": 37.579,
+   "lng": 126.9817,
+   "url": "https://gallerychosun.com",
+   "note": {
+    "en": "Last show: Choe Sooryeon, mustard seed garden grave (Oct. 10 – Dec. 9, 2026).",
+    "ko": "직전 전시: 최수련 <mustard seed garden grave>(2026.10.10–12.9)"
+   }
+  },
+  {
+   "id": "horim-venue",
+   "between": true,
+   "region": "gangnam",
+   "type": "museum",
+   "venue": {
+    "en": "Horim Museum, Sinsa",
+    "ko": "호림박물관 신사분관"
+   },
+   "lat": 37.5226,
+   "lng": 127.0363,
+   "url": null,
+   "note": {
+    "en": "Last show: Si-gan: Time (through Dec. 12, 2026).",
+    "ko": "직전 전시: <시간(時間)>(~2026.12.12)"
+   }
+  },
+  {
+   "id": "bbm-venue",
+   "between": true,
+   "region": "seongbuk",
+   "type": "gallery",
+   "venue": {
+    "en": "BB&M, Seongbuk-dong",
+    "ko": "BB&M(성북동)"
+   },
+   "lat": 37.5933,
+   "lng": 126.9954,
+   "url": "https://www.gallerybbm.com",
+   "note": {
+    "en": "Last show: Dahoon Nam, THE REAL REAL (Oct. 31 – Dec. 12, 2026).",
+    "ko": "직전 전시: Dahoon Nam <THE REAL REAL>(2026.10.31–12.12)"
+   }
+  },
+  {
+   "id": "p21-venue",
+   "between": true,
    "region": "hannam",
    "type": "gallery",
    "venue": {
-    "en": "Gallery Joeun, 3 Itaewon-ro 55ga-gil",
-    "ko": "갤러리조은(이태원로55가길 3)"
+    "en": "P21",
+    "ko": "P21"
    },
-   "lat": 37.538,
-   "lng": 127.0006,
+   "lat": 37.539,
+   "lng": 126.992,
    "url": null,
-   "title": {
-    "en": "From Here to There",
-    "ko": "From Here to There"
+   "note": {
+    "en": "Last show: Keem Jiyoung, Wavering Dawn (Oct. 30 – Dec. 12, 2026).",
+    "ko": "직전 전시: 김지영 <휘청이는 새벽>(2026.10.30–12.12)"
+   }
+  },
+  {
+   "id": "nabi-venue",
+   "between": true,
+   "region": "samcheong",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Art Center Nabi",
+    "ko": "아트센터 나비"
    },
-   "artists": {
-    "en": "Choi Myung Ae",
-    "ko": "최명애"
+   "lat": 37.5776,
+   "lng": 126.9817,
+   "url": "https://nabi.or.kr",
+   "note": {
+    "en": "Last show: The Dance of Karma: Weaving a New We (Nov. 6 – Dec. 12, 2026).",
+    "ko": "직전 전시: <업의 춤: 새로운 우리를 엮다>(2026.11.6–12.12)"
+   }
+  },
+  {
+   "id": "unfoldx-venue",
+   "between": true,
+   "region": "central",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Culture Station Seoul 284",
+    "ko": "문화역서울284"
    },
-   "start": "2026-12-17",
-   "end": "2027-01-09",
-   "blurb": {
-    "en": "26 paintings and drawings that turn everyday encounters with nature into color and line.",
-    "ko": "일상에서 만난 자연과 그때의 감정을 색과 선으로 옮긴 회화와 드로잉 26점입니다."
+   "lat": 37.5559,
+   "lng": 126.9723,
+   "url": null,
+   "note": {
+    "en": "Last show: 28 teams from eight countries, including Rachel Maclean, Ryoichi Kurokawa and Lee Jin, Unfold X 2026: Reality Check (Nov. 26 – Dec. 9, 2026).",
+    "ko": "직전 전시: <언폴드엑스 2026: 리얼리티 체크>(2026.11.26–12.9)"
+   }
+  },
+  {
+   "id": "drawingroom-venue",
+   "between": true,
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "drawingRoom, Seochon",
+    "ko": "드로잉룸, 서촌"
+   },
+   "lat": 37.5795,
+   "lng": 126.9685,
+   "url": "https://www.drawingroom.kr",
+   "note": {
+    "en": "Last show: Kwon Soonyoung, Ham Jin, Lowly Creatures (Nov. 6 – Dec. 12, 2026).",
+    "ko": "직전 전시: 권순영, 함진 <미물>(2026.11.6–12.12)"
+   }
+  },
+  {
+   "id": "pscenter-venue",
+   "between": true,
+   "region": "euljiro",
+   "type": "nonprofit",
+   "venue": {
+    "en": "PS CENTER, Euljiro (3F, 18 Changgyeonggung-ro 5da-gil)",
+    "ko": "PS CENTER(을지예술센터, 창경궁로5다길 18, 3층)"
+   },
+   "lat": 37.5677,
+   "lng": 126.9966,
+   "url": null,
+   "note": {
+    "en": "Last show: Ian Ha, Jonas Mosbacher, Anyway (Nov. 13 – Dec. 11, 2026).",
+    "ko": "직전 전시: 이안 하, 요나스 모스바허 <Anyway,>(2026.11.13–12.11)"
+   }
+  },
+  {
+   "id": "kansong-venue",
+   "between": true,
+   "region": "seongbuk",
+   "type": "museum",
+   "venue": {
+    "en": "Kansong Art Museum",
+    "ko": "간송미술관"
+   },
+   "lat": 37.5935,
+   "lng": 126.9969,
+   "url": "https://kansong.org",
+   "note": {
+    "en": "Last show: Sangseo (Box Inscriptions) (through Dec. 6, 2026). Next: a show of late Joseon genre painting, planned for April to June 2027.",
+    "ko": "직전 전시: <상서(箱書)>(~2026.12.6). 다음 전시: 조선 후기 풍속화전(2027년 4–6월 예정)"
+   }
+  },
+  {
+   "id": "pp-venue",
+   "between": true,
+   "region": "pyeongchang",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Primary Practice, Buam-dong",
+    "ko": "프라이머리 프랙티스(부암동)"
+   },
+   "lat": 37.5935,
+   "lng": 126.964,
+   "url": "https://www.primarypractice.kr",
+   "note": {
+    "en": "Last show: 7 Stages (Oct. 31 – Dec. 6, 2026).",
+    "ko": "직전 전시: <7 Stages>(2026.10.31–12.6)"
+   }
+  },
+  {
+   "id": "ganahannam-venue",
+   "between": true,
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "Gana Art Hannam",
+    "ko": "가나아트 한남"
+   },
+   "lat": 37.5372,
+   "lng": 127.006,
+   "url": null,
+   "note": {
+    "en": "Last show: Lost Things Wait to Be Found (Oct. 30 – Dec. 1, 2026).",
+    "ko": "직전 전시: <유실물은 스스로 발견되지 않는다>(2026.10.30–12.1)"
+   }
+  },
+  {
+   "id": "sarubia-venue",
+   "between": true,
+   "region": "samcheong",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Project Space SARUBIA",
+    "ko": "프로젝트 스페이스 사루비아"
+   },
+   "lat": 37.5818,
+   "lng": 126.9716,
+   "url": "http://www.sarubia.org",
+   "note": {
+    "en": "Last show: 2026 Studio Project 3: Junyeul Ryu × Sunmin Park (Nov. 13 – Dec. 3, 2026).",
+    "ko": "직전 전시: <2026 스튜디오 프로젝트 3: 류준열×박선민>(2026.11.13–12.3)"
+   }
+  },
+  {
+   "id": "artspace3-venue",
+   "between": true,
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Art Space 3",
+    "ko": "아트스페이스3"
+   },
+   "lat": 37.5785,
+   "lng": 126.9733,
+   "url": "https://artspace3.com",
+   "note": {
+    "en": "Last show: Park Mi-hwa, Some Things Glitter (Nov. 11 – Dec. 4, 2026).",
+    "ko": "직전 전시: 박미화 <어떤 것은 반짝이고>(2026.11.11–12.4)"
+   }
+  },
+  {
+   "id": "pibi-venue",
+   "between": true,
+   "region": "samcheong",
+   "type": "gallery",
+   "venue": {
+    "en": "Pibi Gallery",
+    "ko": "피비갤러리"
+   },
+   "lat": 37.5815,
+   "lng": 126.9818,
+   "url": null,
+   "note": {
+    "en": "Last show: Imagination: Young Japanese Artists Group Exhibition (Oct. 15 – Nov. 28, 2026).",
+    "ko": "직전 전시: <Imagination: Young Japanese Artists Group Exhibition>(2026.10.15–11.28)"
+   }
+  },
+  {
+   "id": "sejul-venue",
+   "between": true,
+   "region": "pyeongchang",
+   "type": "gallery",
+   "venue": {
+    "en": "Gallery Sejul",
+    "ko": "갤러리세줄"
+   },
+   "lat": 37.6127,
+   "lng": 126.9768,
+   "url": "https://www.sejul.com",
+   "note": {
+    "en": "Last show: Strangeness in the Familiar (Oct. 17 – Nov. 26, 2026).",
+    "ko": "직전 전시: <익숙함 속의 낯섦>(2026.10.17–11.26)"
+   }
+  },
+  {
+   "id": "third-venue",
+   "between": true,
+   "region": "seongsu",
+   "type": "gallery",
+   "venue": {
+    "en": "THE THIRD, Seongsu",
+    "ko": "더 써드, 성수"
+   },
+   "lat": 37.5448,
+   "lng": 127.0436,
+   "url": "https://thethirdgallery.com",
+   "note": {
+    "en": "Last show: Juergen Staack, TRACES of TIME (Oct. 24 – Nov. 28, 2026).",
+    "ko": "직전 전시: 유르겐 스탁 <TRACES of TIME>(2026.10.24–11.28)"
+   }
+  },
+  {
+   "id": "willingndealing-venue",
+   "between": true,
+   "region": "samcheong",
+   "type": "nonprofit",
+   "venue": {
+    "en": "Space Willing N Dealing",
+    "ko": "스페이스 윌링앤딜링"
+   },
+   "lat": 37.5805,
+   "lng": 126.9705,
+   "url": null,
+   "note": {
+    "en": "Last show: Take Time to See White (Oct. 29 – Nov. 21, 2026).",
+    "ko": "직전 전시: <Take Time to See White>(2026.10.29–11.21)"
    }
   }
  ]

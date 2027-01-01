@@ -46,6 +46,50 @@ def drop_excluded():
     print("excluded venues removed:", ", ".join(sorted(gone)))
 
 
+def venue_key(x):
+    return re.split(r"[,(\u00b7]", x["venue"]["en"])[0].strip()
+
+
+def keep_venues(folder, indent):
+    """A venue never drops off the map because its show ended: when nothing is on or announced,
+    it stays as a "between shows" record. The record goes away once a show is there again."""
+    p = os.path.join(ROOT, folder, "exhibitions.json")
+    d = json.load(open(p, encoding="utf-8"))
+    today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).date().isoformat()
+    xs, ids = d["exhibitions"], {x["id"] for x in d["exhibitions"]}
+    live = {venue_key(x) for x in xs if not x.get("between") and x["end"] >= today}
+    keep = [x for x in xs if not (x.get("between") and venue_key(x) in live)]
+    have = live | {venue_key(x) for x in keep if x.get("between")}
+    last = {}
+    for x in keep:
+        k = venue_key(x)
+        if k not in have and (k not in last or x["end"] > last[k]["end"]):
+            last[k] = x
+    for k, x in last.items():
+        i = x["id"].split("-")[0] + "-venue"
+        while i in ids:
+            i += "-b"
+        ids.add(i)
+        r = {"id": i, "between": True}
+        r.update({f: x[f] for f in ("region", "type", "venue", "lat", "lng", "url", "appointment") if f in x})
+        s, n = x.get("start"), x["end"]
+        who = {}
+        for L in ("en", "ko"):   # the artist, unless the title already says it or the field is only "Group exhibition"
+            a, t = named(x, L), x["title"].get(L) or x["title"]["en"]
+            who[L] = "" if not a or "참여" in a or a.split(",")[0].lower() in t.lower() else a
+        same = s and s[:4] == n[:4]
+        de = (fmt(s).rsplit(", ", 1)[0] if same else fmt(s)) + " \u2013 " + fmt(n) if s else "through " + fmt(n)
+        dk = "%s\u2013%s" % (kdate(s), kdate(n)[5:] if same else kdate(n)) if s else "~" + kdate(n)
+        r["note"] = {"en": "Last show: %s%s (%s)." % (who["en"] + ", " if who["en"] else "", x["title"]["en"].rstrip(","), de),
+                     "ko": "직전 전시: %s<%s>(%s)" % (who["ko"] + " " if who["ko"] else "", x["title"].get("ko") or x["title"]["en"], dk)}
+        keep.append(r)
+    if keep != xs:
+        d["exhibitions"] = keep
+        json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=indent)
+        if last:
+            print(folder, "kept between shows:", ", ".join(sorted(last)))
+
+
 def fix_pins():
     """Venue positions checked against real maps live in data/pins.json and win over
     whatever lat/lng a record carries. Add a venue there once its position is checked."""
@@ -444,6 +488,8 @@ footer.w { color: var(--muted); font-size: 13.5px; padding-top: 40px; padding-bo
 
 def main():
     drop_excluded()
+    keep_venues("data", 1)
+    keep_venues("korea/data", 2)
     keep_blurbs("data", 1)
     keep_blurbs("korea/data", 2)
     urls = []

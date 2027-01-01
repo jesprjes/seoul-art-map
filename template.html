@@ -536,6 +536,18 @@ footer .by a { color: inherit; white-space: nowrap; }
   // Areas run A to Z in English and 가나다 in Korean; "location on request" stays last.
   function byName(list, L, name) { return list.slice().sort(function (a, b) { return (a.id === "onrequest") - (b.id === "onrequest") || name(a).localeCompare(name(b), L); }); }
   function regionsAZ(L) { return byName(DATA.regions, L, function (r) { return r[L]; }); }
+  // A venue whose last show has ended stays on the map as "between shows" until its next one.
+  function keepVenues() {
+    var t = today(), has = {}, last = {};
+    function k(e) { return e.venue.en.split(/[,(\u00b7]/)[0].trim(); }
+    DATA.exhibitions.forEach(function (e) { if (e.between || statusOf(e, t) !== "ended") has[k(e)] = 1; });
+    DATA.exhibitions.forEach(function (e) { var q = k(e); if (!has[q] && (!last[q] || e.end > last[q].end)) last[q] = e; });
+    Object.keys(last).forEach(function (q) {
+      var e = last[q];
+      DATA.exhibitions.push({ id: e.id + "-between", between: true, region: e.region, type: e.type, venue: e.venue, lat: e.lat, lng: e.lng, url: e.url, appointment: e.appointment,
+        note: { en: "Last show: " + e.title.en + " (" + range(e, "en") + ").", ko: "직전 전시: <" + (e.title.ko || e.title.en) + ">(" + range(e, "ko") + ")" } });
+    });
+  }
   function regionById(id) { for (var i = 0; i < DATA.regions.length; i++) if (DATA.regions[i].id === id) return DATA.regions[i]; }
 
   function active() {
@@ -1260,6 +1272,7 @@ footer .by a { color: inherit; white-space: nowrap; }
     fetch((window.DATA_BASE || "") + "data/hours.json").then(function (r) { return r.json(); }).catch(function () { return { venues: [] }; })
   ]).then(function (res) {
     DATA = res[0]; MAP = res[1]; ROUTES = (res[2] && res[2].routes) || [];
+    keepVenues();
     ((res[3] && res[3].venues) || []).forEach(function (h) { if (h && h.venue && h.closed) HOURS[h.venue] = h; });
     state.lang = readHash();
     importFromUrl();
