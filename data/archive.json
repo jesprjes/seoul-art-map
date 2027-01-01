@@ -1357,7 +1357,7 @@
  },
  "mrw-hucht": {
   "map": "seoul",
-  "mod": "2026-12-31",
+  "mod": "2027-01-02",
   "rec": {
    "id": "mrw-hucht",
    "region": "hannam",
@@ -1368,7 +1368,7 @@
    },
    "lat": 37.5368,
    "lng": 127.0116,
-   "url": null,
+   "url": "https://meyer-riegger.com/en/exhibitions/a-body-of-works",
    "title": {
     "en": "A Body of Works",
     "ko": "작품의 몸"
@@ -1378,7 +1378,7 @@
     "ko": "안나 레아 후흐트"
    },
    "start": "2026-11-18",
-   "end": "2027-01-07",
+   "end": "2027-02-05",
    "blurb": {
     "en": "Thirteen works, seven watercolors and six ceramic sculptures, recast everyday objects, figures and spaces as scenes between the real and the unreal.",
     "ko": "수채화 7점과 도자 조각 6점, 총 13점을 선보입니다. 일상의 사물과 인물, 공간을 현실과 비현실 사이의 장면으로 풀어냅니다."
@@ -4750,6 +4750,36 @@
    "blurb": {
     "en": "A group show by seven artists in Seongsu. Open Wed–Sat, 1–6 p.m.",
     "ko": "작가 7인이 참여하는 성수동 단체전입니다. 수–토 13:00–18:00에 엽니다."
+   }
+  }
+ },
+ "gallthes-kimjiana": {
+  "map": "seoul",
+  "mod": "2027-01-02",
+  "rec": {
+   "id": "gallthes-kimjiana",
+   "region": "hannam",
+   "type": "gallery",
+   "venue": {
+    "en": "GALLTHE'S, Gourmet 494 Hannam",
+    "ko": "갤더스(고메이494 한남, 한남대로 91)"
+   },
+   "lat": 37.5364,
+   "lng": 127.005,
+   "url": "https://www.nc.press/news/articleView.html?idxno=631899",
+   "title": {
+    "en": "The Ways Light Remains",
+    "ko": "빛이 머무는 방식"
+   },
+   "artists": {
+    "en": "Jiana Kim",
+    "ko": "김지아나"
+   },
+   "start": "2026-12-15",
+   "end": "2027-01-24",
+   "blurb": {
+    "en": "Wall works built from layered fragments of colored porcelain. How they look changes with the light and the viewing distance.",
+    "ko": "색을 섞어 구운 도자 조각을 겹겹이 쌓은 벽면 작품입니다. 조명과 보는 거리에 따라 다르게 보입니다."
    }
   }
  }

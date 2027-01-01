@@ -36,8 +36,8 @@
    "sources": [
     "http://altspaceloop.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Amado Art Space",
@@ -56,8 +56,8 @@
    "sources": [
     "https://amadoart.org"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "none"
   },
   {
    "name": "Amorepacific Museum of Art",
@@ -115,8 +115,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Arko Art Center",
@@ -133,8 +133,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Art Center Nabi",
@@ -153,8 +153,8 @@
    "sources": [
     "https://nabi.or.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Art Chosun Space",
@@ -211,8 +211,8 @@
    "sources": [
     "https://artspace3.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Artside Temporary",
@@ -231,8 +231,8 @@
    "sources": [
     "https://artside.org"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Atelier Aki",
@@ -251,8 +251,8 @@
    "sources": [
     "http://www.atelieraki.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Atelier Hermès",
@@ -298,8 +298,8 @@
     "https://azulejogallery.com",
     "http://azulejogallery.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "BAIK Seoul",
@@ -318,8 +318,8 @@
    "sources": [
     "https://baikart.com/good-goods-supermarket/"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "BB&M",
@@ -338,8 +338,8 @@
    "sources": [
     "https://www.gallerybbm.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "BHAK",
@@ -379,8 +379,8 @@
     "https://sema.seoul.go.kr",
     "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1512457"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "CDA",
@@ -420,8 +420,8 @@
    "sources": [
     "https://www.centrepompidou-hanwha.kr/"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Chapter II",
@@ -481,16 +481,26 @@
    "sources": [
     "http://www.spacec.co.kr/gallery/gallery2"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "COSO",
    "ko": "을지로 코소",
-   "record": null,
+   "record": {
+    "region": "euljiro",
+    "type": "nonprofit",
+    "venue": {
+     "en": "COSO, 3F, 32 Changgyeonggung-ro 5-gil",
+     "ko": "코소(창경궁로5길 32, 3층)"
+    },
+    "lat": 37.5671,
+    "lng": 126.9962,
+    "url": "https://cosocoso.kr/30"
+   },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Culture Station Seoul 284",
@@ -509,8 +519,8 @@
    "sources": [
     "https://www.seoul284.org/program/view/category/319/state/5/menu/328"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "D Museum",
@@ -529,8 +539,8 @@
    "sources": [
     "https://daelimmuseum.org/exhibition/current/PRG202612040001"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Daelim Museum",
@@ -547,8 +557,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Dongdaemun Design Plaza",
@@ -567,8 +577,8 @@
    "sources": [
     "https://ddp.or.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Doosan Gallery",
@@ -589,8 +599,8 @@
     "https://doosangallery.com/kr/exhibitions/upcoming",
     "https://www.doosangallery.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "drawingRoom",
@@ -609,8 +619,8 @@
    "sources": [
     "https://www.drawingroom.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Duarte Sequeira Seoul",
@@ -629,8 +639,8 @@
    "sources": [
     "https://duartesequeira.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Duson Gallery",
@@ -657,8 +667,8 @@
    "sources": [
     "https://www.estherschipper.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "FOUNDRY SEOUL",
@@ -677,8 +687,8 @@
    "sources": [
     "https://foundryseoul.net"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Frieze House Seoul",
@@ -715,8 +725,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Gallery Baton",
@@ -735,8 +745,8 @@
    "sources": [
     "https://gallerybaton.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Gallery Chosun",
@@ -755,8 +765,8 @@
    "sources": [
     "https://gallerychosun.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Gallery Hyundai",
@@ -795,8 +805,8 @@
    "sources": [
     "https://www.galleryjj.org"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Gallery Joeun",
@@ -813,8 +823,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Gallery Royal",
@@ -853,8 +863,8 @@
    "sources": [
     "https://www.sejul.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "none"
   },
   {
    "name": "Gallery SP",
@@ -891,8 +901,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Gana Art Center",
@@ -990,8 +1000,8 @@
    "sources": [
     "https://www.gladstonegallery.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Global Sae-A Art Space",
@@ -1008,8 +1018,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Groundseesaw Central",
@@ -1128,8 +1138,8 @@
    "sources": [
     "https://www.hakgojae.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Hangaram Art Museum",
@@ -1168,8 +1178,8 @@
    "sources": [
     "https://www.sac.or.kr/site/main/show/show_view?SN=77679"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "HITE Collection",
@@ -1188,8 +1198,8 @@
    "sources": [
     "https://www.hitecollection.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "none"
   },
   {
    "name": "Hoam Museum of Art",
@@ -1226,8 +1236,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "House of Shinsegae",
@@ -1246,8 +1256,8 @@
    "sources": [
     "https://deptmapp.shinsegae.com/culture/gallery/exhibition/list.do"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Hyundai Card Storage",
@@ -1266,16 +1276,26 @@
    "sources": [
     "https://dive.hyundaicard.com/web/storage/spaceMain.hdc"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "IAH",
    "ko": "이아",
-   "record": null,
+   "record": {
+    "region": "central",
+    "type": "gallery",
+    "venue": {
+     "en": "IAH, 1F, 62 Dasan-ro (Yaksu)",
+     "ko": "IAH(다산로 62, 1층, 약수)"
+    },
+    "lat": 37.55,
+    "lng": 127.0078,
+    "url": "http://iah.kr/reflection/"
+   },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Ilmin Museum of Art",
@@ -1294,8 +1314,8 @@
    "sources": [
     "https://ilmin.org"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Jason Haam",
@@ -1355,8 +1375,8 @@
    "sources": [
     "https://www.kandlmuseum.com/en/exhibitions/"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Kansong Art Museum",
@@ -1395,8 +1415,8 @@
    "sources": [
     "https://www.kf.or.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Kim Chong Yung Museum",
@@ -1413,8 +1433,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Kim Se-Choong Museum",
@@ -1433,8 +1453,8 @@
    "sources": [
     "http://www.kimsechoong.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Kim Tschang-Yeul's house and studio",
@@ -1453,8 +1473,8 @@
    "sources": [
     "https://jfac.or.kr/site/main/content/kimty01"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Kimreeaa Gallery",
@@ -1493,8 +1513,8 @@
    "sources": [
     "https://www.kukjegallery.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Kumho Museum of Art",
@@ -1513,8 +1533,8 @@
    "sources": [
     "https://www.kumhomuseum.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Lazy Mike",
@@ -1574,8 +1594,8 @@
    "sources": [
     "http://www.leeahngallery.com/"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Leeum Museum of Art",
@@ -1614,8 +1634,8 @@
    "sources": [
     "https://www.lehmannmaupin.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Locus Solus",
@@ -1642,8 +1662,8 @@
    "sources": [
     "https://www.lottemuseum.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Meyer Riegger Wolff",
@@ -1660,8 +1680,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "MMCA Deoksugung",
@@ -1681,8 +1701,8 @@
     "https://www.mmca.go.kr/exhibitions/progressList.do",
     "https://www.mmca.go.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "MMCA Gwacheon",
@@ -1702,8 +1722,8 @@
     "https://www.mmca.go.kr/exhibitions/progressList.do",
     "https://www.mmca.go.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "MMCA Seoul",
@@ -1724,8 +1744,8 @@
     "https://www.mmca.go.kr",
     "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhId=202603300002070"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "MODA Gallery",
@@ -1742,8 +1762,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Museum Hanmi Samcheong",
@@ -1762,8 +1782,8 @@
    "sources": [
     "https://museumhanmi.or.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Museumhead",
@@ -1782,16 +1802,26 @@
    "sources": [
     "http://museumhead.com/"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "N/A",
    "ko": "N/A 갤러리",
-   "record": null,
+   "record": {
+    "region": "euljiro",
+    "type": "gallery",
+    "venue": {
+     "en": "N/A, 27 Changgyeonggung-ro 5-gil",
+     "ko": "N/A(창경궁로5길 27)"
+    },
+    "lat": 37.5669,
+    "lng": 126.9964,
+    "url": "https://seoulartweek.co.kr/NAGALLERY"
+   },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Nam June Paik Art Center",
@@ -1830,8 +1860,8 @@
    "sources": [
     "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1614453"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "National Museum of Korea",
@@ -1850,8 +1880,8 @@
    "sources": [
     "https://www.museum.go.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "New Spring Project",
@@ -1868,8 +1898,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Nuhwa Contemporary",
@@ -1948,8 +1978,8 @@
    "sources": [
     "https://www.pacegallery.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "PAGEROOM8",
@@ -1986,8 +2016,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Perrotin Seoul",
@@ -2025,8 +2055,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "piknic",
@@ -2043,8 +2073,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "PKM Gallery",
@@ -2082,8 +2112,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Primary Practice",
@@ -2102,8 +2132,8 @@
    "sources": [
     "https://www.primarypractice.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Project Space SARUBIA",
@@ -2167,16 +2197,26 @@
    "sources": [
     "https://raneeseoul.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
-   "name": "Sangeop Hwarang Euljiro",
+   "name": "Sahngup Gallery Euljiro",
    "ko": "상업화랑 을지로",
-   "record": null,
+   "record": {
+    "region": "euljiro",
+    "type": "gallery",
+    "venue": {
+     "en": "Sahngup Gallery Euljiro, 4F, 143 Eulji-ro",
+     "ko": "상업화랑 을지로(을지로 143, 4층)"
+    },
+    "lat": 37.5666,
+    "lng": 126.9939,
+    "url": "https://www.sahngupgallery.com/321"
+   },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "sangheeut",
@@ -2195,8 +2235,8 @@
    "sources": [
     "https://sangheeut.net"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Savina Museum of Contemporary Art",
@@ -2215,8 +2255,8 @@
    "sources": [
     "https://savinamuseum.com/"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Sehwa Museum of Art",
@@ -2253,8 +2293,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "SeMA Art Archives",
@@ -2273,8 +2313,8 @@
    "sources": [
     "https://sema.seoul.go.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "SeMA Seo-Seoul Museum of Art",
@@ -2293,8 +2333,8 @@
    "sources": [
     "https://sema.seoul.go.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Seongbuk Museum of Art",
@@ -2311,8 +2351,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Seoul Hall of Urbanism & Architecture",
@@ -2351,8 +2391,8 @@
    "sources": [
     "https://sema.seoul.go.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Seoul Museum of Craft Art",
@@ -2372,8 +2412,8 @@
     "https://craftmuseum.seoul.go.kr/main",
     "https://craftmuseum.seoul.go.kr/exhibit/plan/view/199"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Seoul Museum of Photography",
@@ -2392,8 +2432,8 @@
    "sources": [
     "https://sema.seoul.go.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Shinsegae Gallery",
@@ -2412,8 +2452,8 @@
    "sources": [
     "https://deptmapp.shinsegae.com/culture/gallery/exhibition/list.do"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Shinsegae Gallery Cheongdam",
@@ -2432,8 +2472,8 @@
    "sources": [
     "https://deptmapp.shinsegae.com/culture/gallery/exhibition/list.do"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "SOMA Museum of Art",
@@ -2452,8 +2492,8 @@
    "sources": [
     "https://soma.kspo.or.kr/"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "SONGEUN",
@@ -2472,8 +2512,8 @@
    "sources": [
     "https://songeun.or.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Space ISU",
@@ -2513,8 +2553,8 @@
    "sources": [
     "https://www.spacek.co.kr/"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Space Willing N Dealing",
@@ -2609,8 +2649,8 @@
    "sources": [
     "https://ropac.net"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "The Page Gallery",
@@ -2670,8 +2710,8 @@
    "sources": [
     "http://thisweekendroom.com/study-of-tomorrows/"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Total Museum of Contemporary Art",
@@ -2688,8 +2728,8 @@
     "url": null
    },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Whanki Museum",
@@ -2708,8 +2748,8 @@
    "sources": [
     "https://whankimuseum.org"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "none"
   },
   {
    "name": "Whistle",
@@ -2728,8 +2768,8 @@
    "sources": [
     "https://whistlewhistle.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "White Cube Seoul",
@@ -2748,8 +2788,8 @@
    "sources": [
     "https://www.whitecube.com/locations/white-cube-seoul"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Whitestone Gallery Seoul",
@@ -2768,8 +2808,8 @@
    "sources": [
     "https://www.whitestone-gallery.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Wooson Gallery Seoul",
@@ -2788,8 +2828,8 @@
    "sources": [
     "https://www.woosongallery.com"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "show"
   },
   {
    "name": "Working With Friend",
@@ -2808,8 +2848,8 @@
    "sources": [
     "https://wwf.kr"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "xlarge",
@@ -2839,10 +2879,20 @@
   {
    "name": "YPC SPACE",
    "ko": "YPC 스페이스",
-   "record": null,
+   "record": {
+    "region": "euljiro",
+    "type": "nonprofit",
+    "venue": {
+     "en": "YPC SPACE, 258 Toegye-ro",
+     "ko": "YPC 스페이스(퇴계로 258)"
+    },
+    "lat": 37.5624,
+    "lng": 127.0004,
+    "url": "https://seoulartweek.co.kr/YPCSPACE"
+   },
    "sources": [],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "unreachable"
   },
   {
    "name": "Yun Hyong-keun House",
@@ -2865,8 +2915,8 @@
    "sources": [
     "https://www.yunhyongkeun.org/yun-hyong-keun-house"
    ],
-   "checked": null,
-   "result": null
+   "checked": "2027-01-02",
+   "result": "none"
   }
  ]
 }
