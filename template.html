@@ -176,7 +176,9 @@ footer p { margin: 0; max-width: 80ch; }
 .rp-l { list-style: none; margin: 14px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line); display: grid; gap: 8px; font-size: 14px; }
 .rp-l li { display: flex; align-items: baseline; gap: 8px; }
 .rp-v { flex: 1; min-width: 0; }
-.rp-d { color: var(--muted); font-size: 13px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.rp-n { color: var(--muted); font-size: 13px; white-space: nowrap; text-decoration: none; border-bottom: 1px solid var(--line); }
+.rp-n:hover { color: var(--ink); border-color: var(--ink); }
+.rp-d { min-width: 58px; text-align: right; color: var(--muted); font-size: 13px; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .routepanel { border: 1px solid var(--line); background: var(--card); border-radius: 8px; padding: 14px 16px; margin: 0 0 18px; }
 .rp-t { font-size: 17px; font-weight: 700; }
 .rp-s { font-size: 13.5px; color: var(--muted); margin: 4px 0 10px; }
@@ -849,7 +851,7 @@ footer .by a { color: inherit; white-space: nowrap; }
       h += "</div>";
       if (RP) h += '<ol class="rp-l">' + RP.stops.map(function (s3, i3) {
         var nx = RP.stops[i3 + 1];
-        return '<li><span class="rn">' + (i3 + 1) + '</span><span class="rp-v">' + esc(s3.venue[L].replace(/\s*\(.*\)$/, "").replace(/,.*$/, "")) + "</span>" + (nx ? '<span class="rp-d">\u2193 ' + distTxt(leg(s3, nx).m) + "</span>" : "") + "</li>";
+        return '<li><span class="rn">' + (i3 + 1) + '</span><span class="rp-v">' + esc(s3.venue[L].replace(/\s*\(.*\)$/, "").replace(/,.*$/, "")) + '</span><a class="rp-n" href="' + esc(naverUrl(s3)) + '" target="_blank" rel="noopener">' + esc(t.nav) + " \u2197</a>" + (nx ? '<span class="rp-d">\u2193 ' + distTxt(leg(s3, nx).m) + "</span>" : '<span class="rp-d"></span>') + "</li>";
       }).join("") + "</ol>";
       pn.innerHTML = h; el.appendChild(pn);
       pn.querySelector("#rp-saved").onclick = function () { state.mark = state.mark === "wish" ? "all" : "wish"; state.route = null; state.venue = null; render(); var ar = activeRoute(); zoomTo(ar ? routeBounds(ar) : boundsFor(state.region), true); };

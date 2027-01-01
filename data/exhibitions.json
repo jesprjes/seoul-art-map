@@ -2727,6 +2727,23 @@
    }
   },
   {
+   "id": "tang-venue",
+   "region": "cheongdam",
+   "type": "gallery",
+   "venue": {
+    "en": "Tang Contemporary Art Seoul, B2, 6 Apgujeong-ro 75-gil",
+    "ko": "탕컨템포러리아트 서울(압구정로75길 6, 지하 2층)"
+   },
+   "lat": 37.5261,
+   "lng": 127.047,
+   "url": "https://www.tangcontemporary.com/exhibitions-en",
+   "between": true,
+   "note": {
+    "en": "Last show: Imagination · Begegnung · Asombro, with Hyungkoo Lee, Olga Esther and Yves Scherer (Nov. 28 – Dec. 26, 2026). Tue–Sat 10:30 a.m.–6 p.m.",
+    "ko": "직전 전시: 이형구·올가 에스더·이브 셰러 단체전 <상상 · Begegnung · Asombro>(2026.11.28–12.26). 화–토 10:30–18:00"
+   }
+  },
+  {
    "id": "chapterii-collection",
    "region": "yeonhui",
    "type": "gallery",
