@@ -680,6 +680,26 @@
    "result": null
   },
   {
+   "name": "Frieze House Seoul",
+   "ko": "프리즈 하우스 서울",
+   "record": {
+    "region": "central",
+    "type": "gallery",
+    "venue": {
+     "en": "Frieze House Seoul, 17 Dongho-ro 15-gil (Yaksu)",
+     "ko": "프리즈 하우스 서울(동호로15길 17, 약수)"
+    },
+    "lat": 37.5561,
+    "lng": 127.0087,
+    "url": "https://www.frieze.com/frieze-house-seoul"
+   },
+   "sources": [
+    "https://www.frieze.com/frieze-house-seoul"
+   ],
+   "checked": "2027-01-02",
+   "result": "none"
+  },
+  {
    "name": "Futura Seoul",
    "ko": "푸투라서울",
    "record": {
@@ -1611,14 +1631,6 @@
    "sources": [
     "https://www.lottemuseum.com"
    ],
-   "checked": null,
-   "result": null
-  },
-  {
-   "name": "MASSIMODECARLO Seoul",
-   "ko": "마시모데카를로 서울",
-   "record": null,
-   "sources": [],
    "checked": null,
    "result": null
   },

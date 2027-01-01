@@ -4373,6 +4373,23 @@
     "en": "Last show: Basel Abbas and Ruanne Abou-Rahme, Until We Became Fire and Fire Us (Sept. 1 – Nov. 29, 2026). Tue–Sun 10 a.m.–6 p.m.",
     "ko": "직전 전시: 바셀 압바스 & 루안 아부라흐메 <우리가 불이 되고 불이 우리가 될 때까지>(2026.9.1–11.29). 화–일 10:00–18:00"
    }
+  },
+  {
+   "id": "friezehouse-venue",
+   "between": true,
+   "region": "central",
+   "type": "gallery",
+   "venue": {
+    "en": "Frieze House Seoul, 17 Dongho-ro 15-gil (Yaksu)",
+    "ko": "프리즈 하우스 서울(동호로15길 17, 약수)"
+   },
+   "lat": 37.5561,
+   "lng": 127.0087,
+   "url": "https://www.frieze.com/frieze-house-seoul",
+   "note": {
+    "en": "Last show: Hun Chung Lee, Home + Traces of Journeys (Dec. 3 – 17, 2026). Tue–Sat 11 a.m.–6 p.m. Free admission.",
+    "ko": "직전 전시: 이헌정 <집 + 여행의 흔적>(2026.12.3–12.17). 화–토 11:00–18:00, 무료 관람"
+   }
   }
  ]
 }
