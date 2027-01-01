@@ -486,7 +486,7 @@ footer .by a { color: inherit; white-space: nowrap; }
       hint: "Tap a dot to see what's on at that venue. Tap an area to zoom.",
       mapsrc: "Boundaries: Statistics Korea via southkorea-maps",
       none: "No exhibitions match these filters.", clr: "Clear filters",
-      sr_ph: "Search exhibition, artist or venue", nav: "Naver Map", dir: "Google Maps", contact: "Add or update a listing: <a href=\"mailto:info@jes-pr.com\">info@jes-pr.com</a>", by: "Run by JESPR, a global art PR agency: <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=footer\" target=\"_blank\" rel=\"noopener\">jes-pr.com</a>", mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", rt_lbl: "Routes", rt_none: "No route", shut: "Closed today", rt_only: "Route stops only", rt_saved: "Saved only", rt_need: "Save two or more exhibitions to see your route.", rt_word: "Route", rt_stops: function (n, km) { return n + " stops, about " + km + " km in total (straight-line)"; }, rt_leg: function (m) { return "To the next stop: " + m + " m (straight-line)"; }, rt_walk: "Open in Google Maps \u2197", sync: "Move to another device", sync_title: "Move your saved list to another device", sync_s1: "Copy the link below.", sync_s2: "Send it to your other device (KakaoTalk to yourself, email, notes).", sync_s3: "Open the link there. Your saved and seen marks are added to that device.", sync_copy: "Copy link", sync_copied: "Copied", sync_close: "Close", sync_note: "Nothing is uploaded. The list travels inside the link. Marks you add later need a new link.", sync_ok: "Link copied. Open it on another device to bring your list over.", sync_in: function (a, b) { return "Added " + a + " saved and " + b + " seen from the link."; }, sync_none: "Nothing saved yet to copy.",
+      sr_ph: "Search exhibition, artist or venue", nav: "Naver Map", dir: "Google Maps", contact: "Add or update a listing: <a href=\"mailto:info@jes-pr.com\">info@jes-pr.com</a>", by: "Run by JESPR, a global art PR agency: <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=footer\" target=\"_blank\" rel=\"noopener\">jes-pr.com</a>", mk_label: "My list", mk_all: "All", mk_wish: "Saved", mk_seen: "Seen", mk_unseen: "Not seen yet", b_wish: "Save", b_wished: "Saved", b_seen: "Mark as seen", b_seen_done: "Seen", rt_lbl: "Routes", rt_none: "No route", shut: "Closed today", rt_only: "Route stops only", rt_saved: "Saved only", rt_need: "Save two or more exhibitions to see your route.", rt_word: "Route", rt_stops: function (n, km) { return n + " stops, about " + km + " km in total (straight-line)"; }, rt_leg: function (m) { return "To the next stop: " + distTxt(m) + " (straight-line)"; }, rt_walk: "Open in Google Maps \u2197", sync: "Move to another device", sync_title: "Move your saved list to another device", sync_s1: "Copy the link below.", sync_s2: "Send it to your other device (KakaoTalk to yourself, email, notes).", sync_s3: "Open the link there. Your saved and seen marks are added to that device.", sync_copy: "Copy link", sync_copied: "Copied", sync_close: "Close", sync_note: "Nothing is uploaded. The list travels inside the link. Marks you add later need a new link.", sync_ok: "Link copied. Open it on another device to bring your list over.", sync_in: function (a, b) { return "Added " + a + " saved and " + b + " seen from the link."; }, sync_none: "Nothing saved yet to copy.",
       foot1: "Dates may change. Please confirm with the venue before your visit.",
       website: "Website",
       days: function (n) { return n === 0 ? "Last day" : n === 1 ? "1 day left" : n + " days left"; },
@@ -507,7 +507,7 @@ footer .by a { color: inherit; white-space: nowrap; }
       hint: "점을 누르면 해당 공간의 전시를, 권역을 누르면 지도가 확대됩니다.",
       mapsrc: "경계: 통계청(southkorea-maps)",
       none: "조건에 맞는 전시가 없습니다.", clr: "필터 해제",
-      sr_ph: "전시, 작가, 공간 검색", nav: "네이버 지도", dir: "구글 지도", contact: "전시 등록·수정: <a href=\"mailto:info@jes-pr.com\">info@jes-pr.com</a>", by: "운영: 글로벌 아트 홍보 에이전시 JESPR(제스퍼) <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=footer\" target=\"_blank\" rel=\"noopener\">jes-pr.com</a>", mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤음", b_seen_done: "봤음", rt_lbl: "루트", rt_none: "선택 안 함", shut: "오늘 휴관", rt_only: "루트 공간만 보기", rt_saved: "찜한 곳만", rt_need: "전시를 2곳 이상 찜하면 내 루트가 만들어집니다.", rt_word: "루트", rt_stops: function (n, km) { return n + "곳, 직선거리 합계 약 " + km + "km"; }, rt_leg: function (m) { return "다음 공간까지 직선 " + m + "m"; }, rt_walk: "구글맵에서 열기 \u2197", sync: "다른 기기로 옮기기", sync_title: "찜 목록을 다른 기기로 옮기기", sync_s1: "아래 링크를 복사합니다.", sync_s2: "다른 기기로 보냅니다. 카카오톡 나에게 보내기, 이메일, 메모 모두 됩니다.", sync_s3: "그 기기에서 링크를 열면 찜과 봤음 표시가 합쳐집니다.", sync_copy: "링크 복사", sync_copied: "복사됨", sync_close: "닫기", sync_note: "서버에 저장되지 않고, 목록이 링크 안에 담깁니다. 나중에 추가한 찜은 새 링크로 다시 옮겨야 합니다.", sync_ok: "링크를 복사했습니다. 다른 기기에서 열면 목록이 옮겨집니다.", sync_in: function (a, b) { return "링크에서 찜 " + a + "개, 봤음 " + b + "개를 가져왔습니다."; }, sync_none: "복사할 찜이나 봤음 표시가 아직 없습니다.",
+      sr_ph: "전시, 작가, 공간 검색", nav: "네이버 지도", dir: "구글 지도", contact: "전시 등록·수정: <a href=\"mailto:info@jes-pr.com\">info@jes-pr.com</a>", by: "운영: 글로벌 아트 홍보 에이전시 JESPR(제스퍼) <a href=\"https://jes-pr.com/?utm_source=seoulartonview&utm_medium=referral&utm_campaign=seoul_map&utm_content=footer\" target=\"_blank\" rel=\"noopener\">jes-pr.com</a>", mk_label: "내 목록", mk_all: "전체", mk_wish: "찜", mk_seen: "봤음", mk_unseen: "아직 안 봄", b_wish: "찜하기", b_wished: "찜함", b_seen: "봤음", b_seen_done: "봤음", rt_lbl: "루트", rt_none: "선택 안 함", shut: "오늘 휴관", rt_only: "루트 공간만 보기", rt_saved: "찜한 곳만", rt_need: "전시를 2곳 이상 찜하면 내 루트가 만들어집니다.", rt_word: "루트", rt_stops: function (n, km) { return n + "곳, 직선거리 합계 약 " + km + "km"; }, rt_leg: function (m) { return "다음 공간까지 직선 " + distTxt(m); }, rt_walk: "구글맵에서 열기 \u2197", sync: "다른 기기로 옮기기", sync_title: "찜 목록을 다른 기기로 옮기기", sync_s1: "아래 링크를 복사합니다.", sync_s2: "다른 기기로 보냅니다. 카카오톡 나에게 보내기, 이메일, 메모 모두 됩니다.", sync_s3: "그 기기에서 링크를 열면 찜과 봤음 표시가 합쳐집니다.", sync_copy: "링크 복사", sync_copied: "복사됨", sync_close: "닫기", sync_note: "서버에 저장되지 않고, 목록이 링크 안에 담깁니다. 나중에 추가한 찜은 새 링크로 다시 옮겨야 합니다.", sync_ok: "링크를 복사했습니다. 다른 기기에서 열면 목록이 옮겨집니다.", sync_in: function (a, b) { return "링크에서 찜 " + a + "개, 봤음 " + b + "개를 가져왔습니다."; }, sync_none: "복사할 찜이나 봤음 표시가 아직 없습니다.",
       foot1: "일정은 바뀔 수 있으니 방문 전 확인하세요.",
       website: "웹사이트",
       days: function (n) { return n === 0 ? "오늘 종료" : n + "일 남음"; },
@@ -574,7 +574,49 @@ footer .by a { color: inherit; white-space: nowrap; }
     return 2 * R * Math.asin(Math.sqrt(h));
   }
   function leg(a, b) { var d = hav(a, b); return { m: Math.max(10, Math.round(d / 10) * 10) }; }
-    function myRoute(regionId) {
+  function distTxt(m) { return m >= 1000 ? (Math.round(m / 100) / 10) + " km" : m + " m"; }
+  // Shortest visiting order: nearest neighbour from every start, then 2-opt; the western end comes first.
+  function bestOrder(pts) {
+    function len(o) { var m = 0; for (var i = 0; i < o.length - 1; i++) m += hav(o[i], o[i + 1]); return m; }
+    var best = null, bm = Infinity;
+    pts.forEach(function (st) {
+      var cur = st, o = [cur], rest = pts.filter(function (x) { return x !== st; });
+      while (rest.length) { var bi = 0; rest.forEach(function (x, i) { if (hav(cur, x) < hav(cur, rest[bi])) bi = i; }); cur = rest.splice(bi, 1)[0]; o.push(cur); }
+      var m = len(o), again = o.length < 30;
+      while (again) {
+        again = false;
+        for (var i = 0; i < o.length - 1; i++) for (var j = i + 1; j < o.length; j++) {
+          var o2 = o.slice(0, i).concat(o.slice(i, j + 1).reverse(), o.slice(j + 1)), m2 = len(o2);
+          if (m2 < m - 0.5) { o = o2; m = m2; again = true; }
+        }
+      }
+      if (m < bm - 0.5) { bm = m; best = o; }
+    });
+    if (best[best.length - 1].lng < best[0].lng) best = best.slice().reverse();
+    return { order: best, m: bm };
+  }
+  // A route through whatever the filters leave on screen (open shows only, up to 11 places, the most Google Maps takes).
+  var autoMemo = { k: null, v: null };
+  function isArea() { return state.region !== "all" && state.region !== "seoul" && state.region !== "gyeonggi"; }
+  function isFiltered() { return state.status !== "all" || state.type !== "all" || state.mark !== "all" || !!(state.q || "").trim(); }
+  function autoRoute() {
+    if (!isArea() && !isFiltered()) return null;
+    var seen = {}, pts = [];
+    shownCache.forEach(function (e) {
+      if (e.lat == null || e._st === "between" || e._st === "soon" || e._st === "ended") return;
+      var k = keyOf(e); if (seen[k]) return; seen[k] = 1; pts.push({ venue: e.venue, lat: e.lat, lng: e.lng });
+    });
+    if (pts.length < 2 || pts.length > 11) return null;
+    var key = state.region + "|" + Object.keys(seen).sort().join("|");
+    if (autoMemo.k === key) return autoMemo.v;
+    var bo = bestOrder(pts), rg = isArea() ? regionById(state.region) : null, v = null;
+    if (rg || bo.m <= 8000) v = { id: "auto|" + key, auto: true, km: Math.round(bo.m / 100) / 10, mode: bo.m > 7000 ? "driving" : "walking", stops: bo.order,
+      title: rg ? { en: rg.en + " route", ko: rg.ko + " 루트" } : { en: "Route for these exhibitions", ko: "고른 전시 루트" } };
+    autoMemo = { k: key, v: v };
+    return v;
+  }
+  function fitMap(animate) { var ar = activeRoute(); zoomTo(ar && (ar.auto || state.route || state.mark === "wish") ? routeBounds(ar) : boundsFor(state.region), animate); }
+  function myRoute(regionId) {
     var L = state.lang, t = today(), seen = {}, pts = [];
     DATA.exhibitions.forEach(function (e) {
       if (!markOf(e).w || e.lat == null || statusOf(e, t) === "ended" || (regionId && e.region !== regionId)) return;
@@ -582,10 +624,8 @@ footer .by a { color: inherit; white-space: nowrap; }
       pts.push({ venue: e.venue, lat: e.lat, lng: e.lng });
     });
     if (pts.length < 2) return null;
-    var cur = pts.reduce(function (a, b) { return b.lng < a.lng ? b : a; }), order = [cur], rest = pts.filter(function (x) { return x !== cur; });
-    while (rest.length) { var best = 0; rest.forEach(function (x, i) { if (hav(cur, x) < hav(cur, rest[best])) best = i; }); cur = rest.splice(best, 1)[0]; order.push(cur); }
-    var m = 0; for (var i = 0; i < order.length - 1; i++) m += hav(order[i], order[i + 1]);
-    return { id: "mine", short: { en: "My saved route", ko: "내 찜 루트" }, title: { en: "My saved route", ko: "내 찜 루트" }, km: Math.round(m / 100) / 10, mode: m > 2500 ? "transit" : "walking",
+    var bo = bestOrder(pts), order = bo.order, m = bo.m;
+    return { id: "mine", short: { en: "My saved route", ko: "내 찜 루트" }, title: { en: "My saved route", ko: "내 찜 루트" }, km: Math.round(m / 100) / 10, mode: m > 7000 ? "driving" : "walking",
       desc: { en: "Built from your saved exhibitions, in the shortest visiting order.", ko: "찜한 전시를 가까운 순서로 이었습니다." }, stops: order };
   }
   function routeById(id) { if (id === "mine") return myRoute(); for (var i = 0; i < ROUTES.length; i++) if (ROUTES[i].id === id) return ROUTES[i]; return null; }
@@ -617,9 +657,11 @@ footer .by a { color: inherit; white-space: nowrap; }
   function activeRoute() {
     if (state.route) return routeById(state.route);
     if (state.mark === "wish") return myRoute(state.region === "all" ? null : state.region);
-    if (state.region === "all") return null;
-    for (var i = 0; i < ROUTES.length; i++) if (ROUTES[i].region === state.region) return ROUTES[i];
-    return null;
+    var cur = null;
+    for (var i = 0; i < ROUTES.length; i++) if (ROUTES[i].region === state.region) cur = ROUTES[i];
+    if (cur && !isFiltered()) return cur;
+    var vs = {}; shownCache.forEach(function (e) { if (e.lat != null) vs[keyOf(e)] = 1; });
+    return autoRoute() || (Object.keys(vs).length > 11 ? cur : null);
   }
   function matchRegion(e) {
     if (state.route) return routeIdx(e) >= 0;
@@ -653,7 +695,7 @@ footer .by a { color: inherit; white-space: nowrap; }
   }
   (function () {
     var qi = document.getElementById("q");
-    if (qi) qi.addEventListener("input", function () { state.q = qi.value; state.venue = null; render(); });
+    if (qi) qi.addEventListener("input", function () { state.q = qi.value; state.venue = null; render(); fitMap(true); });
   })();
 
   function topList() { var l = document.getElementById("list"); if (l) l.scrollTop = 0; }
@@ -736,7 +778,7 @@ footer .by a { color: inherit; white-space: nowrap; }
     var SL = [["all", t.st_all], ["on", t.st_on], ["new", t.st_new], ["closing", t.st_closing], ["soon", t.st_soon]];
     SL.forEach(function (p) {
       var n = p[0] === "all" ? b2.length : b2.filter(function (e) { var s = state.status; state.status = p[0]; var m = matchStatus(e); state.status = s; return m; }).length;
-      fs.appendChild(opt(p[1], n, state.status === p[0], function () { state.status = p[0]; state.venue = null; render(); }));
+      fs.appendChild(opt(p[1], n, state.status === p[0], function () { state.status = p[0]; state.venue = null; render(); fitMap(true); }));
     });
     SL.forEach(function (p) { if (p[0] === state.status) setDD("status", p[0] === "all" ? "" : p[1], p[0] !== "all"); });
 
@@ -744,7 +786,7 @@ footer .by a { color: inherit; white-space: nowrap; }
     var TL = [["all", t.ty_all], ["museum", t.museum], ["gallery", t.gallery], ["nonprofit", t.nonprofit]];
     TL.forEach(function (p) {
       var n = p[0] === "all" ? b3.length : b3.filter(function (e) { return e.type === p[0]; }).length;
-      ft.appendChild(opt(p[1], n, state.type === p[0], function () { state.type = p[0]; state.venue = null; render(); }));
+      ft.appendChild(opt(p[1], n, state.type === p[0], function () { state.type = p[0]; state.venue = null; render(); fitMap(true); }));
     });
     TL.forEach(function (p) { if (p[0] === state.type) setDD("type", p[0] === "all" ? "" : p[1], p[0] !== "all"); });
 
@@ -752,7 +794,7 @@ footer .by a { color: inherit; white-space: nowrap; }
     var ML = [["all", t.mk_all], ["wish", t.mk_wish], ["seen", t.mk_seen], ["unseen", t.mk_unseen]];
     ML.forEach(function (p) {
       var n = b4.filter(function (e) { var m = markOf(e); return p[0] === "all" ? true : p[0] === "wish" ? !!m.w : p[0] === "seen" ? !!m.s : !m.s; }).length;
-      fm.appendChild(opt(p[1], n, state.mark === p[0], function () { state.mark = p[0]; state.venue = null; render(); }));
+      fm.appendChild(opt(p[1], n, state.mark === p[0], function () { state.mark = p[0]; state.venue = null; render(); fitMap(true); }));
     });
     ML.forEach(function (p) { if (p[0] === state.mark) setDD("mark", p[0] === "all" ? "" : p[1], p[0] !== "all"); });
 
@@ -767,7 +809,7 @@ footer .by a { color: inherit; white-space: nowrap; }
   }
   window.addEventListener("resize", function () { if (openDD) closeDD(); });
 
-  function setRegion(id) { state.route = null; state.region = id; state.venue = null; render(); zoomTo(boundsFor(id), true); }
+  function setRegion(id) { state.route = null; state.region = id; state.venue = null; render(); fitMap(true); }
 
   function renderSummary(all, shown) {
     var t = T[state.lang], L = state.lang;
@@ -786,8 +828,8 @@ footer .by a { color: inherit; white-space: nowrap; }
       b.addEventListener("click", function () {
         var st = b.getAttribute("data-st");
         state.status = (st === state.status && st !== "all") ? "all" : st;
-        if (st === "all") { state.region = "all"; state.type = "all"; state.mark = "all"; state.q = ""; (function () { var qi = document.getElementById("q"); if (qi) qi.value = ""; })(); zoomTo(boundsFor("all"), true); }
-        state.venue = null; render();
+        if (st === "all") { state.region = "all"; state.type = "all"; state.mark = "all"; state.q = ""; (function () { var qi = document.getElementById("q"); if (qi) qi.value = ""; })(); }
+        state.venue = null; render(); fitMap(true);
         topList(); var lst = document.getElementById("list"); if (lst && lst.scrollIntoView) lst.scrollIntoView({ behavior: "smooth", block: "start" });
       });
     });
@@ -820,9 +862,9 @@ footer .by a { color: inherit; white-space: nowrap; }
     (function () {
       var cur = null; for (var k = 0; k < ROUTES.length; k++) if (state.region !== "all" && ROUTES[k].region === state.region) cur = ROUTES[k];
       var RP = activeRoute(), sv = !!myRoute(null);
-      if (!RP && !cur && !sv) return;
+      if (!RP && !sv && state.mark !== "wish") return;
       var pn = document.createElement("div"); pn.className = "routepanel";
-      var title = RP ? RP.title[L] : cur ? cur.title[L] : T[L].rt_word;
+      var title = RP ? RP.title[L] : T[L].rt_word;
       var h = '<div class="rp-t">' + esc(title) + "</div>";
       if (RP) {
         var wp = RP.stops.slice(0, 11).map(function (s2) { return s2.lat + "," + s2.lng; });
@@ -830,11 +872,11 @@ footer .by a { color: inherit; white-space: nowrap; }
         h += '<div class="rp-s">' + esc(t.rt_stops(RP.stops.length, RP.km)) + '</div><div class="rp-b"><a class="rbtn primary" href="' + esc(wu) + '" target="_blank" rel="noopener">' + esc(t.rt_walk) + "</a>";
       } else h += '<div class="rp-s">' + esc(t.rt_need) + '</div><div class="rp-b">';
       h += '<button type="button" class="rbtn" id="rp-saved" aria-pressed="' + (state.mark === "wish") + '">' + (state.mark === "wish" ? "\u2665 " : "\u2661 ") + esc(t.rt_saved) + "</button>";
-      if (cur && state.mark !== "wish") h += '<button type="button" class="rbtn" id="rp-only" aria-pressed="' + !!state.route + '">' + esc(t.rt_only) + "</button>";
+      if (cur && RP === cur && state.mark !== "wish") h += '<button type="button" class="rbtn" id="rp-only" aria-pressed="' + !!state.route + '">' + esc(t.rt_only) + "</button>";
       h += "</div>";
       if (RP) h += '<ol class="rp-l">' + RP.stops.map(function (s3, i3) {
         var nx = RP.stops[i3 + 1];
-        return '<li><span class="rn">' + (i3 + 1) + '</span><span class="rp-v">' + esc(s3.venue[L].replace(/\s*\(.*\)$/, "").replace(/,.*$/, "")) + "</span>" + (nx ? '<span class="rp-d">\u2193 ' + leg(s3, nx).m + " m</span>" : "") + "</li>";
+        return '<li><span class="rn">' + (i3 + 1) + '</span><span class="rp-v">' + esc(s3.venue[L].replace(/\s*\(.*\)$/, "").replace(/,.*$/, "")) + "</span>" + (nx ? '<span class="rp-d">\u2193 ' + distTxt(leg(s3, nx).m) + "</span>" : "") + "</li>";
       }).join("") + "</ol>";
       pn.innerHTML = h; el.appendChild(pn);
       pn.querySelector("#rp-saved").onclick = function () { state.mark = state.mark === "wish" ? "all" : "wish"; state.route = null; state.venue = null; render(); var ar = activeRoute(); zoomTo(ar ? routeBounds(ar) : boundsFor(state.region), true); };
@@ -856,7 +898,7 @@ footer .by a { color: inherit; white-space: nowrap; }
       var items = FT ? shown.slice() : shown.filter(function (e) { return e.region === r.id; });
       if (!items.length) return;
       items.sort(function (a, b) {
-        if (FT || (RT && state.mark === "wish")) { var d = routeIdx(a, RT) - routeIdx(b, RT); if (d) return d; }
+        if (FT || (RT && (RT.auto || state.mark === "wish"))) { var ia = routeIdx(a, RT), ib = routeIdx(b, RT), d = (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib); if (d) return d; }
         if (a._st === "between" || b._st === "between") { if (a._st !== b._st) return order[a._st] - order[b._st]; return a.venue.en < b.venue.en ? -1 : 1; }
         if (a._st === "soon" || b._st === "soon") { if (a._st !== b._st) return order[a._st] - order[b._st]; if (a._st === "soon") return D(a.start) - D(b.start); }
         return D(a.end) - D(b.end);
@@ -1029,10 +1071,10 @@ footer .by a { color: inherit; white-space: nowrap; }
       RT.stops.slice(0, -1).forEach(function (st, i) {
         var r1 = proj(st.lng, st.lat), r2 = proj(RT.stops[i + 1].lng, RT.stops[i + 1].lat);
         if (Math.hypot(r1[0] - r2[0], r1[1] - r2[1]) < 24 * upp) return; // stops this close have no room for a label
-        var q1 = pts[i], q2 = pts[i + 1], txt = leg(st, RT.stops[i + 1]).m + " m";
+        var q1 = pts[i], q2 = pts[i + 1], txt = distTxt(leg(st, RT.stops[i + 1]).m);
         var dx = q2[0] - q1[0], dy = q2[1] - q1[1], len = Math.hypot(dx, dy) || 1, nx = -dy / len, ny = dx / len;
         var hw = (txt.length * 6.2 / 2 + 2) * upp, hh = 7 * upp, mx = (q1[0] + q2[0]) / 2, my = (q1[1] + q2[1]) / 2, best = null, bestHit = 1e9, bestScore = 1e15;
-        (state.route ? [0, 8, 16, 26, 38] : [0, 6, 12]).forEach(function (ex) {
+        (state.route || RT.auto ? [0, 8, 16, 26, 38] : [0, 6, 12]).forEach(function (ex) {
           [1, -1].forEach(function (sd) {
             if (bestScore === 0) return;
             var off = Math.abs(nx) * hw + Math.abs(ny) * hh + (6 + ex) * upp, x = mx + nx * off * sd, y = my + ny * off * sd;
@@ -1047,7 +1089,7 @@ footer .by a { color: inherit; white-space: nowrap; }
             if (hit * 1e6 + ln < bestScore) { bestScore = hit * 1e6 + ln; bestHit = hit; best = { x: x, y: y, b: bx }; }
           });
         });
-        if (bestHit > 0 && !state.route) return; // crowded area view: the list below the map carries the distance
+        if (bestHit > 0 && !state.route && !RT.auto) return; // crowded area view: the list below the map carries the distance
         boxes.push(best.b);
         var lt = mk("text", { x: best.x, y: best.y + 4 * upp, "class": "legl", "font-size": 11 * upp, "stroke-width": 3 * upp });
         lt.textContent = txt; gDots.appendChild(lt); RA.legs.push([lt, RA.frac[i + 1]]);
@@ -1234,7 +1276,7 @@ footer .by a { color: inherit; white-space: nowrap; }
   }
   window.addEventListener("hashchange", function () { state.lang = readHash(); render(); });
   var lastW = window.innerWidth;
-  window.addEventListener("resize", function () { if (Math.abs(window.innerWidth - lastW) < 2) return; lastW = window.innerWidth; var ar = activeRoute(); zoomTo(ar && state.route ? routeBounds(ar) : boundsFor(state.region), false); });
+  window.addEventListener("resize", function () { if (Math.abs(window.innerWidth - lastW) < 2) return; lastW = window.innerWidth; fitMap(false); });
 
   Promise.all([
     fetch((window.DATA_BASE || "") + "data/exhibitions.json").then(function (r) { return r.json(); }),
@@ -1249,7 +1291,7 @@ footer .by a { color: inherit; white-space: nowrap; }
     if (window.DEFAULT_REGION && !state.route && state.mark === "all") state.region = window.DEFAULT_REGION;
     buildMap();
     render();
-    zoomTo(boundsFor(state.region), false);
+    fitMap(false);
   }).catch(function () {
     document.getElementById("list").innerHTML = '<p class="empty">Could not load exhibition data. Reload the page to try again.</p>';
   });
