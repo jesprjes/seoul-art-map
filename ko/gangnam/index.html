@@ -340,6 +340,37 @@ html[lang="ko"] .opt-h { text-transform: none; letter-spacing: 0; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .map { border-color: rgba(255,255,255,0.08); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 10px 30px rgba(0,0,0,0.35); background: var(--paper); } :root:not([data-theme="light"]) .map .muni { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.08); } :root:not([data-theme="light"]) .map .muni.seoul { fill: rgba(255,255,255,0.09); } :root:not([data-theme="light"]) .tip, :root:not([data-theme="light"]) .dd-btn, :root:not([data-theme="light"]) .dd-panel { background: rgba(40,42,48,0.62); color: var(--ink); border-color: rgba(255,255,255,0.1); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08); } }
 :root[data-theme="dark"] .map { border-color: rgba(255,255,255,0.08); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 10px 30px rgba(0,0,0,0.35); background: var(--paper); } :root[data-theme="dark"] .map .muni { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.08); } :root[data-theme="dark"] .map .muni.seoul { fill: rgba(255,255,255,0.09); } :root[data-theme="dark"] .tip, :root[data-theme="dark"] .dd-btn, :root[data-theme="dark"] .dd-panel { background: rgba(40,42,48,0.62); color: var(--ink); border-color: rgba(255,255,255,0.1); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08); }
 
+/* Route drawing, kept to flat marks: one line, yellow stops with black numbers, quiet dots for everything else. */
+.map .rband, .map .rmove { display: none; }
+.map { --ground: #ffffff; --quiet: #a3a7b0; --rl: #0d0d0f; }
+.map:not(.hasroute) .dot { fill: #0d0d0f; stroke: var(--ground); }
+.map:not(.hasroute) .dot.between { fill: var(--ground); stroke: #a3a7b0; }
+.map:not(.hasroute) .dot.sel { fill: #f4ff1a; stroke: #0d0d0f; }
+.map:not(.hasroute) .dot.sel + .dcount { fill: #0d0d0f; }
+.map.hasroute .rline, .map.routing .rline { stroke: var(--rl); }
+.map.hasroute .dot:not([data-ri]) { fill: var(--quiet); stroke: var(--ground); }
+.map.hasroute .dot[data-ri], .map.routing .dot[data-ri] { fill: #f4ff1a; stroke: #0d0d0f; filter: none; }
+.map.hasroute .dcount[data-ri], .map.routing .dcount[data-ri] { fill: #0d0d0f; stroke: none; }
+.map.hasroute .legl, .map.routing .legl { fill: var(--ink); stroke: var(--ground); }
+.map.routing { background: var(--ground); }
+.map.routing .muni, .map.routing .muni.seoul { fill: var(--ground); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .map { --ground: #26282e; --quiet: #7d828d; --rl: #f4ff1a; }
+  :root:not([data-theme="light"]) .map.hasroute .dot[data-ri] { stroke: var(--ground); }
+  :root:not([data-theme="light"]) .map:not(.hasroute) .dot { fill: #e9eaee; stroke: var(--ground); }
+  :root:not([data-theme="light"]) .map:not(.hasroute) .dot.between { fill: var(--ground); stroke: #8b909b; }
+  :root:not([data-theme="light"]) .map:not(.hasroute) .dot.sel { fill: #f4ff1a; }
+  :root:not([data-theme="light"]) .map:not(.hasroute) .dcount { fill: #0d0d0f; }
+  :root:not([data-theme="light"]) .scale span { background: rgba(38,40,46,0.8); color: var(--ink); }
+}
+:root[data-theme="dark"] .map { --ground: #26282e; --quiet: #7d828d; --rl: #f4ff1a; }
+:root[data-theme="dark"] .map.hasroute .dot[data-ri] { stroke: var(--ground); }
+:root[data-theme="dark"] .map:not(.hasroute) .dot { fill: #e9eaee; stroke: var(--ground); }
+:root[data-theme="dark"] .map:not(.hasroute) .dot.between { fill: var(--ground); stroke: #8b909b; }
+:root[data-theme="dark"] .map:not(.hasroute) .dot.sel { fill: #f4ff1a; }
+:root[data-theme="dark"] .map:not(.hasroute) .dcount { fill: #0d0d0f; }
+:root[data-theme="dark"] .scale span { background: rgba(38,40,46,0.8); color: var(--ink); }
+
 /* header link to the other map */
 .maplink { display: inline-flex; align-items: center; gap: 6px; border: 1px solid #f4ff1a; background: #f4ff1a; color: #0d0d0f; border-radius: 999px; padding: 5px 12px; font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap; }
 .maplink:hover { border-color: #0d0d0f; }
@@ -967,21 +998,35 @@ footer .by a { color: inherit; white-space: nowrap; }
     });
     var RT = activeRoute();
     document.getElementById("map").classList.toggle("routing", !!(RT && state.route));
+    document.getElementById("map").classList.toggle("hasroute", !!RT);
     RA.band = RA.line = RA.mover = null; RA.stops = []; RA.legs = [];
     if (RT) {
       if (RA.id !== RT.id) { RA.id = RT.id; RA.t0 = performance.now() + 420; }
       var pts = RT.stops.map(function (s) { return proj(s.lng, s.lat); });
+      var gap = 21 * upp;
+      for (var it = 0; it < 60; it++) { var mv = false;
+        for (var pa = 0; pa < pts.length; pa++) for (var pb = pa + 1; pb < pts.length; pb++) {
+          var ex0 = pts[pb][0] - pts[pa][0], ey0 = pts[pb][1] - pts[pa][1], dd0 = Math.hypot(ex0, ey0);
+          if (dd0 >= gap) continue;
+          if (dd0 < 1e-6) { ex0 = 1; ey0 = 0; dd0 = 1; }
+          var ps = (gap - Math.min(dd0, gap)) / 2 + gap * 0.01; mv = true;
+          pts[pa] = [pts[pa][0] - ex0 / dd0 * ps, pts[pa][1] - ey0 / dd0 * ps]; pts[pb] = [pts[pb][0] + ex0 / dd0 * ps, pts[pb][1] + ey0 / dd0 * ps];
+        }
+        if (!mv) break; }
+      RA.pts = pts;
       var pd = pts.map(function (q, i) { return (i ? "L" : "M") + q[0] + " " + q[1]; }).join(" ");
       var cum = [0]; for (var ci = 1; ci < pts.length; ci++) cum.push(cum[ci - 1] + Math.hypot(pts[ci][0] - pts[ci - 1][0], pts[ci][1] - pts[ci - 1][1]));
       RA.frac = cum.map(function (c) { return cum[cum.length - 1] ? c / cum[cum.length - 1] : 0; });
       RA.band = mk("path", { d: pd, "class": "rband", "stroke-width": 10 * upp });
-      RA.line = mk("path", { d: pd, "class": "rline", "stroke-width": 2 * upp });
+      RA.line = mk("path", { d: pd, "class": "rline", "stroke-width": 2.5 * upp });
       gDots.appendChild(RA.band); gDots.appendChild(RA.line);
       RA.len = RA.line.getTotalLength ? RA.line.getTotalLength() : 0;
       // Distance labels sit beside the line; each one takes the first spot clear of the pins and the other labels.
       var boxes = pts.map(function (q) { return [q[0] - 11 * upp, q[1] - 11 * upp, q[0] + 11 * upp, q[1] + 11 * upp]; });
       shownCache.forEach(function (e) { if (e.lat == null || routeIdx(e, RT) >= 0) return; var q = proj(e.lng, e.lat); boxes.push([q[0] - 8 * upp, q[1] - 8 * upp, q[0] + 8 * upp, q[1] + 8 * upp]); });
       RT.stops.slice(0, -1).forEach(function (st, i) {
+        var r1 = proj(st.lng, st.lat), r2 = proj(RT.stops[i + 1].lng, RT.stops[i + 1].lat);
+        if (Math.hypot(r1[0] - r2[0], r1[1] - r2[1]) < 24 * upp) return; // stops this close have no room for a label
         var q1 = pts[i], q2 = pts[i + 1], txt = leg(st, RT.stops[i + 1]).m + " m";
         var dx = q2[0] - q1[0], dy = q2[1] - q1[1], len = Math.hypot(dx, dy) || 1, nx = -dy / len, ny = dx / len;
         var hw = (txt.length * 6.2 / 2 + 2) * upp, hh = 7 * upp, mx = (q1[0] + q2[0]) / 2, my = (q1[1] + q2[1]) / 2, best = null, bestHit = 1e9, bestScore = 1e15;
@@ -1018,10 +1063,11 @@ footer .by a { color: inherit; white-space: nowrap; }
     shownCache.forEach(function (e) { if (e.lat == null) return; var k = keyOf(e); (groups[k] = groups[k] || { e: e, items: [] }).items.push(e); });
     var all = {};
     DATA.exhibitions.forEach(function (e) { all[keyOf(e)] = e; });
-    Object.keys(groups).forEach(function (k) {
+    Object.keys(groups).sort(function (a, b) { return RT ? (routeIdx(groups[a].e, RT) >= 0) - (routeIdx(groups[b].e, RT) >= 0) : 0; }).forEach(function (k) {
       var g = groups[k], p = proj(g.e.lng, g.e.lat), n = g.items.length;
       var ri = RT ? routeIdx(g.e, RT) : -1;
-      var r = (ri >= 0 ? 9.5 : n > 1 ? 9 : 6.5) * upp;
+      if (ri >= 0) p = RA.pts[ri];
+      var r = (ri >= 0 ? 10 : RT ? 4.5 : n > 1 ? 9 : 6.5) * upp;
       var c = mk("circle", { cx: p[0], cy: p[1], r: r, "data-ri": ri >= 0 ? ri : null, "class": "dot" + (g.items.every(function (x) { return x._st === "between"; }) ? " between" : "") + (state.venue === k ? " sel" : "") + (state.venue && state.venue !== k ? " dim" : ""), "stroke-width": 1.5 * upp, tabindex: "0", role: "button" });
       var name = g.e.venue[state.lang].split(/,| /)[0] === "" ? g.e.venue[state.lang] : g.e.venue[state.lang].replace(/,.*$/, "");
       c.setAttribute("aria-label", name + " (" + n + ")");
@@ -1030,7 +1076,7 @@ footer .by a { color: inherit; white-space: nowrap; }
       c.addEventListener("mouseenter", function () { showTip(name + " · " + n, p); });
       c.addEventListener("mouseleave", hideTip);
       gDots.appendChild(c);
-      if (ri >= 0 || n > 1) { var tx = mk("text", { x: p[0], y: p[1], "data-ri": ri >= 0 ? ri : null, "class": "dcount", "font-size": (ri >= 0 ? 11 : 10) * upp }); tx.textContent = ri >= 0 ? ri + 1 : n; gDots.appendChild(tx); }
+      if (ri >= 0 || (n > 1 && !RT)) { var tx = mk("text", { x: p[0], y: p[1], "data-ri": ri >= 0 ? ri : null, "class": "dcount", "font-size": (ri >= 0 ? 11 : 10) * upp }); tx.textContent = ri >= 0 ? ri + 1 : n; gDots.appendChild(tx); }
     });
     if (RT) drawIdleStops(RT, upp);
     if (RT) { Array.prototype.forEach.call(gDots.querySelectorAll("[data-ri]"), function (el) { RA.stops.push([el, RA.frac[+el.getAttribute("data-ri")] || 0]); }); gDots.appendChild(RA.mover); paintRoute(); if (!RA.raf) RA.raf = requestAnimationFrame(tickRoute); }
@@ -1064,8 +1110,8 @@ footer .by a { color: inherit; white-space: nowrap; }
     RT.stops.forEach(function (st, i) {
       var k = stopKey(st), has = shownCache.some(function (e) { return e.lat != null && keyOf(e) === k; });
       if (has) return;
-      var p = proj(st.lng, st.lat), name = st.venue[state.lang];
-      var c = mk("circle", { cx: p[0], cy: p[1], r: 9.5 * upp, "data-ri": i, "class": "dot between", "stroke-width": 1.5 * upp });
+      var p = RA.pts[i], name = st.venue[state.lang];
+      var c = mk("circle", { cx: p[0], cy: p[1], r: 10 * upp, "data-ri": i, "class": "dot", "stroke-width": 1.5 * upp });
       c.addEventListener("mouseenter", function () { showTip(name, p); }); c.addEventListener("mouseleave", hideTip);
       gDots.appendChild(c);
       var tx = mk("text", { x: p[0], y: p[1], "data-ri": i, "class": "dcount idle", "font-size": 11 * upp }); tx.textContent = i + 1; gDots.appendChild(tx);
