@@ -113,8 +113,8 @@
     "en": "MMCA Seoul",
     "ko": "국립현대미술관 서울"
    },
-   "lat": 37.5788,
-   "lng": 126.98,
+   "lat": 37.5796,
+   "lng": 126.9804,
    "url": "https://www.mmca.go.kr",
    "title": {
     "en": "Do Ho Suh",
@@ -139,8 +139,8 @@
     "en": "MMCA Seoul, Galleries 6 and 7 and Gallery Madang",
     "ko": "국립현대미술관 서울 6·7전시실, 전시마당"
    },
-   "lat": 37.5788,
-   "lng": 126.98,
+   "lat": 37.5796,
+   "lng": 126.9804,
    "url": "https://www.mmca.go.kr",
    "title": {
     "en": "Ways of Reading: From Paper to Pixel",
@@ -243,8 +243,8 @@
     "en": "Arario Gallery Seoul",
     "ko": "아라리오갤러리 서울"
    },
-   "lat": 37.5768,
-   "lng": 126.9888,
+   "lat": 37.5779,
+   "lng": 126.9885,
    "url": "https://www.arariogallery.com",
    "title": {
     "en": "Paradise",
@@ -269,8 +269,8 @@
     "en": "Art Sonje Center, Space 2",
     "ko": "아트선재센터 스페이스 2"
    },
-   "lat": 37.5792,
-   "lng": 126.9832,
+   "lat": 37.5795,
+   "lng": 126.9819,
    "url": "https://artsonje.org",
    "title": {
     "en": "The Fire, an Archive",
@@ -295,8 +295,8 @@
     "en": "Art Sonje Center, Space 1",
     "ko": "아트선재센터 스페이스 1"
    },
-   "lat": 37.5792,
-   "lng": 126.9832,
+   "lat": 37.5795,
+   "lng": 126.9819,
    "url": "https://artsonje.org",
    "title": {
     "en": "Sleepwalking",
@@ -321,8 +321,8 @@
     "en": "Art Sonje Center, garden and The Underground",
     "ko": "아트선재센터 야외 정원·더 언더그라운드"
    },
-   "lat": 37.5792,
-   "lng": 126.9832,
+   "lat": 37.5795,
+   "lng": 126.9819,
    "url": "https://artsonje.org",
    "title": {
     "en": "Verticals",
@@ -373,8 +373,8 @@
     "en": "Futura Seoul",
     "ko": "푸투라서울"
    },
-   "lat": 37.5822,
-   "lng": 126.9852,
+   "lat": 37.5823,
+   "lng": 126.9847,
    "url": null,
    "title": {
     "en": "3rd Poem: Es Devlin, Come Home Again",
@@ -451,8 +451,8 @@
     "en": "Seoul Museum of Art (SeMA), Seosomun",
     "ko": "서울시립미술관 서소문본관"
    },
-   "lat": 37.564,
-   "lng": 126.9737,
+   "lat": 37.5642,
+   "lng": 126.9738,
    "url": "https://sema.seoul.go.kr",
    "title": {
     "en": "Lynn Hershman Leeson: First Person Plural",
@@ -477,8 +477,8 @@
     "en": "Seoul Museum of Art (SeMA), Seosomun",
     "ko": "서울시립미술관 서소문본관"
    },
-   "lat": 37.564,
-   "lng": 126.9737,
+   "lat": 37.5642,
+   "lng": 126.9738,
    "url": "https://sema.seoul.go.kr",
    "title": {
     "en": "Yomo Jomo Seulgi Lee",
@@ -529,8 +529,8 @@
     "en": "SeMA Art Archives, Pyeongchang",
     "ko": "서울시립 미술아카이브"
    },
-   "lat": 37.6119,
-   "lng": 126.9746,
+   "lat": 37.608,
+   "lng": 126.9721,
    "url": "https://sema.seoul.go.kr",
    "title": {
     "en": "Oh Yun",
@@ -555,8 +555,8 @@
     "en": "Whanki Museum",
     "ko": "환기미술관"
    },
-   "lat": 37.5935,
-   "lng": 126.967,
+   "lat": 37.5943,
+   "lng": 126.966,
    "url": "https://whankimuseum.org",
    "between": true,
    "headline": {
@@ -737,8 +737,8 @@
     "en": "Amorepacific Museum of Art (APMA)",
     "ko": "아모레퍼시픽미술관"
    },
-   "lat": 37.5287,
-   "lng": 126.968,
+   "lat": 37.529,
+   "lng": 126.9693,
    "url": "https://apma.amorepacific.com",
    "title": {
     "en": "Sol LeWitt: Open Structure",
@@ -1001,8 +1001,8 @@
     "en": "Nam June Paik Art Center, Yongin",
     "ko": "백남준아트센터(용인)"
    },
-   "lat": 37.2685,
-   "lng": 127.11,
+   "lat": 37.2691,
+   "lng": 127.1106,
    "url": "https://njp.ggcf.kr",
    "title": {
     "en": "Hyundai Translocal Series: Via Satellite",
@@ -1053,8 +1053,8 @@
     "en": "Gallery Hyundai",
     "ko": "갤러리현대"
    },
-   "lat": 37.5778,
-   "lng": 126.981,
+   "lat": 37.5773,
+   "lng": 126.9799,
    "url": "https://www.galleryhyundai.com",
    "title": {
     "en": "IMAGINATIO",
@@ -1129,8 +1129,8 @@
     "en": "Kim Chong Yung Museum",
     "ko": "김종영미술관"
    },
-   "lat": 37.6135,
-   "lng": 126.9737,
+   "lat": 37.613,
+   "lng": 126.9775,
    "url": null,
    "title": {
     "en": "Oh Gwi-won Invitational",
@@ -1156,8 +1156,8 @@
     "en": "Arko Art Center",
     "ko": "아르코미술관"
    },
-   "lat": 37.581,
-   "lng": 127.003,
+   "lat": 37.5805,
+   "lng": 127.0033,
    "url": null,
    "title": {
     "en": "2026 ARKO LEAP",
@@ -1262,7 +1262,7 @@
     "en": "Total Museum of Contemporary Art",
     "ko": "토탈미술관"
    },
-   "lat": 37.612,
+   "lat": 37.6121,
    "lng": 126.9757,
    "url": null,
    "title": {
@@ -1446,8 +1446,8 @@
     "en": "MMCA Deoksugung",
     "ko": "국립현대미술관 덕수궁"
    },
-   "lat": 37.5658,
-   "lng": 126.9752,
+   "lat": 37.5659,
+   "lng": 126.9737,
    "url": "https://www.mmca.go.kr",
    "title": {
     "en": "Strangers in Paris",
@@ -1569,8 +1569,8 @@
     "en": "Museum Hanmi Samcheong, Annex",
     "ko": "뮤지엄한미 삼청별관"
    },
-   "lat": 37.5843,
-   "lng": 126.9815,
+   "lat": 37.5883,
+   "lng": 126.981,
    "url": "https://museumhanmi.or.kr",
    "title": {
     "en": "Morphing",
@@ -1595,8 +1595,8 @@
     "en": "Buk-Seoul Museum of Art (SeMA)",
     "ko": "서울시립 북서울미술관"
    },
-   "lat": 37.6406,
-   "lng": 127.0667,
+   "lat": 37.6408,
+   "lng": 127.0668,
    "url": "https://sema.seoul.go.kr",
    "title": {
     "en": "Kwon Byungjun: I Embrace You",
@@ -1621,8 +1621,8 @@
     "en": "Gallery JJ, Sinsa",
     "ko": "갤러리JJ(신사)"
    },
-   "lat": 37.5262,
-   "lng": 127.0265,
+   "lat": 37.5232,
+   "lng": 127.0291,
    "url": "https://www.galleryjj.org",
    "title": {
     "en": "More Familiar and Much Stranger",
@@ -1647,8 +1647,8 @@
     "en": "Buk-Seoul Museum of Art (SeMA)",
     "ko": "서울시립 북서울미술관"
    },
-   "lat": 37.6406,
-   "lng": 127.0667,
+   "lat": 37.6408,
+   "lng": 127.0668,
    "url": "https://sema.seoul.go.kr",
    "title": {
     "en": "Sound Always Alive",
@@ -1673,8 +1673,8 @@
     "en": "Seoul Museum of Art (SeMA), Seosomun",
     "ko": "서울시립미술관 서소문본관"
    },
-   "lat": 37.564,
-   "lng": 126.9737,
+   "lat": 37.5642,
+   "lng": 126.9738,
    "url": "https://sema.seoul.go.kr",
    "title": {
     "en": "Song Su-ryeon Collection Donation Exhibition: Contemplation–Abstraction",
@@ -1700,8 +1700,8 @@
     "en": "Artside Temporary (Artside Gallery), Tongui-dong",
     "ko": "아트사이드 템포러리(아트사이드 갤러리), 통의동"
    },
-   "lat": 37.5786,
-   "lng": 126.9718,
+   "lat": 37.5783,
+   "lng": 126.973,
    "url": "https://artside.org",
    "title": {
     "en": "Towards Purification",
@@ -1725,8 +1725,8 @@
     "en": "Doosan Gallery, Doosan Art Center",
     "ko": "두산아트센터 두산갤러리"
    },
-   "lat": 37.5709,
-   "lng": 127.0006,
+   "lat": 37.5718,
+   "lng": 127.001,
    "url": "https://www.doosangallery.com",
    "title": {
     "en": "Walt & Doug",
@@ -1829,8 +1829,8 @@
     "en": "Shinsegae Gallery Cheongdam, Boon the Shop Cheongdam",
     "ko": "신세계갤러리 청담(분더샵 청담)"
    },
-   "lat": 37.5253,
-   "lng": 127.0449,
+   "lat": 37.5259,
+   "lng": 127.0419,
    "url": "https://deptmapp.shinsegae.com/culture/gallery/exhibition/list.do",
    "title": {
     "en": "LUGO",
@@ -2068,8 +2068,8 @@
     "en": "BHAK, 19 Hannam-daero 40-gil",
     "ko": "갤러리박 BHAK(한남대로40길 19)"
    },
-   "lat": 37.5375,
-   "lng": 127.0053,
+   "lat": 37.5451,
+   "lng": 127.0031,
    "url": "https://galeriebhak.com",
    "between": true,
    "note": {
@@ -2188,8 +2188,8 @@
     "en": "Yun Hyong-keun House, 19-17 Wausan-ro 21-gil, Seogyo-dong",
     "ko": "윤형근의 집(와우산로21길 19-17, 서교동)"
    },
-   "lat": 37.5527,
-   "lng": 126.9245,
+   "lat": 37.5517,
+   "lng": 126.9227,
    "url": "https://www.yunhyongkeun.org/yun-hyong-keun-house",
    "between": true,
    "note": {
@@ -2268,8 +2268,8 @@
     "en": "The Page Gallery, Galleria Foret, 32-14 Seoulsup 2-gil",
     "ko": "더페이지갤러리(갤러리아 포레, 서울숲2길 32-14)"
    },
-   "lat": 37.545,
-   "lng": 127.0418,
+   "lat": 37.5455,
+   "lng": 127.043,
    "url": "https://thepage-gallery.com",
    "between": true,
    "note": {
@@ -2495,8 +2495,8 @@
     "en": "Groundseesaw East (2F East Pole, 402 Achasan-ro, Gwangjin-gu)",
     "ko": "그라운드시소 이스트(광진구 아차산로 402 이스트폴 2층)"
    },
-   "lat": 37.5373,
-   "lng": 127.0866,
+   "lat": 37.5368,
+   "lng": 127.0874,
    "url": "https://groundseesaw.co.kr",
    "title": {
     "en": "Blue Lock EGOIST EXHIBITION the animation Seoul",
@@ -2522,8 +2522,8 @@
     "en": "Groundseesaw East (2F East Pole, 402 Achasan-ro, Gwangjin-gu)",
     "ko": "그라운드시소 이스트(광진구 아차산로 402 이스트폴 2층)"
    },
-   "lat": 37.5373,
-   "lng": 127.0866,
+   "lat": 37.5368,
+   "lng": 127.0874,
    "url": "https://groundseesaw.co.kr",
    "title": {
     "en": "Look Back Exhibition: Kiyotaka Oshiyama, Emotion of Lines",
@@ -2549,8 +2549,8 @@
     "en": "Nam-Seoul Museum of Art (SeMA)",
     "ko": "서울시립 남서울미술관"
    },
-   "lat": 37.4786,
-   "lng": 126.9818,
+   "lat": 37.4761,
+   "lng": 126.9796,
    "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1614453",
    "title": {
     "en": "Plastic Dynamics",
@@ -2654,8 +2654,8 @@
     "en": "Hakgojae Gallery",
     "ko": "학고재"
    },
-   "lat": 37.58,
-   "lng": 126.9811,
+   "lat": 37.5803,
+   "lng": 126.9803,
    "url": "https://www.hakgojae.com",
    "title": {
     "en": "Moments of Repetition",
@@ -2681,8 +2681,8 @@
     "en": "Kumho Museum of Art",
     "ko": "금호미술관"
    },
-   "lat": 37.5776,
-   "lng": 126.9807,
+   "lat": 37.5775,
+   "lng": 126.9799,
    "url": "https://www.kumhomuseum.com",
    "title": {
     "en": "Whereabouts of Drawing",
@@ -2814,8 +2814,8 @@
     "en": "SOMA Museum of Art, Building 1, Olympic Park",
     "ko": "소마미술관 1관(올림픽공원)"
    },
-   "lat": 37.5165,
-   "lng": 127.1195,
+   "lat": 37.5171,
+   "lng": 127.1182,
    "url": "https://soma.kspo.or.kr/",
    "title": {
     "en": "From Commemoration to Landscape",
@@ -2841,8 +2841,8 @@
     "en": "SOMA Museum of Art, Building 2, Olympic Park",
     "ko": "소마미술관 2관(올림픽공원)"
    },
-   "lat": 37.5175,
-   "lng": 127.1165,
+   "lat": 37.5171,
+   "lng": 127.1182,
    "url": "https://soma.kspo.or.kr/",
    "title": {
     "en": "Clusters: Six Gardens",
@@ -2868,8 +2868,8 @@
     "en": "BAIK Seoul",
     "ko": "백아트 서울"
    },
-   "lat": 37.57915,
-   "lng": 126.98311,
+   "lat": 37.579,
+   "lng": 126.9829,
    "url": "https://baikart.com/good-goods-supermarket/",
    "title": {
     "en": "Good Goods Supermarket",
@@ -2894,8 +2894,8 @@
     "en": "MMCA Seoul",
     "ko": "국립현대미술관 서울"
    },
-   "lat": 37.5788,
-   "lng": 126.98,
+   "lat": 37.5796,
+   "lng": 126.9804,
    "url": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhId=202603300002070",
    "title": {
     "en": "The Days We Still Tried",
@@ -2921,8 +2921,8 @@
     "en": "MMCA Seoul",
     "ko": "국립현대미술관 서울"
    },
-   "lat": 37.5788,
-   "lng": 126.98,
+   "lat": 37.5796,
+   "lng": 126.9804,
    "url": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhId=202610270002108",
    "title": {
     "en": "Do Ho Suh: On Site",
@@ -2947,8 +2947,8 @@
     "en": "Buk-Seoul Museum of Art (SeMA)",
     "ko": "서울시립 북서울미술관"
    },
-   "lat": 37.6406,
-   "lng": 127.0667,
+   "lat": 37.6408,
+   "lng": 127.0668,
    "url": "https://sema.seoul.go.kr",
    "title": {
     "en": "You, As You Are: SimLee Da Eun",
@@ -2973,8 +2973,8 @@
     "en": "Buk-Seoul Museum of Art (SeMA)",
     "ko": "서울시립 북서울미술관"
    },
-   "lat": 37.6406,
-   "lng": 127.0667,
+   "lat": 37.6408,
+   "lng": 127.0668,
    "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1512457",
    "title": {
     "en": "Somatic Ground: Small Studio Semi",
@@ -3026,7 +3026,7 @@
     "ko": "아라리오뮤지엄 인 스페이스"
    },
    "lat": 37.5777,
-   "lng": 126.9883,
+   "lng": 126.9885,
    "url": null,
    "title": {
     "en": "Two Holes",
@@ -3077,8 +3077,8 @@
     "en": "Sejong Museum of Art, Sejong Center",
     "ko": "세종문화회관 세종미술관"
    },
-   "lat": 37.5722,
-   "lng": 126.9759,
+   "lat": 37.5725,
+   "lng": 126.9756,
    "url": null,
    "title": {
     "en": "Toulouse-Lautrec and Suzanne Valadon: Painters of Montmartre",
@@ -3104,8 +3104,8 @@
     "en": "Hangaram Design Museum, Seoul Arts Center",
     "ko": "예술의전당 한가람디자인미술관"
    },
-   "lat": 37.4788,
-   "lng": 127.0137,
+   "lat": 37.4798,
+   "lng": 127.0126,
    "url": "https://www.sac.or.kr/site/main/show/show_view?SN=77679",
    "title": {
     "en": "500 Years of Spanish Art: Chronicle of Light and Darkness",
@@ -3394,8 +3394,8 @@
     "en": "Savina Museum of Contemporary Art, Eunpyeong",
     "ko": "사비나미술관"
    },
-   "lat": 37.6305,
-   "lng": 126.9294,
+   "lat": 37.6301,
+   "lng": 126.9292,
    "url": "https://savinamuseum.com/",
    "title": {
     "en": "2026 ARKO LEAP: Three Ways to Meet the World Again",

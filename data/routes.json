@@ -97,16 +97,16 @@
             "en": "Gallery Hyundai",
             "ko": "갤러리현대"
           },
-          "lat": 37.5778,
-          "lng": 126.981
+          "lat": 37.5773,
+          "lng": 126.9799
         },
         {
           "venue": {
             "en": "MMCA Seoul",
             "ko": "국립현대미술관 서울"
           },
-          "lat": 37.5788,
-          "lng": 126.98
+          "lat": 37.5796,
+          "lng": 126.9804
         },
         {
           "venue": {
@@ -121,8 +121,8 @@
             "en": "Hakgojae Gallery",
             "ko": "학고재"
           },
-          "lat": 37.58,
-          "lng": 126.9811
+          "lat": 37.5803,
+          "lng": 126.9803
         },
         {
           "venue": {
@@ -153,7 +153,7 @@
         "en": "Gallery route: Cheongdam",
         "ko": "갤러리 루트: 청담"
       },
-      "km": 2.0,
+      "km": 1.5,
       "desc": {
         "en": "White Cube to Lazy Mike, one afternoon.",
         "ko": "화이트 큐브에서 레이지마이크까지, 오후 한나절."
@@ -177,19 +177,11 @@
         },
         {
           "venue": {
-            "en": "Kimreeaa Gallery, Cheongdam",
-            "ko": "김리아갤러리(청담)"
-          },
-          "lat": 37.5263,
-          "lng": 127.0468
-        },
-        {
-          "venue": {
             "en": "Shinsegae Gallery Cheongdam, Boon the Shop Cheongdam",
             "ko": "신세계갤러리 청담(분더샵 청담)"
           },
-          "lat": 37.5253,
-          "lng": 127.0449
+          "lat": 37.5259,
+          "lng": 127.0419
         },
         {
           "venue": {
@@ -198,6 +190,14 @@
           },
           "lat": 37.5242,
           "lng": 127.044
+        },
+        {
+          "venue": {
+            "en": "Kimreeaa Gallery, Cheongdam",
+            "ko": "김리아갤러리(청담)"
+          },
+          "lat": 37.5263,
+          "lng": 127.0468
         },
         {
           "venue": {
@@ -220,7 +220,7 @@
         "en": "Route: Seongbuk",
         "ko": "루트: 성북"
       },
-      "km": 1.0,
+      "km": 0.8,
       "desc": {
         "en": "Four stops around Seongbuk-dong.",
         "ko": "성북동 일대 4곳."
@@ -228,27 +228,27 @@
       "stops": [
         {
           "venue": {
-            "en": "BB&M, Seongbuk-dong",
-            "ko": "BB&M(성북동)"
-          },
-          "lat": 37.593,
-          "lng": 126.993
-        },
-        {
-          "venue": {
             "en": "Kansong Art Museum",
             "ko": "간송미술관"
           },
-          "lat": 37.594,
-          "lng": 126.995
+          "lat": 37.5935,
+          "lng": 126.9969
+        },
+        {
+          "venue": {
+            "en": "BB&M, Seongbuk-dong",
+            "ko": "BB&M(성북동)"
+          },
+          "lat": 37.5933,
+          "lng": 126.9954
         },
         {
           "venue": {
             "en": "Seongbuk Museum of Art",
             "ko": "성북구립미술관"
           },
-          "lat": 37.592,
-          "lng": 126.997
+          "lat": 37.5948,
+          "lng": 126.9949
         },
         {
           "venue": {
@@ -282,8 +282,8 @@
             "en": "PS CENTER, Euljiro (3F, 18 Changgyeonggung-ro 5da-gil)",
             "ko": "PS CENTER(을지예술센터, 창경궁로5다길 18, 3층)"
           },
-          "lat": 37.5672,
-          "lng": 126.9965
+          "lat": 37.5677,
+          "lng": 126.9966
         },
         {
           "venue": {
@@ -306,7 +306,7 @@
         "en": "Route: Sinsa",
         "ko": "루트: 신사"
       },
-      "km": 2.3,
+      "km": 2.0,
       "desc": {
         "en": "Four stops around Sinsa and Nonhyeon.",
         "ko": "신사·논현 일대 4곳."
@@ -325,16 +325,16 @@
             "en": "Gallery JJ, Sinsa",
             "ko": "갤러리JJ(신사)"
           },
-          "lat": 37.5262,
-          "lng": 127.0265
+          "lat": 37.5232,
+          "lng": 127.0291
         },
         {
           "venue": {
             "en": "Horim Museum, Sinsa",
             "ko": "호림박물관 신사분관"
           },
-          "lat": 37.5245,
-          "lng": 127.0335
+          "lat": 37.5226,
+          "lng": 127.0363
         },
         {
           "venue": {
